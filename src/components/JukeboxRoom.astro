@@ -17,6 +17,7 @@ const normalizedAlbum = {
   songbookPdfUrl: album.songbookPdfUrl ? withBase(album.songbookPdfUrl) : withBase('/lps/gravetos-no-escuro/songbook-gravetos-no-escuro.pdf'),
   tracks: album.tracks.map((t) => ({
     ...t,
+    coverUrl: t.coverUrl ? withBase(t.coverUrl) : withBase(album.coverUrl),
     audioUrl: withBase(t.audioUrl),
   })),
 };
@@ -180,8 +181,11 @@ const initialSongbook = initialTrack.songbook;
       <!-- Turntable & Sleeve Stage -->
       <div class="vinyl-stage" id="vinyl-stage" data-active-side="A" data-playing="false">
         <div class="stage-view-toggle">
-          <button type="button" class="stage-mode-btn active" data-stage-mode="sleeve" id="mode-sleeve-btn">
-            Capa + Vinil
+          <button type="button" class="stage-mode-btn active" data-stage-mode="track-art" id="mode-track-art-btn">
+            Arte da Faixa
+          </button>
+          <button type="button" class="stage-mode-btn" data-stage-mode="album-art" id="mode-sleeve-btn">
+            Capa do LP
           </button>
           <button type="button" class="stage-mode-btn" data-stage-mode="platter" id="mode-platter-btn">
             Vitrola Aberta
@@ -189,9 +193,9 @@ const initialSongbook = initialTrack.songbook;
         </div>
 
         <div class="sleeve-and-record" id="sleeve-and-record">
-          <!-- Capa do LP -->
-          <div class="lp-sleeve" id="lp-sleeve" title="Clique para alternar foco entre Capa e Vitrola">
-            <img src={normalizedAlbum.coverUrl} alt={`Capa do LP ${album.title}`} class="sleeve-img" />
+          <!-- Capa do LP / Faixa -->
+          <div class="lp-sleeve" id="lp-sleeve" title="Clique para alternar entre Arte da Faixa, Capa do LP e Vitrola">
+            <img src={initialTrack.coverUrl || normalizedAlbum.coverUrl} alt={`Arte de ${initialTrack.title}`} class="sleeve-img" id="sleeve-img" />
             <div class="sleeve-ringwear"></div>
             <div class="sleeve-side-ribbon" id="sleeve-side-ribbon">
               LADO A · O PESO E A MÁSCARA
@@ -205,7 +209,7 @@ const initialSongbook = initialTrack.songbook;
               <div class="vinyl-sheen"></div>
               <div class="vinyl-center-label" id="vinyl-center-label">
                 <div class="label-ring">
-                  <span class="label-top">SINTROPIA · 33 ⅓ RPM</span>
+                  <span class="label-top">JULIO · 33 ⅓ RPM</span>
                   <strong class="label-album-title">{album.title.toUpperCase()}</strong>
                   <span class="label-side-indicator" id="label-side-indicator">LADO A</span>
                   <span class="label-track-Readout" id="label-track-readout">01. Herança de Sal</span>
@@ -593,7 +597,7 @@ const initialSongbook = initialTrack.songbook;
     <audio id="jukebox-audio" preload="metadata" src={initialTrack.audioUrl}></audio>
 
     <div class="deck-now-playing">
-      <img src={normalizedAlbum.coverUrl} alt={album.title} class="deck-thumb" id="deck-thumb" />
+      <img src={initialTrack.coverUrl || normalizedAlbum.coverUrl} alt={initialTrack.title} class="deck-thumb" id="deck-thumb" />
       <div class="deck-track-meta">
         <div class="deck-side-line">
           <span class="deck-side-pill" id="deck-side-pill">LADO A</span>
@@ -699,6 +703,10 @@ const initialSongbook = initialTrack.songbook;
     let lyricFontScale = 1;
     let flipTimeoutId: number | null = null;
     let currentTranspose = 0;
+    let sleeveArtMode: 'track' | 'album' = 'track';
+
+    const sleeveImg = document.getElementById('sleeve-img') as HTMLImageElement;
+    const deckThumb = document.getElementById('deck-thumb') as HTMLImageElement;
 
     // Songbook DOM Elements
     const sbEyebrow = document.getElementById('sb-eyebrow') as HTMLElement;
@@ -1158,7 +1166,15 @@ const initialSongbook = initialTrack.songbook;
       heroTrackTitle.textContent = track.fullTitle;
       heroLinerText.textContent = track.linerNote;
 
-      // Update Deck
+      // Update Deck & Sleeve Artwork
+      const activeTrackCover = track.coverUrl || album.coverUrl;
+      if (deckThumb) {
+        deckThumb.src = activeTrackCover;
+        deckThumb.alt = track.title;
+      }
+      if (sleeveImg) {
+        sleeveImg.src = sleeveArtMode === 'track' ? activeTrackCover : album.coverUrl;
+      }
       deckSidePill.textContent = `LADO ${track.side}`;
       deckSidePill.setAttribute('data-side', track.side);
       deckBpmPill.textContent = `${track.bpm} BPM`;
@@ -1368,27 +1384,46 @@ const initialSongbook = initialTrack.songbook;
       applyTrackFilter();
     });
 
-    // Stage Mode Toggle (Capa + Vinil vs Vitrola Aberta)
+    // Stage Mode Toggle (Arte da Faixa / Capa do LP / Vitrola Aberta)
+    const modeTrackArtBtn = document.getElementById('mode-track-art-btn');
     const modeSleeveBtn = document.getElementById('mode-sleeve-btn');
     const modePlatterBtn = document.getElementById('mode-platter-btn');
     const lpSleeve = document.getElementById('lp-sleeve');
 
-    modeSleeveBtn?.addEventListener('click', () => {
+    modeTrackArtBtn?.addEventListener('click', () => {
+      sleeveArtMode = 'track';
       vinylStage.classList.remove('platter-only');
+      if (sleeveImg) {
+        sleeveImg.src = album.tracks[currentTrackIdx]?.coverUrl || album.coverUrl;
+      }
+      modeTrackArtBtn.classList.add('active');
+      modeSleeveBtn?.classList.remove('active');
+      modePlatterBtn?.classList.remove('active');
+    });
+
+    modeSleeveBtn?.addEventListener('click', () => {
+      sleeveArtMode = 'album';
+      vinylStage.classList.remove('platter-only');
+      if (sleeveImg) {
+        sleeveImg.src = album.coverUrl;
+      }
       modeSleeveBtn.classList.add('active');
+      modeTrackArtBtn?.classList.remove('active');
       modePlatterBtn?.classList.remove('active');
     });
 
     modePlatterBtn?.addEventListener('click', () => {
       vinylStage.classList.add('platter-only');
       modePlatterBtn.classList.add('active');
+      modeTrackArtBtn?.classList.remove('active');
       modeSleeveBtn?.classList.remove('active');
     });
 
     lpSleeve?.addEventListener('click', () => {
       const isPlatter = vinylStage.classList.toggle('platter-only');
       modePlatterBtn?.classList.toggle('active', isPlatter);
-      modeSleeveBtn?.classList.toggle('active', !isPlatter);
+      modeTrackArtBtn?.classList.toggle('active', !isPlatter && sleeveArtMode === 'track');
+      modeSleeveBtn?.classList.toggle('active', !isPlatter && sleeveArtMode === 'album');
     });
 
     // Right Column Tabs (Letra / Songbook / Capa Interna / Estúdio)

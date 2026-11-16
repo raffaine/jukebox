@@ -51,6 +51,7 @@ export interface Track {
   durationFormatted: string;
   pauseAfterSeconds: number;
   linerNote: string;
+  coverUrl?: string;
   audioUrl: string;
   rawFile: string;
   masterWavFile: string;

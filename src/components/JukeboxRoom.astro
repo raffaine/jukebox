@@ -13,8 +13,8 @@ const withBase = (p: string) => (p.startsWith('http') ? p : `${baseUrl}${p.start
 const normalizedAlbum = {
   ...album,
   coverUrl: withBase(album.coverUrl),
-  bookletPdfUrl: withBase(album.bookletPdfUrl),
-  songbookPdfUrl: album.songbookPdfUrl ? withBase(album.songbookPdfUrl) : withBase('/lps/gravetos-no-escuro/songbook-gravetos-no-escuro.pdf'),
+  bookletPdfUrl: album.bookletPdfUrl ? withBase(album.bookletPdfUrl) : '',
+  songbookPdfUrl: album.songbookPdfUrl ? withBase(album.songbookPdfUrl) : '',
   tracks: album.tracks.map((t) => ({
     ...t,
     coverUrl: t.coverUrl ? withBase(t.coverUrl) : withBase(album.coverUrl),
@@ -23,9 +23,22 @@ const normalizedAlbum = {
 };
 const initialTrack = normalizedAlbum.tracks[0];
 const initialSongbook = initialTrack.songbook;
+const hasSongbook = normalizedAlbum.tracks.some((t) => Boolean(t.songbook));
+const paletteStyle = album.palette
+  ? [
+      `--bg-primary: ${album.palette.bgPrimary}`,
+      `--bg-secondary: ${album.palette.bgSecondary}`,
+      `--accent: ${album.palette.accent}`,
+      `--accent-warm: ${album.palette.accentWarm}`,
+      `--accent-rust: ${album.palette.labelSideA}`,
+      `--accent-teal: ${album.palette.labelSideB}`,
+      `--text-main: ${album.palette.textMain}`,
+      `--text-muted: ${album.palette.textMuted}`,
+    ].join('; ')
+  : '';
 ---
 
-<div class="jukebox-shell" data-album-id={album.id}>
+<div class="jukebox-shell" data-album-id={album.id} style={paletteStyle}>
   <!-- Top Bar / Navigation -->
   <header class="topbar">
     <div class="brand-group">
@@ -56,36 +69,40 @@ const initialSongbook = initialTrack.songbook;
         <span>Agulha no Sulco</span>
       </button>
 
-      <a
-        href={normalizedAlbum.bookletPdfUrl}
-        target="_blank"
-        rel="noopener"
-        class="action-chip action-chip-gold"
-        title="Abrir encarte diagramado em PDF (Estética Vinil Anos 70)"
-      >
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-          <polyline points="14 2 14 8 20 8"></polyline>
-          <line x1="12" y1="18" x2="12" y2="12"></line>
-          <polyline points="9 15 12 18 15 15"></polyline>
-        </svg>
-        <span>Encarte PDF</span>
-      </a>
+      {normalizedAlbum.bookletPdfUrl && (
+        <a
+          href={normalizedAlbum.bookletPdfUrl}
+          target="_blank"
+          rel="noopener"
+          class="action-chip action-chip-gold"
+          title="Abrir encarte diagramado em PDF (Estética Vinil Anos 70)"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="12" y1="18" x2="12" y2="12"></line>
+            <polyline points="9 15 12 18 15 15"></polyline>
+          </svg>
+          <span>Encarte PDF</span>
+        </a>
+      )}
 
-      <a
-        href={normalizedAlbum.songbookPdfUrl}
-        target="_blank"
-        rel="noopener"
-        class="action-chip action-chip-songbook"
-        title="Abrir Songbook Oficial em PDF (Cifras, Harmonia e Bastidores)"
-      >
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M9 18V5l12-2v13"></path>
-          <circle cx="6" cy="18" r="3"></circle>
-          <circle cx="18" cy="16" r="3"></circle>
-        </svg>
-        <span>Songbook PDF</span>
-      </a>
+      {normalizedAlbum.songbookPdfUrl && (
+        <a
+          href={normalizedAlbum.songbookPdfUrl}
+          target="_blank"
+          rel="noopener"
+          class="action-chip action-chip-songbook"
+          title="Abrir Songbook Oficial em PDF (Cifras, Harmonia e Bastidores)"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+          <span>Songbook PDF</span>
+        </a>
+      )}
     </div>
   </header>
 
@@ -198,7 +215,7 @@ const initialSongbook = initialTrack.songbook;
             <img src={initialTrack.coverUrl || normalizedAlbum.coverUrl} alt={`Arte de ${initialTrack.title}`} class="sleeve-img" id="sleeve-img" />
             <div class="sleeve-ringwear"></div>
             <div class="sleeve-side-ribbon" id="sleeve-side-ribbon">
-              LADO A · O PESO E A MÁSCARA
+              LADO A · {album.sides.A.title.toUpperCase()}
             </div>
           </div>
 
@@ -209,10 +226,10 @@ const initialSongbook = initialTrack.songbook;
               <div class="vinyl-sheen"></div>
               <div class="vinyl-center-label" id="vinyl-center-label">
                 <div class="label-ring">
-                  <span class="label-top">JULIO · 33 ⅓ RPM</span>
+                  <span class="label-top">{album.artist.toUpperCase()} · 33 ⅓ RPM</span>
                   <strong class="label-album-title">{album.title.toUpperCase()}</strong>
                   <span class="label-side-indicator" id="label-side-indicator">LADO A</span>
-                  <span class="label-track-Readout" id="label-track-readout">01. Herança de Sal</span>
+                  <span class="label-track-Readout" id="label-track-readout">{initialTrack.numberStr}. {initialTrack.title}</span>
                   <div class="spindle-hole"></div>
                 </div>
               </div>
@@ -233,7 +250,7 @@ const initialSongbook = initialTrack.songbook;
           <div class="flip-spinner"></div>
           <div>
             <strong>Fim do Lado A — Silêncio Dramático (3.5s)</strong>
-            <p>Levantando a agulha e virando o vinil para o Lado B: <em>A Fagulha e a Travessia</em>...</p>
+            <p>Levantando a agulha e virando o vinil para o Lado B: <em>{album.sides.B.title}</em>...</p>
           </div>
         </div>
       </div>
@@ -241,13 +258,13 @@ const initialSongbook = initialTrack.songbook;
       <!-- Descrição Dramática do Lado Ativo -->
       <div class="side-narrative-box" id="side-narrative-box">
         <div class="side-narrative-header">
-          <span class="side-tag" id="narrative-side-tag">LADO A — O PESO E A MÁSCARA</span>
+          <span class="side-tag" id="narrative-side-tag">LADO A — {album.sides.A.title.toUpperCase()}</span>
           <span class="side-filter-group">
             <button type="button" class="filter-pill active" data-filter="side" id="filter-side-btn">
               Ver Lado Ativo
             </button>
             <button type="button" class="filter-pill" data-filter="all" id="filter-all-btn">
-              Todas as 9 Faixas
+              Todas as {album.tracks.length} Faixas
             </button>
           </span>
         </div>
@@ -309,9 +326,11 @@ const initialSongbook = initialTrack.songbook;
           <button type="button" class="booklet-tab active" data-tab-target="lyrics" id="tab-btn-lyrics">
             Letra & Crônica
           </button>
-          <button type="button" class="booklet-tab" data-tab-target="songbook" id="tab-btn-songbook">
-            Songbook & Cifras
-          </button>
+          {hasSongbook && (
+            <button type="button" class="booklet-tab" data-tab-target="songbook" id="tab-btn-songbook">
+              Songbook & Cifras
+            </button>
+          )}
           <button type="button" class="booklet-tab" data-tab-target="gatefold" id="tab-btn-gatefold">
             Capa Interna & Contracapa
           </button>
@@ -433,9 +452,11 @@ const initialSongbook = initialTrack.songbook;
             <div class="sb-curtain-box">
               <div class="sb-curtain-title">
                 <span>Bastidores da Harmonia & Arranjo</span>
-                <a href={normalizedAlbum.songbookPdfUrl} target="_blank" rel="noopener" class="sb-pdf-mini-link">
-                  ↓ Baixar Songbook Completo (PDF)
-                </a>
+                {normalizedAlbum.songbookPdfUrl && (
+                  <a href={normalizedAlbum.songbookPdfUrl} target="_blank" rel="noopener" class="sb-pdf-mini-link">
+                    ↓ Baixar Songbook Completo (PDF)
+                  </a>
+                )}
               </div>
               <p id="sb-curtain-text">{initialSongbook?.behindTheCurtain}</p>
               <p class="sb-feel-line">
@@ -481,7 +502,7 @@ const initialSongbook = initialTrack.songbook;
           <div class="gatefold-two-col">
             <div class="backcover-essay">
               <span class="section-eyebrow">TEXTO DE CONTRACAPA</span>
-              <h3>A Travessia do Quarto Escuro à Cozinha</h3>
+              <h3>{album.slug === 'gravetos-no-escuro' ? 'A Travessia do Quarto Escuro à Cozinha' : `${album.title} — ${album.subtitle}`}</h3>
               {album.backCoverText.map((para) => <p>{para}</p>)}
             </div>
 
@@ -502,11 +523,11 @@ const initialSongbook = initialTrack.songbook;
                 </div>
                 <div>
                   <dt>Lado A</dt>
-                  <dd>{album.sides.A.title} (Faixas 01–05 · {album.sides.A.durationFormatted})</dd>
+                  <dd>{album.sides.A.title} ({album.sides.A.subtitle} · {album.sides.A.durationFormatted})</dd>
                 </div>
                 <div>
                   <dt>Lado B</dt>
-                  <dd>{album.sides.B.title} (Faixas 06–09 · {album.sides.B.durationFormatted})</dd>
+                  <dd>{album.sides.B.title} ({album.sides.B.subtitle} · {album.sides.B.durationFormatted})</dd>
                 </div>
                 <div>
                   <dt>Licença</dt>
@@ -519,10 +540,12 @@ const initialSongbook = initialTrack.songbook;
                 <p class="ded-line">{album.credits.dedication}</p>
               </div>
 
-              <a href={normalizedAlbum.bookletPdfUrl} target="_blank" rel="noopener" class="btn-download-booklet-full">
-                <span>Baixar Encarte Completo em PDF (Estética Vinil Anos 70)</span>
-                <span>↓ PDF</span>
-              </a>
+              {normalizedAlbum.bookletPdfUrl && (
+                <a href={normalizedAlbum.bookletPdfUrl} target="_blank" rel="noopener" class="btn-download-booklet-full">
+                  <span>Baixar Encarte Completo em PDF (Estética Vinil Anos 70)</span>
+                  <span>↓ PDF</span>
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -551,36 +574,40 @@ const initialSongbook = initialTrack.songbook;
               <h3>Assets & Scripts Automatizados</h3>
               <ul class="pipeline-list">
                 <li>
-                  <strong>Fase 1 (Estrutura & Raw):</strong>
-                  <span>9 faixas organizadas em <code>lps/gravetos_escuro/raw/</code> e servidas na Jukebox.</span>
+                  <strong>Fase 1 (Estrutura & Áudio):</strong>
+                  <span>{album.tracks.length} faixas organizadas em <code>public/lps/{album.slug}/audio/</code> e servidas na Jukebox.</span>
                 </li>
                 <li>
-                  <strong>Fase 2 (Masterização -14 LUFS):</strong>
-                  <span>Script <code>npm run album:master</code> (loudnorm I=-14:TP=-1.5:LRA=11 + WAV 24-bit/44.1kHz + FLAC + MP3 320k).</span>
+                  <strong>Fase 2 (Especificação de Áudio):</strong>
+                  <span>{album.credits.masteringSpec}</span>
                 </li>
-                <li>
-                  <strong>Fase 3 (Encarte PDF & Capa 3000px):</strong>
-                  <span>
-                    Template XeLaTeX compilado em <a href={normalizedAlbum.bookletPdfUrl} target="_blank">encarte-gravetos-no-escuro.pdf</a> e capa fechada em <code>3000x3000px</code>.
-                  </span>
-                </li>
+                {normalizedAlbum.bookletPdfUrl && (
+                  <li>
+                    <strong>Fase 3 (Encarte PDF & Capa):</strong>
+                    <span>
+                      Encarte diagramado em <a href={normalizedAlbum.bookletPdfUrl} target="_blank">PDF</a> e capa em alta resolução.
+                    </span>
+                  </li>
+                )}
                 <li>
                   <strong>Fase 4 (Listening Room Astro):</strong>
                   <span>Alimentada dinamicamente por <code>album.json</code> com suporte multi-LP.</span>
                 </li>
                 <li>
-                  <strong>Fase 5 (Render Vídeo 4K):</strong>
-                  <span>Script <code>npm run album:video</code> concatena as 9 faixas sobre a capa em 4K.</span>
+                  <strong>Fase 5 (Capítulos YouTube):</strong>
+                  <span>Timestamps exatos gerados a partir das durações reais de cada faixa (com pausa de 3.5s na virada do Lado A para o Lado B).</span>
                 </li>
               </ul>
 
               <div class="studio-links-row">
-                <a href={withBase('/lps/gravetos-no-escuro/album.json')} target="_blank" class="studio-pill-link">
+                <a href={withBase(`/lps/${album.slug}/album.json`)} target="_blank" class="studio-pill-link">
                   Ver album.json
                 </a>
-                <a href={normalizedAlbum.bookletPdfUrl} target="_blank" class="studio-pill-link">
-                  Abrir Encarte PDF
-                </a>
+                {normalizedAlbum.bookletPdfUrl && (
+                  <a href={normalizedAlbum.bookletPdfUrl} target="_blank" class="studio-pill-link">
+                    Abrir Encarte PDF
+                  </a>
+                )}
                 <a href={normalizedAlbum.coverUrl} target="_blank" class="studio-pill-link">
                   Abrir Arte da Capa
                 </a>

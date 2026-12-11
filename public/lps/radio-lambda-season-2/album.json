@@ -1,0 +1,1147 @@
+{
+  "id": "radio-lambda-season-2",
+  "slug": "radio-lambda-season-2",
+  "title": "Radio Lambda — Season 2",
+  "subtitle": "The Horizon Chronicles · 10 Tracks (EN)",
+  "artist": "Radio Lambda (Theo & Maya)",
+  "year": 2026,
+  "genre": "Solarpunk Chamber-Folk / Acoustic Americana / Indie-Roots",
+  "format": "Concept LP (12\" Vinyl & Digital Commons Edition)",
+  "license": "CC BY-SA 4.0",
+  "coverUrl": "/lps/radio-lambda-season-2/cover.jpg",
+  "storeCoverFile": "cover.jpg",
+  "bookletPdfUrl": "",
+  "songbookPdfUrl": "",
+  "chordShapes": {},
+  "palette": {
+    "bgPrimary": "#0f120f",
+    "bgSecondary": "#181d18",
+    "accent": "#e5b84b",
+    "accentWarm": "#f0ce78",
+    "textMain": "#f3efe4",
+    "textMuted": "#a4ad9e",
+    "labelSideA": "#9a5228",
+    "labelSideB": "#2b5e4b"
+  },
+  "epigraph": "“The technology is merely the soil beneath the morning rain; human flourishing is the harvest that remains.”",
+  "backCoverText": [
+    "Recorded in the imagined timber-frame music barn of Scenario Lambda, Season 2: The Horizon Chronicles gathers the ten original acoustic anthems composed for Radio Lambda's deep-dive journey through the 7-Layer Sovereign Stack of The Collective.",
+    "On Side A (The Soil & The Machine), fingerpicked guitars, upright bass, and soaring cello trace the physical bedrock from Layers 1 to 4: carrying capitalism's One Ring on a chain instead of putting it on, warming bedrooms with 400mm rammed-earth walls and 48V DC copper buses, rescuing cast-iron appliances with open RISC-V silicon, retiring fiat auctions for Otto Neurath's vector ledger, and letting a quiet 10 Hz metronome handle the drudgery.",
+    "Flip the vinyl to Side B (The Commons & The Horizon) and the architecture steps out of sight: Knuth's TeX Asymptote protects the civic floor, five calm E-Ink lenses know how to stay quiet at dinner, the wooden centering arch falls away once the stone vault stands free, and fifty lonely garages give way to an ordinary Tuesday morning in a village that breathes."
+  ],
+  "credits": {
+    "production": "Composed & produced for Radio Lambda Season 2 — The Collective (Scenario Lambda Commons).",
+    "dedication": "Dedicated to every neighbor mending a broken saw, tending a watershed, and building the new world in the shell of the old.",
+    "masteringSpec": "AAC Stereo 48 kHz (256 kbps) — Open Commons Edition"
+  },
+  "sides": {
+    "A": {
+      "id": "A",
+      "title": "The Soil & The Machine",
+      "subtitle": "Tracks 01–05",
+      "description": "Layers 1 to 4: thermodynamic realism, 48V DC bedrock, non-panoptic right-to-repair hardware, Otto Neurath's disappearing ledger, and the silent deterministic metronome.",
+      "durationSeconds": 905.34,
+      "durationFormatted": "15:05",
+      "trackNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "turnPauseSeconds": 3.5
+    },
+    "B": {
+      "id": "B",
+      "title": "The Commons & The Horizon",
+      "subtitle": "Tracks 06–10",
+      "description": "Layers 5 to 7 & Living Horizon: One Plus R governance, five calm E-Ink lenses, striking the wooden centering wedges, outside-in genesis, and an unhurried Tuesday morning.",
+      "durationSeconds": 898.68,
+      "durationFormatted": "14:59",
+      "trackNumbers": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "turnPauseSeconds": 0
+    }
+  },
+  "totalDurationSeconds": 1804.02,
+  "totalDurationFormatted": "30:04",
+  "tracks": [
+    {
+      "number": 1,
+      "numberStr": "01",
+      "slug": "01-the-soil-and-the-harvest",
+      "title": "The Soil and the Harvest",
+      "subtitle": "Carry the Ring on a Chain",
+      "fullTitle": "The Soil and the Harvest (Carry the Ring on a Chain)",
+      "side": "A",
+      "style": "Warm Acoustic Chamber-Folk / Post-Rock",
+      "bpm": 96,
+      "durationSeconds": 179.6,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Opening anthem of Season 2: leaving thermodynamic burnout behind, carrying capitalism's One Ring on a chain instead of wearing it, and building the wooden centering arch until the stone vault stands free.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/01-the-soil-and-the-harvest.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/01-the-soil-and-the-harvest.m4a",
+      "rawFile": "audio/01-the-soil-and-the-harvest.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nWe are tired in the marrow from a furnace built on rent\nWhere every quiet evening is a coin already spent\nMarx saw the rift dividing living soil from human hand\nAnd a hundred years of vanguard storms swept across the land\nThey seized the winter palace with no sunset on the clock\nAnd the emergency hardened into iron on the lock!\n\n[Chorus]\nCarry the Ring upon a chain and never put it on\nThe gold of endless profit bends the bearer by the dawn\nBe like the joyful Hobbits by the river and the mill\nBuild the wooden centering arch upon the quiet hill\nThe technology is just the soil beneath the morning rain\nAnd human flourishing is the harvest that remains!\n\n[Verse 2]\nWhen twenty neighbors pack their bags and hike up to the crest\nThe Pantry lets the lease expire and gives the ovens rest\nEighty-five percent for bread we know the street will share\nAnd fifteen left for wild grain rising in the mountain air\nAnd when the code is finished like the book that Donald wrote\nOne plus R preserves the floor for every neighbor's vote!\n\n[Chorus]\nCarry the Ring upon a chain and never put it on\nThe gold of endless profit bends the bearer by the dawn\nBe like the joyful Hobbits by the river and the mill\nBuild the wooden centering arch upon the quiet hill\nThe technology is just the soil beneath the morning rain\nAnd human flourishing is the harvest that remains!\n\n[Outro]\nStrike the wooden wedges when the keystone locks in place...\nBoundless time returning to a quiet human space.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.4,
+          "lines": [
+            "[Verse 1]",
+            "We are tired in the marrow from a furnace built on rent",
+            "Where every quiet evening is a coin already spent",
+            "Marx saw the rift dividing living soil from human hand",
+            "And a hundred years of vanguard storms swept across the land",
+            "They seized the winter palace with no sunset on the clock",
+            "And the emergency hardened into iron on the lock!"
+          ],
+          "text": "[Verse 1]\nWe are tired in the marrow from a furnace built on rent\nWhere every quiet evening is a coin already spent\nMarx saw the rift dividing living soil from human hand\nAnd a hundred years of vanguard storms swept across the land\nThey seized the winter palace with no sunset on the clock\nAnd the emergency hardened into iron on the lock!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.4,
+          "endTime": 81.2,
+          "lines": [
+            "[Chorus]",
+            "Carry the Ring upon a chain and never put it on",
+            "The gold of endless profit bends the bearer by the dawn",
+            "Be like the joyful Hobbits by the river and the mill",
+            "Build the wooden centering arch upon the quiet hill",
+            "The technology is just the soil beneath the morning rain",
+            "And human flourishing is the harvest that remains!"
+          ],
+          "text": "[Chorus]\nCarry the Ring upon a chain and never put it on\nThe gold of endless profit bends the bearer by the dawn\nBe like the joyful Hobbits by the river and the mill\nBuild the wooden centering arch upon the quiet hill\nThe technology is just the soil beneath the morning rain\nAnd human flourishing is the harvest that remains!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.2,
+          "endTime": 115.9,
+          "lines": [
+            "[Verse 2]",
+            "When twenty neighbors pack their bags and hike up to the crest",
+            "The Pantry lets the lease expire and gives the ovens rest",
+            "Eighty-five percent for bread we know the street will share",
+            "And fifteen left for wild grain rising in the mountain air",
+            "And when the code is finished like the book that Donald wrote",
+            "One plus R preserves the floor for every neighbor's vote!"
+          ],
+          "text": "[Verse 2]\nWhen twenty neighbors pack their bags and hike up to the crest\nThe Pantry lets the lease expire and gives the ovens rest\nEighty-five percent for bread we know the street will share\nAnd fifteen left for wild grain rising in the mountain air\nAnd when the code is finished like the book that Donald wrote\nOne plus R preserves the floor for every neighbor's vote!"
+        },
+        {
+          "index": 3,
+          "startTime": 115.9,
+          "endTime": 150.7,
+          "lines": [
+            "[Chorus]",
+            "Carry the Ring upon a chain and never put it on",
+            "The gold of endless profit bends the bearer by the dawn",
+            "Be like the joyful Hobbits by the river and the mill",
+            "Build the wooden centering arch upon the quiet hill",
+            "The technology is just the soil beneath the morning rain",
+            "And human flourishing is the harvest that remains!"
+          ],
+          "text": "[Chorus]\nCarry the Ring upon a chain and never put it on\nThe gold of endless profit bends the bearer by the dawn\nBe like the joyful Hobbits by the river and the mill\nBuild the wooden centering arch upon the quiet hill\nThe technology is just the soil beneath the morning rain\nAnd human flourishing is the harvest that remains!"
+        },
+        {
+          "index": 4,
+          "startTime": 150.7,
+          "endTime": 165.6,
+          "lines": [
+            "[Outro]",
+            "Strike the wooden wedges when the keystone locks in place...",
+            "Boundless time returning to a quiet human space."
+          ],
+          "text": "[Outro]\nStrike the wooden wedges when the keystone locks in place...\nBoundless time returning to a quiet human space."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 2,
+      "numberStr": "02",
+      "slug": "02-the-sovereign-dirt-beneath-our-boots",
+      "title": "The Sovereign Dirt Beneath Our Boots",
+      "subtitle": "Forty-Eight Volts and Rammed-Earth Walls",
+      "fullTitle": "The Sovereign Dirt Beneath Our Boots (Forty-Eight Volts and Rammed-Earth Walls)",
+      "side": "A",
+      "style": "Earthy Solarpunk Americana / Folk-Rock",
+      "bpm": 94,
+      "durationSeconds": 179.96,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "There is no weightless cloud: 48V DC copper buses, 400mm rammed-earth walls delivering 2 PM sun at 6 AM, four-stage thermal cascades, struvite pearls, and 75 nanoamps of dawn waking cold iron.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/02-the-sovereign-dirt-beneath-our-boots.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/02-the-sovereign-dirt-beneath-our-boots.m4a",
+      "rawFile": "audio/02-the-sovereign-dirt-beneath-our-boots.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nThere is no weightless cloud above the valley where we stand\nEvery bit of memory burns a joule inside the land\nZero software in the dirt, zero keys inside the clay\nJust forty-eight volts of copper bus to carry through the day\nWe closed the thirty-ohm resistor before the vacuum thud\nSo sixteen thousand amps of surge would never weld the stud!\n\n[Chorus]\nFour hundred millimeters of rammed earth against the cold\nHolding onto afternoon until the dawn is gold\nTwo o'clock sunshine knocking at the bedroom wall at six\nWith a ten-millimeter wrench for everything we fix\nNo olivine will breathe a fire, no float will drift the line\nThe sovereign dirt beneath our boots is yours and it is mine!\n\n[Verse 2]\nFrom sixty-degree silicon upon the server plate\nDown through the bathhouse copper coil and winter garden gate\nThe heat cascades in four quiet steps to warm the seedling bed\nWhile urine turns to struvite pearls to keep the watershed\nAnd when the winter darkness drains the cellar to the bone\nSeventy-five nanoamps of dawn will wake the iron stone!\n\n[Chorus]\nFour hundred millimeters of rammed earth against the cold\nHolding onto afternoon until the dawn is gold\nTwo o'clock sunshine knocking at the bedroom wall at six\nWith a ten-millimeter wrench for everything we fix\nNo olivine will breathe a fire, no float will drift the line\nThe sovereign dirt beneath our boots is yours and it is mine!\n\n[Outro]\nPull the Red Brass Lever if the code should ever sleep...\nThe gravity pond above the ridge has promises to keep.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verse 1]",
+            "There is no weightless cloud above the valley where we stand",
+            "Every bit of memory burns a joule inside the land",
+            "Zero software in the dirt, zero keys inside the clay",
+            "Just forty-eight volts of copper bus to carry through the day",
+            "We closed the thirty-ohm resistor before the vacuum thud",
+            "So sixteen thousand amps of surge would never weld the stud!"
+          ],
+          "text": "[Verse 1]\nThere is no weightless cloud above the valley where we stand\nEvery bit of memory burns a joule inside the land\nZero software in the dirt, zero keys inside the clay\nJust forty-eight volts of copper bus to carry through the day\nWe closed the thirty-ohm resistor before the vacuum thud\nSo sixteen thousand amps of surge would never weld the stud!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.4,
+          "lines": [
+            "[Chorus]",
+            "Four hundred millimeters of rammed earth against the cold",
+            "Holding onto afternoon until the dawn is gold",
+            "Two o'clock sunshine knocking at the bedroom wall at six",
+            "With a ten-millimeter wrench for everything we fix",
+            "No olivine will breathe a fire, no float will drift the line",
+            "The sovereign dirt beneath our boots is yours and it is mine!"
+          ],
+          "text": "[Chorus]\nFour hundred millimeters of rammed earth against the cold\nHolding onto afternoon until the dawn is gold\nTwo o'clock sunshine knocking at the bedroom wall at six\nWith a ten-millimeter wrench for everything we fix\nNo olivine will breathe a fire, no float will drift the line\nThe sovereign dirt beneath our boots is yours and it is mine!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.4,
+          "endTime": 116.2,
+          "lines": [
+            "[Verse 2]",
+            "From sixty-degree silicon upon the server plate",
+            "Down through the bathhouse copper coil and winter garden gate",
+            "The heat cascades in four quiet steps to warm the seedling bed",
+            "While urine turns to struvite pearls to keep the watershed",
+            "And when the winter darkness drains the cellar to the bone",
+            "Seventy-five nanoamps of dawn will wake the iron stone!"
+          ],
+          "text": "[Verse 2]\nFrom sixty-degree silicon upon the server plate\nDown through the bathhouse copper coil and winter garden gate\nThe heat cascades in four quiet steps to warm the seedling bed\nWhile urine turns to struvite pearls to keep the watershed\nAnd when the winter darkness drains the cellar to the bone\nSeventy-five nanoamps of dawn will wake the iron stone!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.2,
+          "endTime": 151.0,
+          "lines": [
+            "[Chorus]",
+            "Four hundred millimeters of rammed earth against the cold",
+            "Holding onto afternoon until the dawn is gold",
+            "Two o'clock sunshine knocking at the bedroom wall at six",
+            "With a ten-millimeter wrench for everything we fix",
+            "No olivine will breathe a fire, no float will drift the line",
+            "The sovereign dirt beneath our boots is yours and it is mine!"
+          ],
+          "text": "[Chorus]\nFour hundred millimeters of rammed earth against the cold\nHolding onto afternoon until the dawn is gold\nTwo o'clock sunshine knocking at the bedroom wall at six\nWith a ten-millimeter wrench for everything we fix\nNo olivine will breathe a fire, no float will drift the line\nThe sovereign dirt beneath our boots is yours and it is mine!"
+        },
+        {
+          "index": 4,
+          "startTime": 151.0,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Pull the Red Brass Lever if the code should ever sleep...",
+            "The gravity pond above the ridge has promises to keep."
+          ],
+          "text": "[Outro]\nPull the Red Brass Lever if the code should ever sleep...\nThe gravity pond above the ridge has promises to keep."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 3,
+      "numberStr": "03",
+      "slug": "03-the-red-brass-lever-and-the-silent-mill",
+      "title": "The Red Brass Lever & The Silent Mill",
+      "subtitle": null,
+      "fullTitle": "The Red Brass Lever & The Silent Mill",
+      "side": "A",
+      "style": "Solarpunk Folk-Rock / Analog Pulse",
+      "bpm": 96,
+      "durationSeconds": 182.99,
+      "durationFormatted": "03:03",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Rescuing a Craigslist fridge and 400 kilos of good cast iron with open RISC-V silicon, 125ms RAM-wiped centibel sensors, and a physical Red Brass Lever beside the kitchen fire.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/03-the-red-brass-lever-and-the-silent-mill.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/03-the-red-brass-lever-and-the-silent-mill.m4a",
+      "rawFile": "audio/03-the-red-brass-lever-and-the-silent-mill.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nWe hauled the fridge off Craigslist in the rain on Lot Four-Oh-Two\nIts circuit board was drowned in black epoxy glue\nIt wanted Wi-Fi tribute just to keep the milk at four degrees\nAnd flashed an E-Oh-Four before it brought the kitchen to its knees\nSo Maya clipped a current clamp around the copper line\nAnd snapped a printed shroud of photodiodes on the sign\nTill Pi Guild shipped the RISC-V board with M-Six metric screws—\nWe kept four hundred kilos of good iron we refused to lose!\n\n[Chorus]\nNo cameras in the rafters, no radar on your chest\nNo algorithm timing when the carpenter can rest\nJust microjoules and millikelvins signed across the glass\nTwo thousand volts of silica where lightning cannot pass\nAnd if the silicon should sleep, or storms should cut the wire\nYou reach out for the Red Brass Lever beside the kitchen fire—\nWhen machines grow quiet, when the bearings tell their time\nThe afternoon belongs to us, unmeasured and sublime!\n\n[Verse 2]\nThe studio holds a forty-two-decibel evening lease\nWhile down the hall the nursery sleeps in forty-decibel peace\nThe wall mic counts the centibels and wipes the waveform clean\nNot a single word of human speech is stored inside the machine\nAnd when the basement pipe gave way at nine-fifteen tonight\nNo committee had to gather by a flickering ballot light—\nThe float switch tripped the Fast Path, the wet-vac took the floor\nAnd tomorrow morning's diff will write the rule forevermore!\n\n[Bridge]\nGo pack your rucksack Friday dawn and head up to the ridge\nNobody's tracking GPS, just the load cell in the fridge\nThe Pantry sees the drawdown pause and lets the lease expire\nWhile the bakers save fifteen percent for wild-ferment fire!\n\n[Outro]\nFive minutes with an M-Six wrench, forty hours ahead\nThe spindle hums in Stage Three calm while we break the morning bread\nThe pins are read, the root is signed, the membrane steps away—\nAnd leaves us boundless human time to live inside the day.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.9,
+          "endTime": 50.1,
+          "lines": [
+            "[Verse 1]",
+            "We hauled the fridge off Craigslist in the rain on Lot Four-Oh-Two",
+            "Its circuit board was drowned in black epoxy glue",
+            "It wanted Wi-Fi tribute just to keep the milk at four degrees",
+            "And flashed an E-Oh-Four before it brought the kitchen to its knees",
+            "So Maya clipped a current clamp around the copper line",
+            "And snapped a printed shroud of photodiodes on the sign",
+            "Till Pi Guild shipped the RISC-V board with M-Six metric screws—",
+            "We kept four hundred kilos of good iron we refused to lose!"
+          ],
+          "text": "[Verse 1]\nWe hauled the fridge off Craigslist in the rain on Lot Four-Oh-Two\nIts circuit board was drowned in black epoxy glue\nIt wanted Wi-Fi tribute just to keep the milk at four degrees\nAnd flashed an E-Oh-Four before it brought the kitchen to its knees\nSo Maya clipped a current clamp around the copper line\nAnd snapped a printed shroud of photodiodes on the sign\nTill Pi Guild shipped the RISC-V board with M-Six metric screws—\nWe kept four hundred kilos of good iron we refused to lose!"
+        },
+        {
+          "index": 1,
+          "startTime": 50.1,
+          "endTime": 88.3,
+          "lines": [
+            "[Chorus]",
+            "No cameras in the rafters, no radar on your chest",
+            "No algorithm timing when the carpenter can rest",
+            "Just microjoules and millikelvins signed across the glass",
+            "Two thousand volts of silica where lightning cannot pass",
+            "And if the silicon should sleep, or storms should cut the wire",
+            "You reach out for the Red Brass Lever beside the kitchen fire—",
+            "When machines grow quiet, when the bearings tell their time",
+            "The afternoon belongs to us, unmeasured and sublime!"
+          ],
+          "text": "[Chorus]\nNo cameras in the rafters, no radar on your chest\nNo algorithm timing when the carpenter can rest\nJust microjoules and millikelvins signed across the glass\nTwo thousand volts of silica where lightning cannot pass\nAnd if the silicon should sleep, or storms should cut the wire\nYou reach out for the Red Brass Lever beside the kitchen fire—\nWhen machines grow quiet, when the bearings tell their time\nThe afternoon belongs to us, unmeasured and sublime!"
+        },
+        {
+          "index": 2,
+          "startTime": 88.3,
+          "endTime": 126.5,
+          "lines": [
+            "[Verse 2]",
+            "The studio holds a forty-two-decibel evening lease",
+            "While down the hall the nursery sleeps in forty-decibel peace",
+            "The wall mic counts the centibels and wipes the waveform clean",
+            "Not a single word of human speech is stored inside the machine",
+            "And when the basement pipe gave way at nine-fifteen tonight",
+            "No committee had to gather by a flickering ballot light—",
+            "The float switch tripped the Fast Path, the wet-vac took the floor",
+            "And tomorrow morning's diff will write the rule forevermore!"
+          ],
+          "text": "[Verse 2]\nThe studio holds a forty-two-decibel evening lease\nWhile down the hall the nursery sleeps in forty-decibel peace\nThe wall mic counts the centibels and wipes the waveform clean\nNot a single word of human speech is stored inside the machine\nAnd when the basement pipe gave way at nine-fifteen tonight\nNo committee had to gather by a flickering ballot light—\nThe float switch tripped the Fast Path, the wet-vac took the floor\nAnd tomorrow morning's diff will write the rule forevermore!"
+        },
+        {
+          "index": 3,
+          "startTime": 126.5,
+          "endTime": 147.8,
+          "lines": [
+            "[Bridge]",
+            "Go pack your rucksack Friday dawn and head up to the ridge",
+            "Nobody's tracking GPS, just the load cell in the fridge",
+            "The Pantry sees the drawdown pause and lets the lease expire",
+            "While the bakers save fifteen percent for wild-ferment fire!"
+          ],
+          "text": "[Bridge]\nGo pack your rucksack Friday dawn and head up to the ridge\nNobody's tracking GPS, just the load cell in the fridge\nThe Pantry sees the drawdown pause and lets the lease expire\nWhile the bakers save fifteen percent for wild-ferment fire!"
+        },
+        {
+          "index": 4,
+          "startTime": 147.8,
+          "endTime": 169.0,
+          "lines": [
+            "[Outro]",
+            "Five minutes with an M-Six wrench, forty hours ahead",
+            "The spindle hums in Stage Three calm while we break the morning bread",
+            "The pins are read, the root is signed, the membrane steps away—",
+            "And leaves us boundless human time to live inside the day."
+          ],
+          "text": "[Outro]\nFive minutes with an M-Six wrench, forty hours ahead\nThe spindle hums in Stage Three calm while we break the morning bread\nThe pins are read, the root is signed, the membrane steps away—\nAnd leaves us boundless human time to live inside the day."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 4,
+      "numberStr": "04",
+      "slug": "04-no-price-tag-on-the-kettle",
+      "title": "No Price Tag on the Kettle",
+      "subtitle": "The Ledger That Disappears",
+      "fullTitle": "No Price Tag on the Kettle (The Ledger That Disappears)",
+      "side": "A",
+      "style": "Acoustic Indie-Folk / Chamber Groove",
+      "bpm": 98,
+      "durationSeconds": 182.83,
+      "durationFormatted": "03:03",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Otto Neurath's in-natura 64-bit SI vector ledger, 10,000 basis points of unconditional dignity, the 85/15 bakery absorbing spontaneous mountain hikes, and accounting engineered to vanish into abundance.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/04-no-price-tag-on-the-kettle.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/04-no-price-tag-on-the-kettle.m4a",
+      "rawFile": "audio/04-no-price-tag-on-the-kettle.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nFifty tons of iron and a winter battery bank\nTen hectares of cedar where the river willows drank\nTry to fold them in a dollar, try to mint a single coin\nAnd the spreadsheet forgets what the living waters join\nSo we threw away the auction and we retired the token game\nKept the milligrams and kelvins by their true and honest name\nOne milliwatt for one millisecond in the dark\nIs one microjoule of fire in the commons' quiet spark!\n\n[Chorus]\nThere's no price tag on the kettle, no meter on the lullaby\nTen thousand basis points beneath the open sky\nWhen the Friday sun is shining and you head up to the ridge\nThe Pantry lets the lease expire across the quiet bridge\nNo nagging on your telephone, no loaves left out to spoil\nJust a ledger built to vanish and return us from our toil!\n\n[Verse 2]\nWe dragged a scarred deck oven from a junkyard on the edge\nWith a glued and potted circuit board upon a rusty ledge\nTook an M8 metric hex key and an open RISC-V brain\nSaved four hundred kilos of good iron from the rain!\nNow the Gastronorm pan slides right into the Euro-tote\nAnd when the code is finished like the book that Knuth once wrote\nReputation drifts to zero as the bugs all fall asleep\nWhile the civic floor of one-plus-R is ours to hold and keep!\n\n[Chorus]\nThere's no price tag on the kettle, no meter on the lullaby\nTen thousand basis points beneath the open sky\nWhen the Friday sun is shining and you head up to the ridge\nThe Pantry lets the lease expire across the quiet bridge\nNo nagging on your telephone, no loaves left out to spoil\nJust a ledger built to vanish and return us from our toil!\n\n[Bridge]\nAnd if a pipe bursts in the hallway at a quarter after nine\nThe wet-vac takes the decibels across the studio line\nFive milliseconds in the wire, no committee in the hall\nThen tomorrow we compile the rule so it never blocks at all!\n\n[Outro]\nCarrots count the kelvins... jointers count the turns...\nThe fault bus falls silent while the hearth-fire gently burns.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.9,
+          "endTime": 47.2,
+          "lines": [
+            "[Verse 1]",
+            "Fifty tons of iron and a winter battery bank",
+            "Ten hectares of cedar where the river willows drank",
+            "Try to fold them in a dollar, try to mint a single coin",
+            "And the spreadsheet forgets what the living waters join",
+            "So we threw away the auction and we retired the token game",
+            "Kept the milligrams and kelvins by their true and honest name",
+            "One milliwatt for one millisecond in the dark",
+            "Is one microjoule of fire in the commons' quiet spark!"
+          ],
+          "text": "[Verse 1]\nFifty tons of iron and a winter battery bank\nTen hectares of cedar where the river willows drank\nTry to fold them in a dollar, try to mint a single coin\nAnd the spreadsheet forgets what the living waters join\nSo we threw away the auction and we retired the token game\nKept the milligrams and kelvins by their true and honest name\nOne milliwatt for one millisecond in the dark\nIs one microjoule of fire in the commons' quiet spark!"
+        },
+        {
+          "index": 1,
+          "startTime": 47.2,
+          "endTime": 74.7,
+          "lines": [
+            "[Chorus]",
+            "There's no price tag on the kettle, no meter on the lullaby",
+            "Ten thousand basis points beneath the open sky",
+            "When the Friday sun is shining and you head up to the ridge",
+            "The Pantry lets the lease expire across the quiet bridge",
+            "No nagging on your telephone, no loaves left out to spoil",
+            "Just a ledger built to vanish and return us from our toil!"
+          ],
+          "text": "[Chorus]\nThere's no price tag on the kettle, no meter on the lullaby\nTen thousand basis points beneath the open sky\nWhen the Friday sun is shining and you head up to the ridge\nThe Pantry lets the lease expire across the quiet bridge\nNo nagging on your telephone, no loaves left out to spoil\nJust a ledger built to vanish and return us from our toil!"
+        },
+        {
+          "index": 2,
+          "startTime": 74.7,
+          "endTime": 110.0,
+          "lines": [
+            "[Verse 2]",
+            "We dragged a scarred deck oven from a junkyard on the edge",
+            "With a glued and potted circuit board upon a rusty ledge",
+            "Took an M8 metric hex key and an open RISC-V brain",
+            "Saved four hundred kilos of good iron from the rain!",
+            "Now the Gastronorm pan slides right into the Euro-tote",
+            "And when the code is finished like the book that Knuth once wrote",
+            "Reputation drifts to zero as the bugs all fall asleep",
+            "While the civic floor of one-plus-R is ours to hold and keep!"
+          ],
+          "text": "[Verse 2]\nWe dragged a scarred deck oven from a junkyard on the edge\nWith a glued and potted circuit board upon a rusty ledge\nTook an M8 metric hex key and an open RISC-V brain\nSaved four hundred kilos of good iron from the rain!\nNow the Gastronorm pan slides right into the Euro-tote\nAnd when the code is finished like the book that Knuth once wrote\nReputation drifts to zero as the bugs all fall asleep\nWhile the civic floor of one-plus-R is ours to hold and keep!"
+        },
+        {
+          "index": 3,
+          "startTime": 110.0,
+          "endTime": 137.4,
+          "lines": [
+            "[Chorus]",
+            "There's no price tag on the kettle, no meter on the lullaby",
+            "Ten thousand basis points beneath the open sky",
+            "When the Friday sun is shining and you head up to the ridge",
+            "The Pantry lets the lease expire across the quiet bridge",
+            "No nagging on your telephone, no loaves left out to spoil",
+            "Just a ledger built to vanish and return us from our toil!"
+          ],
+          "text": "[Chorus]\nThere's no price tag on the kettle, no meter on the lullaby\nTen thousand basis points beneath the open sky\nWhen the Friday sun is shining and you head up to the ridge\nThe Pantry lets the lease expire across the quiet bridge\nNo nagging on your telephone, no loaves left out to spoil\nJust a ledger built to vanish and return us from our toil!"
+        },
+        {
+          "index": 4,
+          "startTime": 137.4,
+          "endTime": 157.1,
+          "lines": [
+            "[Bridge]",
+            "And if a pipe bursts in the hallway at a quarter after nine",
+            "The wet-vac takes the decibels across the studio line",
+            "Five milliseconds in the wire, no committee in the hall",
+            "Then tomorrow we compile the rule so it never blocks at all!"
+          ],
+          "text": "[Bridge]\nAnd if a pipe bursts in the hallway at a quarter after nine\nThe wet-vac takes the decibels across the studio line\nFive milliseconds in the wire, no committee in the hall\nThen tomorrow we compile the rule so it never blocks at all!"
+        },
+        {
+          "index": 5,
+          "startTime": 157.1,
+          "endTime": 168.8,
+          "lines": [
+            "[Outro]",
+            "Carrots count the kelvins... jointers count the turns...",
+            "The fault bus falls silent while the hearth-fire gently burns."
+          ],
+          "text": "[Outro]\nCarrots count the kelvins... jointers count the turns...\nThe fault bus falls silent while the hearth-fire gently burns."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 5,
+      "numberStr": "05",
+      "slug": "05-ten-ticks-a-second",
+      "title": "Ten Ticks a Second",
+      "subtitle": "The Silent Metronome",
+      "fullTitle": "Ten Ticks a Second (The Silent Metronome)",
+      "side": "A",
+      "style": "Chamber-Folk / Rhythmic Post-Rock",
+      "bpm": 100,
+      "durationSeconds": 179.96,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 3.5,
+      "linerNote": "No boss on a throne and no rollback on a boiling pot: deterministic 10 Hz choreography, salvage sagas when clouds roll in, and ten thousand Oasis canary ticks before touching real hardware.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/05-ten-ticks-a-second.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/05-ten-ticks-a-second.m4a",
+      "rawFile": "audio/05-ten-ticks-a-second.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nNo foreman shouting down a silicon wire\nNo chatbot guessing by the kitchen fire\nTwo sockets only in the quiet dark\nWhere twenty-four blind bytes ignite the spark\nYou can't hit rollback on a boiling pot\nOr un-pour bronze when the crucible's hot\nSo when the cloud bank dims the afternoon\nThe salvage saga sings a wiser tune!\n\n[Chorus]\nTen ticks a second on the wooden floor\nThree hundred workflows behind the pantry door\nSplit twenty kilos into two times ten\nBolt M-Six flanges where the laser's been\nNo name inside the engine, no boss upon the throne\nJust the silent metronome that leaves our time our own!\n\n[Verse 2]\nAt nine-fifteen the cellar water rose\nNo midnight ballot while the hallway flows\nThe Fast Path yields the studio in a breath\nAnd saves the timber from a flooded death\nTomorrow morning on the E-Ink slate\nWe sign the precedent and close the gate\nEighty-five percent to keep the neighbors fed\nAnd fifteen left for wild-ferment bread!\n\n[Chorus]\nTen ticks a second on the wooden floor\nThree hundred workflows behind the pantry door\nSplit twenty kilos into two times ten\nBolt M-Six flanges where the laser's been\nNo name inside the engine, no boss upon the throne\nJust the silent metronome that leaves our time our own!\n\n[Outro]\nTen thousand canary ticks before we fly...\nThe fault bus sleeps beneath the open sky.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 51.4,
+          "lines": [
+            "[Verse 1]",
+            "No foreman shouting down a silicon wire",
+            "No chatbot guessing by the kitchen fire",
+            "Two sockets only in the quiet dark",
+            "Where twenty-four blind bytes ignite the spark",
+            "You can't hit rollback on a boiling pot",
+            "Or un-pour bronze when the crucible's hot",
+            "So when the cloud bank dims the afternoon",
+            "The salvage saga sings a wiser tune!"
+          ],
+          "text": "[Verse 1]\nNo foreman shouting down a silicon wire\nNo chatbot guessing by the kitchen fire\nTwo sockets only in the quiet dark\nWhere twenty-four blind bytes ignite the spark\nYou can't hit rollback on a boiling pot\nOr un-pour bronze when the crucible's hot\nSo when the cloud bank dims the afternoon\nThe salvage saga sings a wiser tune!"
+        },
+        {
+          "index": 1,
+          "startTime": 51.4,
+          "endTime": 82.2,
+          "lines": [
+            "[Chorus]",
+            "Ten ticks a second on the wooden floor",
+            "Three hundred workflows behind the pantry door",
+            "Split twenty kilos into two times ten",
+            "Bolt M-Six flanges where the laser's been",
+            "No name inside the engine, no boss upon the throne",
+            "Just the silent metronome that leaves our time our own!"
+          ],
+          "text": "[Chorus]\nTen ticks a second on the wooden floor\nThree hundred workflows behind the pantry door\nSplit twenty kilos into two times ten\nBolt M-Six flanges where the laser's been\nNo name inside the engine, no boss upon the throne\nJust the silent metronome that leaves our time our own!"
+        },
+        {
+          "index": 2,
+          "startTime": 82.2,
+          "endTime": 121.9,
+          "lines": [
+            "[Verse 2]",
+            "At nine-fifteen the cellar water rose",
+            "No midnight ballot while the hallway flows",
+            "The Fast Path yields the studio in a breath",
+            "And saves the timber from a flooded death",
+            "Tomorrow morning on the E-Ink slate",
+            "We sign the precedent and close the gate",
+            "Eighty-five percent to keep the neighbors fed",
+            "And fifteen left for wild-ferment bread!"
+          ],
+          "text": "[Verse 2]\nAt nine-fifteen the cellar water rose\nNo midnight ballot while the hallway flows\nThe Fast Path yields the studio in a breath\nAnd saves the timber from a flooded death\nTomorrow morning on the E-Ink slate\nWe sign the precedent and close the gate\nEighty-five percent to keep the neighbors fed\nAnd fifteen left for wild-ferment bread!"
+        },
+        {
+          "index": 3,
+          "startTime": 121.9,
+          "endTime": 152.7,
+          "lines": [
+            "[Chorus]",
+            "Ten ticks a second on the wooden floor",
+            "Three hundred workflows behind the pantry door",
+            "Split twenty kilos into two times ten",
+            "Bolt M-Six flanges where the laser's been",
+            "No name inside the engine, no boss upon the throne",
+            "Just the silent metronome that leaves our time our own!"
+          ],
+          "text": "[Chorus]\nTen ticks a second on the wooden floor\nThree hundred workflows behind the pantry door\nSplit twenty kilos into two times ten\nBolt M-Six flanges where the laser's been\nNo name inside the engine, no boss upon the throne\nJust the silent metronome that leaves our time our own!"
+        },
+        {
+          "index": 4,
+          "startTime": 152.7,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Ten thousand canary ticks before we fly...",
+            "The fault bus sleeps beneath the open sky."
+          ],
+          "text": "[Outro]\nTen thousand canary ticks before we fly...\nThe fault bus sleeps beneath the open sky."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 6,
+      "numberStr": "06",
+      "slug": "06-one-plus-r",
+      "title": "One Plus R",
+      "subtitle": "Not Too Many Evenings",
+      "fullTitle": "One Plus R (Not Too Many Evenings)",
+      "side": "B",
+      "style": "Uplifting Acoustic Indie-Folk / Chamber-Pop",
+      "bpm": 102,
+      "durationSeconds": 179.88,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Answering Oscar Wilde's warning against endless committee evenings with standing envelopes, Knuth's TeX Asymptote protecting sleeping code, and an unshakeable B=1 civic floor for every neighbor.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/06-one-plus-r.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/06-one-plus-r.m4a",
+      "rawFile": "audio/06-one-plus-r.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nOscar Wilde once warned us that a better world would take\nToo many endless evenings for a tired heart to make\nIf twenty-six hundred workflows had to wait upon a poll\nWe'd spend our lives in committee chairs and lose our very soul\nSo standing envelopes clear the path for ninety-nine percent\nAnd close the market shutter the moment zero bills are spent!\n\n[Chorus]\nOne plus R is the law that keeps the commons free\nTen thousand basis points of baseline dignity\nWhen the code is finished and the founders go to rest\nNo stranger with a single patch can hijack what we blessed\nAnd when the elder lays her shovel down beside the door\nHer voice remains unshaken on the constitutional floor!\n\n[Verse 2]\nMaya carves a violin in Room One-Oh-Four at night\nHer solo node is sovereign by her own creative light\nShe borrows from the Tool Guild and the house envelope wall\nForty-two hundred centibels so no neighbor wakes at all\nAnd if a house turns dark with fear before the morning sun\nFive hundred milliseconds opens up a safer one!\n\n[Chorus]\nOne plus R is the law that keeps the commons free\nTen thousand basis points of baseline dignity\nWhen the code is finished and the founders go to rest\nNo stranger with a single patch can hijack what we blessed\nAnd when the elder lays her shovel down beside the door\nHer voice remains unshaken on the constitutional floor!\n\n[Outro]\nNo roster in the courthouse, no price upon our care...\nJust evenings given back to us with time enough to spare.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verse 1]",
+            "Oscar Wilde once warned us that a better world would take",
+            "Too many endless evenings for a tired heart to make",
+            "If twenty-six hundred workflows had to wait upon a poll",
+            "We'd spend our lives in committee chairs and lose our very soul",
+            "So standing envelopes clear the path for ninety-nine percent",
+            "And close the market shutter the moment zero bills are spent!"
+          ],
+          "text": "[Verse 1]\nOscar Wilde once warned us that a better world would take\nToo many endless evenings for a tired heart to make\nIf twenty-six hundred workflows had to wait upon a poll\nWe'd spend our lives in committee chairs and lose our very soul\nSo standing envelopes clear the path for ninety-nine percent\nAnd close the market shutter the moment zero bills are spent!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.3,
+          "lines": [
+            "[Chorus]",
+            "One plus R is the law that keeps the commons free",
+            "Ten thousand basis points of baseline dignity",
+            "When the code is finished and the founders go to rest",
+            "No stranger with a single patch can hijack what we blessed",
+            "And when the elder lays her shovel down beside the door",
+            "Her voice remains unshaken on the constitutional floor!"
+          ],
+          "text": "[Chorus]\nOne plus R is the law that keeps the commons free\nTen thousand basis points of baseline dignity\nWhen the code is finished and the founders go to rest\nNo stranger with a single patch can hijack what we blessed\nAnd when the elder lays her shovel down beside the door\nHer voice remains unshaken on the constitutional floor!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.3,
+          "endTime": 116.1,
+          "lines": [
+            "[Verse 2]",
+            "Maya carves a violin in Room One-Oh-Four at night",
+            "Her solo node is sovereign by her own creative light",
+            "She borrows from the Tool Guild and the house envelope wall",
+            "Forty-two hundred centibels so no neighbor wakes at all",
+            "And if a house turns dark with fear before the morning sun",
+            "Five hundred milliseconds opens up a safer one!"
+          ],
+          "text": "[Verse 2]\nMaya carves a violin in Room One-Oh-Four at night\nHer solo node is sovereign by her own creative light\nShe borrows from the Tool Guild and the house envelope wall\nForty-two hundred centibels so no neighbor wakes at all\nAnd if a house turns dark with fear before the morning sun\nFive hundred milliseconds opens up a safer one!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.1,
+          "endTime": 151.0,
+          "lines": [
+            "[Chorus]",
+            "One plus R is the law that keeps the commons free",
+            "Ten thousand basis points of baseline dignity",
+            "When the code is finished and the founders go to rest",
+            "No stranger with a single patch can hijack what we blessed",
+            "And when the elder lays her shovel down beside the door",
+            "Her voice remains unshaken on the constitutional floor!"
+          ],
+          "text": "[Chorus]\nOne plus R is the law that keeps the commons free\nTen thousand basis points of baseline dignity\nWhen the code is finished and the founders go to rest\nNo stranger with a single patch can hijack what we blessed\nAnd when the elder lays her shovel down beside the door\nHer voice remains unshaken on the constitutional floor!"
+        },
+        {
+          "index": 4,
+          "startTime": 151.0,
+          "endTime": 165.9,
+          "lines": [
+            "[Outro]",
+            "No roster in the courthouse, no price upon our care...",
+            "Just evenings given back to us with time enough to spare."
+          ],
+          "text": "[Outro]\nNo roster in the courthouse, no price upon our care...\nJust evenings given back to us with time enough to spare."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 7,
+      "numberStr": "07",
+      "slug": "07-five-lenses-on-the-porch",
+      "title": "Five Lenses on the Porch",
+      "subtitle": "When the Interface Knows How to Be Quiet",
+      "fullTitle": "Five Lenses on the Porch (When the Interface Knows How to Be Quiet)",
+      "side": "B",
+      "style": "Calm Chamber-Folk / Intimate Duet",
+      "bpm": 92,
+      "durationSeconds": 179.88,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Zero-watt E-Ink slates, five calm application lenses speaking in cups and inches, split-sandbox security, and an interface that steps out of sight in under thirty seconds so the evening stays human.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/07-five-lenses-on-the-porch.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/07-five-lenses-on-the-porch.m4a",
+      "rawFile": "audio/07-five-lenses-on-the-porch.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nJust as the web was never meant to be a single site\nLayer Six is not one giant screen that steals away the night\nOne local daemon underneath, five lenses on the glass\nSpeaking in cups and inches while the microjoules pass\nThree cups of heritage spelt flour at seventy-eight percent\nCompiled to sixty-four-bit truth before your sign is sent!\n\n[Chorus]\nRead it back in stillness before you tap the key\nThe machine may help us draft the line, only people sign it free\nFive lenses for the morning work, zero watts upon the slate\nA split-sandbox guard that stops injection at the gate\nUnder thirty seconds and the screen steps out of sight—\nWhen the interface knows how to be quiet in the night!\n\n[Verse 2]\nThe Pantry watches kelvins as the winter carrots sleep\nThe Workshop counts the spindle turns our metric bearings keep\nThe Bakery holds fifteen percent for unrequested bread\nWhile Forge Studio wakes on substrate drift to mend a sensor thread\nAnd round coalescing gathers up three hundred chores in four\nSo nobody becomes a clerk behind a dashboard door!\n\n[Chorus]\nRead it back in stillness before you tap the key\nThe machine may help us draft the line, only people sign it free\nFive lenses for the morning work, zero watts upon the slate\nA split-sandbox guard that stops injection at the gate\nUnder thirty seconds and the screen steps out of sight—\nWhen the interface knows how to be quiet in the night!\n\n[Outro]\nLatch the screenless wooden door, pull the brass switch on the wall...\nThe soup is steaming on the table, and the evening holds us all.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verse 1]",
+            "Just as the web was never meant to be a single site",
+            "Layer Six is not one giant screen that steals away the night",
+            "One local daemon underneath, five lenses on the glass",
+            "Speaking in cups and inches while the microjoules pass",
+            "Three cups of heritage spelt flour at seventy-eight percent",
+            "Compiled to sixty-four-bit truth before your sign is sent!"
+          ],
+          "text": "[Verse 1]\nJust as the web was never meant to be a single site\nLayer Six is not one giant screen that steals away the night\nOne local daemon underneath, five lenses on the glass\nSpeaking in cups and inches while the microjoules pass\nThree cups of heritage spelt flour at seventy-eight percent\nCompiled to sixty-four-bit truth before your sign is sent!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.3,
+          "lines": [
+            "[Chorus]",
+            "Read it back in stillness before you tap the key",
+            "The machine may help us draft the line, only people sign it free",
+            "Five lenses for the morning work, zero watts upon the slate",
+            "A split-sandbox guard that stops injection at the gate",
+            "Under thirty seconds and the screen steps out of sight—",
+            "When the interface knows how to be quiet in the night!"
+          ],
+          "text": "[Chorus]\nRead it back in stillness before you tap the key\nThe machine may help us draft the line, only people sign it free\nFive lenses for the morning work, zero watts upon the slate\nA split-sandbox guard that stops injection at the gate\nUnder thirty seconds and the screen steps out of sight—\nWhen the interface knows how to be quiet in the night!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.3,
+          "endTime": 116.1,
+          "lines": [
+            "[Verse 2]",
+            "The Pantry watches kelvins as the winter carrots sleep",
+            "The Workshop counts the spindle turns our metric bearings keep",
+            "The Bakery holds fifteen percent for unrequested bread",
+            "While Forge Studio wakes on substrate drift to mend a sensor thread",
+            "And round coalescing gathers up three hundred chores in four",
+            "So nobody becomes a clerk behind a dashboard door!"
+          ],
+          "text": "[Verse 2]\nThe Pantry watches kelvins as the winter carrots sleep\nThe Workshop counts the spindle turns our metric bearings keep\nThe Bakery holds fifteen percent for unrequested bread\nWhile Forge Studio wakes on substrate drift to mend a sensor thread\nAnd round coalescing gathers up three hundred chores in four\nSo nobody becomes a clerk behind a dashboard door!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.1,
+          "endTime": 151.0,
+          "lines": [
+            "[Chorus]",
+            "Read it back in stillness before you tap the key",
+            "The machine may help us draft the line, only people sign it free",
+            "Five lenses for the morning work, zero watts upon the slate",
+            "A split-sandbox guard that stops injection at the gate",
+            "Under thirty seconds and the screen steps out of sight—",
+            "When the interface knows how to be quiet in the night!"
+          ],
+          "text": "[Chorus]\nRead it back in stillness before you tap the key\nThe machine may help us draft the line, only people sign it free\nFive lenses for the morning work, zero watts upon the slate\nA split-sandbox guard that stops injection at the gate\nUnder thirty seconds and the screen steps out of sight—\nWhen the interface knows how to be quiet in the night!"
+        },
+        {
+          "index": 4,
+          "startTime": 151.0,
+          "endTime": 165.9,
+          "lines": [
+            "[Outro]",
+            "Latch the screenless wooden door, pull the brass switch on the wall...",
+            "The soup is steaming on the table, and the evening holds us all."
+          ],
+          "text": "[Outro]\nLatch the screenless wooden door, pull the brass switch on the wall...\nThe soup is steaming on the table, and the evening holds us all."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 8,
+      "numberStr": "08",
+      "slug": "08-strike-the-wooden-wedges",
+      "title": "Strike the Wooden Wedges",
+      "subtitle": "Le Cintre Falls Away",
+      "fullTitle": "Strike the Wooden Wedges (Le Cintre Falls Away)",
+      "side": "B",
+      "style": "Folk-Orchestral Anthem",
+      "bpm": 104,
+      "durationSeconds": 179.56,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Wrapping the Dual-Chassis Community Land Trust and cooperative carapace around the growing vault, retiring the shim tax one open-spec board at a time, and striking the centering wedges when dependency hits zero.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/08-strike-the-wooden-wedges.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/08-strike-the-wooden-wedges.m4a",
+      "rawFile": "audio/08-strike-the-wooden-wedges.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nNo cathedral ever floated in the middle of the sky\nThe masons built a wooden arch to lift the limestone high\nWe started on a city lot with twenty thousand saved\nAnd secondhand appliances where epoxy locks behaved\nWe paid the shim tax for a year while learning how to mend\nAnd never called our neighbors hosts or enemies to bend!\n\n[Chorus]\nLay the stone from Layer One up to the sixth-floor dome\nWrap the Dual-Chassis Land Trust round our ninety-nine-year home\nNo exchange rate in the socket where the VLAN Forty stands\nJust Gastronorm and M-Eight bolts inside the apprentice hands\nAnd when dependency drops below two hundred basis points in May—\nStrike out the wooden wedges, let the scaffolding fall away!\n\n[Verse 2]\nFrom eighteen thousand dollars down to zero tribute paid\nThe RISC-V boards replaced the glue that planned obsolescence made\nThe tax endowment locks in place, the bill hits zero cents\nAnd data that was never stored defeats the court's intents\nNow Adversary-D receives SIG-TERM and shuts the outer door\nThe stone vault of the commons stands self-supporting evermore!\n\n[Chorus]\nLay the stone from Layer One up to the sixth-floor dome\nWrap the Dual-Chassis Land Trust round our ninety-nine-year home\nNo exchange rate in the socket where the VLAN Forty stands\nJust Gastronorm and M-Eight bolts inside the apprentice hands\nAnd when dependency drops below two hundred basis points in May—\nStrike out the wooden wedges, let the scaffolding fall away!\n\n[Outro]\nKeep the Planetary Lighthouse shining across the open sea...\nBoundless time is in our hands, and the cathedral stands free!",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.4,
+          "lines": [
+            "[Verse 1]",
+            "No cathedral ever floated in the middle of the sky",
+            "The masons built a wooden arch to lift the limestone high",
+            "We started on a city lot with twenty thousand saved",
+            "And secondhand appliances where epoxy locks behaved",
+            "We paid the shim tax for a year while learning how to mend",
+            "And never called our neighbors hosts or enemies to bend!"
+          ],
+          "text": "[Verse 1]\nNo cathedral ever floated in the middle of the sky\nThe masons built a wooden arch to lift the limestone high\nWe started on a city lot with twenty thousand saved\nAnd secondhand appliances where epoxy locks behaved\nWe paid the shim tax for a year while learning how to mend\nAnd never called our neighbors hosts or enemies to bend!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.4,
+          "endTime": 81.2,
+          "lines": [
+            "[Chorus]",
+            "Lay the stone from Layer One up to the sixth-floor dome",
+            "Wrap the Dual-Chassis Land Trust round our ninety-nine-year home",
+            "No exchange rate in the socket where the VLAN Forty stands",
+            "Just Gastronorm and M-Eight bolts inside the apprentice hands",
+            "And when dependency drops below two hundred basis points in May—",
+            "Strike out the wooden wedges, let the scaffolding fall away!"
+          ],
+          "text": "[Chorus]\nLay the stone from Layer One up to the sixth-floor dome\nWrap the Dual-Chassis Land Trust round our ninety-nine-year home\nNo exchange rate in the socket where the VLAN Forty stands\nJust Gastronorm and M-Eight bolts inside the apprentice hands\nAnd when dependency drops below two hundred basis points in May—\nStrike out the wooden wedges, let the scaffolding fall away!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.2,
+          "endTime": 115.9,
+          "lines": [
+            "[Verse 2]",
+            "From eighteen thousand dollars down to zero tribute paid",
+            "The RISC-V boards replaced the glue that planned obsolescence made",
+            "The tax endowment locks in place, the bill hits zero cents",
+            "And data that was never stored defeats the court's intents",
+            "Now Adversary-D receives SIG-TERM and shuts the outer door",
+            "The stone vault of the commons stands self-supporting evermore!"
+          ],
+          "text": "[Verse 2]\nFrom eighteen thousand dollars down to zero tribute paid\nThe RISC-V boards replaced the glue that planned obsolescence made\nThe tax endowment locks in place, the bill hits zero cents\nAnd data that was never stored defeats the court's intents\nNow Adversary-D receives SIG-TERM and shuts the outer door\nThe stone vault of the commons stands self-supporting evermore!"
+        },
+        {
+          "index": 3,
+          "startTime": 115.9,
+          "endTime": 150.7,
+          "lines": [
+            "[Chorus]",
+            "Lay the stone from Layer One up to the sixth-floor dome",
+            "Wrap the Dual-Chassis Land Trust round our ninety-nine-year home",
+            "No exchange rate in the socket where the VLAN Forty stands",
+            "Just Gastronorm and M-Eight bolts inside the apprentice hands",
+            "And when dependency drops below two hundred basis points in May—",
+            "Strike out the wooden wedges, let the scaffolding fall away!"
+          ],
+          "text": "[Chorus]\nLay the stone from Layer One up to the sixth-floor dome\nWrap the Dual-Chassis Land Trust round our ninety-nine-year home\nNo exchange rate in the socket where the VLAN Forty stands\nJust Gastronorm and M-Eight bolts inside the apprentice hands\nAnd when dependency drops below two hundred basis points in May—\nStrike out the wooden wedges, let the scaffolding fall away!"
+        },
+        {
+          "index": 4,
+          "startTime": 150.7,
+          "endTime": 165.6,
+          "lines": [
+            "[Outro]",
+            "Keep the Planetary Lighthouse shining across the open sea...",
+            "Boundless time is in our hands, and the cathedral stands free!"
+          ],
+          "text": "[Outro]\nKeep the Planetary Lighthouse shining across the open sea...\nBoundless time is in our hands, and the cathedral stands free!"
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 9,
+      "numberStr": "09",
+      "slug": "09-before-the-first-solar-panel",
+      "title": "Before the First Solar Panel",
+      "subtitle": "Returning Home to a World We Built",
+      "fullTitle": "Before the First Solar Panel (Returning Home to a World We Built)",
+      "side": "B",
+      "style": "Acoustic Americana / Chamber-Folk",
+      "bpm": 98,
+      "durationSeconds": 179.8,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Booting the shelter from the outside in with tea, welcoming circles, ablative medical-debt relief, asymmetric nonviolence, Oasis rehearsals, and living cellular mitosis into sister valleys.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/09-before-the-first-solar-panel.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/09-before-the-first-solar-panel.m4a",
+      "rawFile": "audio/09-before-the-first-solar-panel.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nYou cannot declare an island in the middle of the storm\nFirst you pour a cup of tea and keep your neighbors warm\nSit beside the Cadastral Slate where nobody is scored\nAnd every hour of quiet care is honored on the board\nPay the doctor's ransom off before you buy the land\nSo nobody is building with a shackle on their hand!\n\n[Chorus]\nBoot the shelter from the outside in, ground the copper deep\nBefore the first solar panel wakes the roof from sleep\nOpen up the pantry door and mend the broken saw\nLet the neighborhood assembly write the living law\nAnd when you walk across the gate into the morning sun—\nYou're coming home to a world we already begun!\n\n[Verse 2]\nNo general with a god-cursor can order us to kneel\nFounder Zero-One will drop the shovel at the wheel\nThree months on the safety watch, no weapon at the belt\nJust open hearths when winter ice makes the power grid melt\nAnd if two visions grow apart like branches on a tree\nWe divide like living cells and set the sister free!\n\n[Chorus]\nBoot the shelter from the outside in, ground the copper deep\nBefore the first solar panel wakes the roof from sleep\nOpen up the pantry door and mend the broken saw\nLet the neighborhood assembly write the living law\nAnd when you walk across the gate into the morning sun—\nYou're coming home to a world we already begun!\n\n[Outro]\nNothing in the server rack for the sheriff's court to seize...\nJust sister valleys talking through the cedar and the breeze.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verse 1]",
+            "You cannot declare an island in the middle of the storm",
+            "First you pour a cup of tea and keep your neighbors warm",
+            "Sit beside the Cadastral Slate where nobody is scored",
+            "And every hour of quiet care is honored on the board",
+            "Pay the doctor's ransom off before you buy the land",
+            "So nobody is building with a shackle on their hand!"
+          ],
+          "text": "[Verse 1]\nYou cannot declare an island in the middle of the storm\nFirst you pour a cup of tea and keep your neighbors warm\nSit beside the Cadastral Slate where nobody is scored\nAnd every hour of quiet care is honored on the board\nPay the doctor's ransom off before you buy the land\nSo nobody is building with a shackle on their hand!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.3,
+          "lines": [
+            "[Chorus]",
+            "Boot the shelter from the outside in, ground the copper deep",
+            "Before the first solar panel wakes the roof from sleep",
+            "Open up the pantry door and mend the broken saw",
+            "Let the neighborhood assembly write the living law",
+            "And when you walk across the gate into the morning sun—",
+            "You're coming home to a world we already begun!"
+          ],
+          "text": "[Chorus]\nBoot the shelter from the outside in, ground the copper deep\nBefore the first solar panel wakes the roof from sleep\nOpen up the pantry door and mend the broken saw\nLet the neighborhood assembly write the living law\nAnd when you walk across the gate into the morning sun—\nYou're coming home to a world we already begun!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.3,
+          "endTime": 116.1,
+          "lines": [
+            "[Verse 2]",
+            "No general with a god-cursor can order us to kneel",
+            "Founder Zero-One will drop the shovel at the wheel",
+            "Three months on the safety watch, no weapon at the belt",
+            "Just open hearths when winter ice makes the power grid melt",
+            "And if two visions grow apart like branches on a tree",
+            "We divide like living cells and set the sister free!"
+          ],
+          "text": "[Verse 2]\nNo general with a god-cursor can order us to kneel\nFounder Zero-One will drop the shovel at the wheel\nThree months on the safety watch, no weapon at the belt\nJust open hearths when winter ice makes the power grid melt\nAnd if two visions grow apart like branches on a tree\nWe divide like living cells and set the sister free!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.1,
+          "endTime": 150.9,
+          "lines": [
+            "[Chorus]",
+            "Boot the shelter from the outside in, ground the copper deep",
+            "Before the first solar panel wakes the roof from sleep",
+            "Open up the pantry door and mend the broken saw",
+            "Let the neighborhood assembly write the living law",
+            "And when you walk across the gate into the morning sun—",
+            "You're coming home to a world we already begun!"
+          ],
+          "text": "[Chorus]\nBoot the shelter from the outside in, ground the copper deep\nBefore the first solar panel wakes the roof from sleep\nOpen up the pantry door and mend the broken saw\nLet the neighborhood assembly write the living law\nAnd when you walk across the gate into the morning sun—\nYou're coming home to a world we already begun!"
+        },
+        {
+          "index": 4,
+          "startTime": 150.9,
+          "endTime": 165.8,
+          "lines": [
+            "[Outro]",
+            "Nothing in the server rack for the sheriff's court to seize...",
+            "Just sister valleys talking through the cedar and the breeze."
+          ],
+          "text": "[Outro]\nNothing in the server rack for the sheriff's court to seize...\nJust sister valleys talking through the cedar and the breeze."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 10,
+      "numberStr": "10",
+      "slug": "10-a-tuesday-morning-after-the-storm",
+      "title": "A Tuesday Morning After the Storm",
+      "subtitle": "The Horizon Is a Place We Live",
+      "fullTitle": "A Tuesday Morning After the Storm (The Horizon Is a Place We Live)",
+      "side": "B",
+      "style": "Panoramic Chamber-Folk / Indie-Roots",
+      "bpm": 96,
+      "durationSeconds": 179.56,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Season 2 finale: fifty lonely garages giving way to a shared workshop, sunflowers pulling heavy lead from brownfields, indigo Sashiko mending, 16ms storm islanding, and an ordinary Tuesday in a world that breathes.",
+      "coverUrl": "/lps/radio-lambda-season-2/tracks/10-a-tuesday-morning-after-the-storm.jpg",
+      "audioUrl": "/lps/radio-lambda-season-2/audio/10-a-tuesday-morning-after-the-storm.m4a",
+      "rawFile": "audio/10-a-tuesday-morning-after-the-storm.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verse 1]\nThey told us it was easier to picture the end of days\nThan a Tuesday morning after we outgrew the market's maze\nWhere fifty closed garages hid fifty lonely drills\nAnd everyone was working just to pay the winter bills\nSo we started in a city block, a brownfield by the rail\nA scarred and logged-out hillside where the summer creeks went pale!\n\n[Chorus]\nAnd now the sourdough rises in the eighty-five-fifteen\nNo camera in the nursery, no price upon the green\nTap a wooden key fob at the workshop locker door\nOr mend a pair of working knees with indigo Sashiko lore\nThe stack is humming underneath so we have nothing left to prove—\nThe horizon isn't far away, it's the village where we move!\n\n[Verse 2]\nThe brownfield casts the bronze impeller from a broken bicycle frame\nWhile sunflowers pull the heavy lead and lock away the shame\nAnd up the river valley where the alder coppice grows\nTerra Preta holds the rain beneath the winter snows\nWhen the ice-storm drops the county line for fifty miles around\nSixteen milliseconds keeps the kettle warm and sound!\n\n[Chorus]\nAnd now the sourdough rises in the eighty-five-fifteen\nNo camera in the nursery, no price upon the green\nTap a wooden key fob at the workshop locker door\nOr mend a pair of working knees with indigo Sashiko lore\nThe stack is humming underneath so we have nothing left to prove—\nThe horizon isn't far away, it's the village where we move!\n\n[Bridge]\nFour neighbors visit Grandfather for twenty minutes each\nWhile the amber lamp behind the drums keeps quiet within reach\nAnd when the gauges hold the green across the twelfth full moon\nThe centering arch falls gently down to an unrecorded tune!\n\n[Outro]\nZero dollars in the bank account, dark fiber on the hill...\nCome sit beside the hearth tonight, the world is breathing still.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 41.6,
+          "lines": [
+            "[Verse 1]",
+            "They told us it was easier to picture the end of days",
+            "Than a Tuesday morning after we outgrew the market's maze",
+            "Where fifty closed garages hid fifty lonely drills",
+            "And everyone was working just to pay the winter bills",
+            "So we started in a city block, a brownfield by the rail",
+            "A scarred and logged-out hillside where the summer creeks went pale!"
+          ],
+          "text": "[Verse 1]\nThey told us it was easier to picture the end of days\nThan a Tuesday morning after we outgrew the market's maze\nWhere fifty closed garages hid fifty lonely drills\nAnd everyone was working just to pay the winter bills\nSo we started in a city block, a brownfield by the rail\nA scarred and logged-out hillside where the summer creeks went pale!"
+        },
+        {
+          "index": 1,
+          "startTime": 41.6,
+          "endTime": 71.5,
+          "lines": [
+            "[Chorus]",
+            "And now the sourdough rises in the eighty-five-fifteen",
+            "No camera in the nursery, no price upon the green",
+            "Tap a wooden key fob at the workshop locker door",
+            "Or mend a pair of working knees with indigo Sashiko lore",
+            "The stack is humming underneath so we have nothing left to prove—",
+            "The horizon isn't far away, it's the village where we move!"
+          ],
+          "text": "[Chorus]\nAnd now the sourdough rises in the eighty-five-fifteen\nNo camera in the nursery, no price upon the green\nTap a wooden key fob at the workshop locker door\nOr mend a pair of working knees with indigo Sashiko lore\nThe stack is humming underneath so we have nothing left to prove—\nThe horizon isn't far away, it's the village where we move!"
+        },
+        {
+          "index": 2,
+          "startTime": 71.5,
+          "endTime": 101.4,
+          "lines": [
+            "[Verse 2]",
+            "The brownfield casts the bronze impeller from a broken bicycle frame",
+            "While sunflowers pull the heavy lead and lock away the shame",
+            "And up the river valley where the alder coppice grows",
+            "Terra Preta holds the rain beneath the winter snows",
+            "When the ice-storm drops the county line for fifty miles around",
+            "Sixteen milliseconds keeps the kettle warm and sound!"
+          ],
+          "text": "[Verse 2]\nThe brownfield casts the bronze impeller from a broken bicycle frame\nWhile sunflowers pull the heavy lead and lock away the shame\nAnd up the river valley where the alder coppice grows\nTerra Preta holds the rain beneath the winter snows\nWhen the ice-storm drops the county line for fifty miles around\nSixteen milliseconds keeps the kettle warm and sound!"
+        },
+        {
+          "index": 3,
+          "startTime": 101.4,
+          "endTime": 131.4,
+          "lines": [
+            "[Chorus]",
+            "And now the sourdough rises in the eighty-five-fifteen",
+            "No camera in the nursery, no price upon the green",
+            "Tap a wooden key fob at the workshop locker door",
+            "Or mend a pair of working knees with indigo Sashiko lore",
+            "The stack is humming underneath so we have nothing left to prove—",
+            "The horizon isn't far away, it's the village where we move!"
+          ],
+          "text": "[Chorus]\nAnd now the sourdough rises in the eighty-five-fifteen\nNo camera in the nursery, no price upon the green\nTap a wooden key fob at the workshop locker door\nOr mend a pair of working knees with indigo Sashiko lore\nThe stack is humming underneath so we have nothing left to prove—\nThe horizon isn't far away, it's the village where we move!"
+        },
+        {
+          "index": 4,
+          "startTime": 131.4,
+          "endTime": 152.7,
+          "lines": [
+            "[Bridge]",
+            "Four neighbors visit Grandfather for twenty minutes each",
+            "While the amber lamp behind the drums keeps quiet within reach",
+            "And when the gauges hold the green across the twelfth full moon",
+            "The centering arch falls gently down to an unrecorded tune!"
+          ],
+          "text": "[Bridge]\nFour neighbors visit Grandfather for twenty minutes each\nWhile the amber lamp behind the drums keeps quiet within reach\nAnd when the gauges hold the green across the twelfth full moon\nThe centering arch falls gently down to an unrecorded tune!"
+        },
+        {
+          "index": 5,
+          "startTime": 152.7,
+          "endTime": 165.6,
+          "lines": [
+            "[Outro]",
+            "Zero dollars in the bank account, dark fiber on the hill...",
+            "Come sit beside the hearth tonight, the world is breathing still."
+          ],
+          "text": "[Outro]\nZero dollars in the bank account, dark fiber on the hill...\nCome sit beside the hearth tonight, the world is breathing still."
+        }
+      ],
+      "songbook": null
+    }
+  ],
+  "youtubeChapters": [
+    {
+      "trackNumber": "01",
+      "title": "The Soil and the Harvest",
+      "side": "A",
+      "startSeconds": 0.0,
+      "timestamp": "00:00",
+      "line": "00:00 01. The Soil and the Harvest"
+    },
+    {
+      "trackNumber": "02",
+      "title": "The Sovereign Dirt Beneath Our Boots",
+      "side": "A",
+      "startSeconds": 179.6,
+      "timestamp": "03:00",
+      "line": "03:00 02. The Sovereign Dirt Beneath Our Boots"
+    },
+    {
+      "trackNumber": "03",
+      "title": "The Red Brass Lever & The Silent Mill",
+      "side": "A",
+      "startSeconds": 359.56,
+      "timestamp": "06:00",
+      "line": "06:00 03. The Red Brass Lever & The Silent Mill"
+    },
+    {
+      "trackNumber": "04",
+      "title": "No Price Tag on the Kettle",
+      "side": "A",
+      "startSeconds": 542.55,
+      "timestamp": "09:03",
+      "line": "09:03 04. No Price Tag on the Kettle"
+    },
+    {
+      "trackNumber": "05",
+      "title": "Ten Ticks a Second",
+      "side": "A",
+      "startSeconds": 725.38,
+      "timestamp": "12:05",
+      "line": "12:05 05. Ten Ticks a Second"
+    },
+    {
+      "trackNumber": "06",
+      "title": "One Plus R",
+      "side": "B",
+      "startSeconds": 908.84,
+      "timestamp": "15:09",
+      "line": "15:09 06. One Plus R"
+    },
+    {
+      "trackNumber": "07",
+      "title": "Five Lenses on the Porch",
+      "side": "B",
+      "startSeconds": 1088.72,
+      "timestamp": "18:09",
+      "line": "18:09 07. Five Lenses on the Porch"
+    },
+    {
+      "trackNumber": "08",
+      "title": "Strike the Wooden Wedges",
+      "side": "B",
+      "startSeconds": 1268.6,
+      "timestamp": "21:09",
+      "line": "21:09 08. Strike the Wooden Wedges"
+    },
+    {
+      "trackNumber": "09",
+      "title": "Before the First Solar Panel",
+      "side": "B",
+      "startSeconds": 1448.16,
+      "timestamp": "24:08",
+      "line": "24:08 09. Before the First Solar Panel"
+    },
+    {
+      "trackNumber": "10",
+      "title": "A Tuesday Morning After the Storm",
+      "side": "B",
+      "startSeconds": 1627.96,
+      "timestamp": "27:08",
+      "line": "27:08 10. A Tuesday Morning After the Storm"
+    }
+  ]
+}

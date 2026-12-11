@@ -377,10 +377,45 @@ fs.writeFileSync(path.join(LP_DIR, 'album.json'), jsonString);
 fs.writeFileSync(path.join(WEB_DIR, 'album.json'), jsonString);
 fs.writeFileSync(path.join(PUBLIC_LP_DIR, 'album.json'), jsonString);
 
+// Aggregate every LP under lps/*/album.json into lps/catalog.json so multi-LP albums persist
+// and ensure tracked audio_original/ files are synced into gitignored public/lps/<slug>/audio/
+const lpsRoot = path.join(ROOT, 'lps');
+const allAlbums = [];
+for (const entry of fs.readdirSync(lpsRoot, { withFileTypes: true })) {
+  if (!entry.isDirectory()) continue;
+  const dirPath = path.join(lpsRoot, entry.name);
+  const candidate = path.join(dirPath, 'album.json');
+  if (fs.existsSync(candidate)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(candidate, 'utf8'));
+      allAlbums.push(parsed);
+      if (parsed.slug && parsed.slug !== 'gravetos-no-escuro') {
+        const origAudioDir = path.join(dirPath, 'audio_original');
+        if (fs.existsSync(origAudioDir)) {
+          const destAudioDir = path.join(ROOT, 'public', 'lps', parsed.slug, 'audio');
+          fs.mkdirSync(destAudioDir, { recursive: true });
+          for (const f of fs.readdirSync(origAudioDir)) {
+            if (f.endsWith('.m4a') || f.endsWith('.mp3') || f.endsWith('.ogg')) {
+              fs.copyFileSync(path.join(origAudioDir, f), path.join(destAudioDir, f));
+            }
+          }
+        }
+      }
+    } catch {
+      // ignore malformed
+    }
+  }
+}
+allAlbums.sort((a, b) => {
+  if (a.slug === 'gravetos-no-escuro') return -1;
+  if (b.slug === 'gravetos-no-escuro') return 1;
+  return (a.title || '').localeCompare(b.title || '');
+});
+
 const catalogData = {
   jukeboxTitle: 'Jukebox — Sala de Audição',
   jukeboxSubtitle: 'Acervo de LPs Autorais & Encartes Interativos',
-  albums: [albumData],
+  albums: allAlbums.length > 0 ? allAlbums : [albumData],
 };
 fs.writeFileSync(path.join(ROOT, 'lps', 'catalog.json'), JSON.stringify(catalogData, null, 2));
 

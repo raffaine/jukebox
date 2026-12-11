@@ -1,0 +1,1117 @@
+{
+  "id": "radio-lambda-brasil-s2",
+  "slug": "radio-lambda-brasil-s2",
+  "title": "Rádio Lambda Brasil — 2ª Temp. (Disco 1)",
+  "subtitle": "As Frequências de 48 Volts · Disco 1 (Faixas 01–10 · PT-BR)",
+  "artist": "Rádio Lambda Brasil (Theo & Maya)",
+  "year": 2026,
+  "genre": "MPB / Folk Acústico / Samba-Choro / Baião-Jazz",
+  "format": "LP Duplo — Disco 1 de 2 (Vinil 12\" & Edição Digital dos Comuns)",
+  "license": "CC BY-SA 4.0",
+  "coverUrl": "/lps/radio-lambda-brasil-s2/cover.jpg",
+  "storeCoverFile": "cover.jpg",
+  "bookletPdfUrl": "",
+  "songbookPdfUrl": "",
+  "chordShapes": {},
+  "palette": {
+    "bgPrimary": "#0d1311",
+    "bgSecondary": "#141f1c",
+    "accent": "#5bc48a",
+    "accentWarm": "#e2b25c",
+    "textMain": "#f0f2ea",
+    "textMuted": "#9ab0a5",
+    "labelSideA": "#246a51",
+    "labelSideB": "#a35a2a"
+  },
+  "epigraph": "“A tecnologia é só o solo sob a chuva que nos deita; e o florescer da vida humana é a verdadeira colheita.”",
+  "backCoverText": [
+    "Reunindo as dez canções originais da 2ª Temporada da Rádio Lambda Brasil, As Frequências de 48 Volts traduz a arquitetura das 7 Camadas d'O Coletivo em viola caipira, violão de 7 cordas, sanfona, clarinete, pandeiro e duetos vocais gravados no calor de um galpão comunitário.",
+    "No Lado A (O Chão e a Membrana), a música pisa fundo na física real: levar o Um Anel numa corrente sem colocá-lo no dedo, paredes de 400mm de taipa de pilão, 75 nanoamperes acordando uma microgrid de ferro frio ao amanhecer, o resgate da geladeira da OLX com silício RISC-V aberto e o rádio LoRa cruzando o nevoeiro da serra.",
+    "Ao virar o disco para o Lado B (O Livro, o Compasso e a Roda), a contabilidade some na abundância da padaria 85/15, os vales fecham soma zero em toada mineira, uma roda de samba-choro celebra a oficina sem patrão, o Clube da Esquina ensaia dez mil auroras no Oasis e um baião-jazz de sanfona e zabumba crava a lei do Comum: ninguém vale menos que Um — e o teto é Pi."
+  ],
+  "credits": {
+    "production": "Produzido para a Rádio Lambda Brasil (2ª Temporada) — O Coletivo · Comuns Cenário Lambda.",
+    "dedication": "Dedicado a todas as oficinas, hortas, cozinhas partilhadas e vizinhanças que transformam cuidado cotidiano em liberdade real.",
+    "masteringSpec": "AAC Estéreo 48 kHz (256 kbps) — Edição Livre dos Comuns"
+  },
+  "sides": {
+    "A": {
+      "id": "A",
+      "title": "O Chão e a Membrana",
+      "subtitle": "Faixas 01 a 05",
+      "description": "Da física da exaustão ao barramento 48V DC, black-start de 75 nA, hidrologia Keyline, geladeira livre de espionagem e malha LoRa na crista da serra.",
+      "durationSeconds": 899.6,
+      "durationFormatted": "15:00",
+      "trackNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "turnPauseSeconds": 3.5
+    },
+    "B": {
+      "id": "B",
+      "title": "O Livro, o Compasso e a Roda",
+      "subtitle": "Faixas 06 a 10",
+      "description": "Vetores SI sem preço na chaleira, soma zero entre vales, samba-choro do metrônomo silencioso, dez mil ticks no Oasis e baião-jazz da assíntota de Pi.",
+      "durationSeconds": 927.84,
+      "durationFormatted": "15:28",
+      "trackNumbers": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "turnPauseSeconds": 0
+    }
+  },
+  "totalDurationSeconds": 1827.44,
+  "totalDurationFormatted": "30:27",
+  "tracks": [
+    {
+      "number": 1,
+      "numberStr": "01",
+      "slug": "01-o-solo-e-a-colheita",
+      "title": "O Solo e a Colheita",
+      "subtitle": "Leve o Anel na Corrente",
+      "fullTitle": "O Solo e a Colheita (Leve o Anel na Corrente)",
+      "side": "A",
+      "style": "Folk Acústico Brasileiro / Chamber Post-Rock",
+      "bpm": 96,
+      "durationSeconds": 179.96,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Hino de abertura da 2ª Temporada: sair da fornalha do aluguel, carregar o Um Anel numa corrente sem jamais colocá-lo no dedo e erguer o cimbre de madeira até que o florescer humano seja a verdadeira colheita.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/01-o-solo-e-a-colheita.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/01-o-solo-e-a-colheita.m4a",
+      "rawFile": "audio/01-o-solo-e-a-colheita.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verso 1]\nEstamos cansados até a alma dessa fornalha de aluguel\nOnde cada noite calma vira dívida em papel\nMarx já viu a fenda aberta entre a terra e a nossa mão\nE cem anos de tormenta sacudiram a multidão\nTomaram o velho palácio sem pôr-do-sol pra desligar\nE o estado de emergência virou ferro no lugar!\n\n[Refrão]\nLeve o Anel numa corrente sem jamais pôr no seu dedo\nO ouro do lucro sem fim dobra o portador no medo\nSeja como o povo Hobbit junto ao rio e ao fogão\nErga o cimbre de madeira sobre a pedra do salão\nA tecnologia é só o solo sob a chuva que nos deita\nE o florescer da vida humana é a verdadeira colheita!\n\n[Verso 2]\nSe vinte amigos na sexta sobem a serra pra acampar\nA Despensa expira o lease e deixa o forno descansar\nOitenta e cinco por cento pro pão nosso do quintal\nE quinze livres pro fermento da receita autoral\nE quando o código termina como o livro que Knuth fez\nUm mais R guarda o voto pra ninguém perder a vez!\n\n[Refrão]\nLeve o Anel numa corrente sem jamais pôr no seu dedo\nO ouro do lucro sem fim dobra o portador no medo\nSeja como o povo Hobbit junto ao rio e ao fogão\nErga o cimbre de madeira sobre a pedra do salão\nA tecnologia é só o solo sob a chuva que nos deita\nE o florescer da vida humana é a verdadeira colheita!\n\n[Outro]\nBata as cunhas de madeira quando a abóbada fechar...\nTempo livre e sem medida pra nossa gente habitar.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verso 1]",
+            "Estamos cansados até a alma dessa fornalha de aluguel",
+            "Onde cada noite calma vira dívida em papel",
+            "Marx já viu a fenda aberta entre a terra e a nossa mão",
+            "E cem anos de tormenta sacudiram a multidão",
+            "Tomaram o velho palácio sem pôr-do-sol pra desligar",
+            "E o estado de emergência virou ferro no lugar!"
+          ],
+          "text": "[Verso 1]\nEstamos cansados até a alma dessa fornalha de aluguel\nOnde cada noite calma vira dívida em papel\nMarx já viu a fenda aberta entre a terra e a nossa mão\nE cem anos de tormenta sacudiram a multidão\nTomaram o velho palácio sem pôr-do-sol pra desligar\nE o estado de emergência virou ferro no lugar!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.4,
+          "lines": [
+            "[Refrão]",
+            "Leve o Anel numa corrente sem jamais pôr no seu dedo",
+            "O ouro do lucro sem fim dobra o portador no medo",
+            "Seja como o povo Hobbit junto ao rio e ao fogão",
+            "Erga o cimbre de madeira sobre a pedra do salão",
+            "A tecnologia é só o solo sob a chuva que nos deita",
+            "E o florescer da vida humana é a verdadeira colheita!"
+          ],
+          "text": "[Refrão]\nLeve o Anel numa corrente sem jamais pôr no seu dedo\nO ouro do lucro sem fim dobra o portador no medo\nSeja como o povo Hobbit junto ao rio e ao fogão\nErga o cimbre de madeira sobre a pedra do salão\nA tecnologia é só o solo sob a chuva que nos deita\nE o florescer da vida humana é a verdadeira colheita!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.4,
+          "endTime": 116.2,
+          "lines": [
+            "[Verso 2]",
+            "Se vinte amigos na sexta sobem a serra pra acampar",
+            "A Despensa expira o lease e deixa o forno descansar",
+            "Oitenta e cinco por cento pro pão nosso do quintal",
+            "E quinze livres pro fermento da receita autoral",
+            "E quando o código termina como o livro que Knuth fez",
+            "Um mais R guarda o voto pra ninguém perder a vez!"
+          ],
+          "text": "[Verso 2]\nSe vinte amigos na sexta sobem a serra pra acampar\nA Despensa expira o lease e deixa o forno descansar\nOitenta e cinco por cento pro pão nosso do quintal\nE quinze livres pro fermento da receita autoral\nE quando o código termina como o livro que Knuth fez\nUm mais R guarda o voto pra ninguém perder a vez!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.2,
+          "endTime": 151.0,
+          "lines": [
+            "[Refrão]",
+            "Leve o Anel numa corrente sem jamais pôr no seu dedo",
+            "O ouro do lucro sem fim dobra o portador no medo",
+            "Seja como o povo Hobbit junto ao rio e ao fogão",
+            "Erga o cimbre de madeira sobre a pedra do salão",
+            "A tecnologia é só o solo sob a chuva que nos deita",
+            "E o florescer da vida humana é a verdadeira colheita!"
+          ],
+          "text": "[Refrão]\nLeve o Anel numa corrente sem jamais pôr no seu dedo\nO ouro do lucro sem fim dobra o portador no medo\nSeja como o povo Hobbit junto ao rio e ao fogão\nErga o cimbre de madeira sobre a pedra do salão\nA tecnologia é só o solo sob a chuva que nos deita\nE o florescer da vida humana é a verdadeira colheita!"
+        },
+        {
+          "index": 4,
+          "startTime": 151.0,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Bata as cunhas de madeira quando a abóbada fechar...",
+            "Tempo livre e sem medida pra nossa gente habitar."
+          ],
+          "text": "[Outro]\nBata as cunhas de madeira quando a abóbada fechar...\nTempo livre e sem medida pra nossa gente habitar."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 2,
+      "numberStr": "02",
+      "slug": "02-o-chao-soberano-sob-os-nossos-pes",
+      "title": "O Chão Soberano Sob os Nossos Pés",
+      "subtitle": "Quarenta e Oito Volts e Taipa de Pilão",
+      "fullTitle": "O Chão Soberano Sob os Nossos Pés (Quarenta e Oito Volts e Taipa de Pilão)",
+      "side": "A",
+      "style": "Folk-Rock Acústico / Raiz Brasileira",
+      "bpm": 94,
+      "durationSeconds": 179.88,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Não existe nuvem leve sobre o vale: barramento de cobre 48V DC, 400mm de taipa devolvendo o sol das duas horas às seis da manhã, cascata térmica em quatro degraus e a Alavanca de Latão Vermelho sempre à mão.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/02-o-chao-soberano-sob-os-nossos-pes.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/02-o-chao-soberano-sob-os-nossos-pes.m4a",
+      "rawFile": "audio/02-o-chao-soberano-sob-os-nossos-pes.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verso 1]\nNão existe nuvem leve sobre o vale onde eu estou\nCada bit da memória queima um joule que brotou\nZero código no barro, zero chave no torrão\nQuarenta e oito volts de cobre energizando o barracão\nFechamos trinta ohms antes do vácuo atracar\nPra dezesseis mil amperes nunca o polo derreter!\n\n[Refrão]\nQuatrocentos milímetros de taipa contra o frio\nGuardando o sol da tarde até a aurora junto ao rio\nO calor das duas horas bate ao quarto às seis e dez\nCom uma chave dez-milímetros pra tudo o que se fez\nA olivina não incendeia, o inteiro não se esvai\nO chão soberano sob os pés é a herança que não cai!\n\n[Verso 2]\nDo silício a sessenta graus na placa do servidor\nDesce a água pelo banho e pela estufa em pleno ardor\nEm quatro degraus serenos aquece a raiz do chão\nSem desperdiçar a força num chuveiro em combustão\nE se o código dormir quando a tormenta escurecer\nA Alavanca de Latão Vermelho está na mão pra proteger!\n\n[Refrão]\nQuatrocentos milímetros de taipa contra o frio\nGuardando o sol da tarde até a aurora junto ao rio\nO calor das duas horas bate ao quarto às seis e dez\nCom uma chave dez-milímetros pra tudo o que se fez\nA olivina não incendeia, o inteiro não se esvai\nO chão soberano sob os pés é a herança que não cai!\n\n[Outro]\nZero software na terra... cem segundos no capacitor...\nO chão guarda a semente do nosso próprio labor.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verso 1]",
+            "Não existe nuvem leve sobre o vale onde eu estou",
+            "Cada bit da memória queima um joule que brotou",
+            "Zero código no barro, zero chave no torrão",
+            "Quarenta e oito volts de cobre energizando o barracão",
+            "Fechamos trinta ohms antes do vácuo atracar",
+            "Pra dezesseis mil amperes nunca o polo derreter!"
+          ],
+          "text": "[Verso 1]\nNão existe nuvem leve sobre o vale onde eu estou\nCada bit da memória queima um joule que brotou\nZero código no barro, zero chave no torrão\nQuarenta e oito volts de cobre energizando o barracão\nFechamos trinta ohms antes do vácuo atracar\nPra dezesseis mil amperes nunca o polo derreter!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.3,
+          "lines": [
+            "[Refrão]",
+            "Quatrocentos milímetros de taipa contra o frio",
+            "Guardando o sol da tarde até a aurora junto ao rio",
+            "O calor das duas horas bate ao quarto às seis e dez",
+            "Com uma chave dez-milímetros pra tudo o que se fez",
+            "A olivina não incendeia, o inteiro não se esvai",
+            "O chão soberano sob os pés é a herança que não cai!"
+          ],
+          "text": "[Refrão]\nQuatrocentos milímetros de taipa contra o frio\nGuardando o sol da tarde até a aurora junto ao rio\nO calor das duas horas bate ao quarto às seis e dez\nCom uma chave dez-milímetros pra tudo o que se fez\nA olivina não incendeia, o inteiro não se esvai\nO chão soberano sob os pés é a herança que não cai!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.3,
+          "endTime": 116.1,
+          "lines": [
+            "[Verso 2]",
+            "Do silício a sessenta graus na placa do servidor",
+            "Desce a água pelo banho e pela estufa em pleno ardor",
+            "Em quatro degraus serenos aquece a raiz do chão",
+            "Sem desperdiçar a força num chuveiro em combustão",
+            "E se o código dormir quando a tormenta escurecer",
+            "A Alavanca de Latão Vermelho está na mão pra proteger!"
+          ],
+          "text": "[Verso 2]\nDo silício a sessenta graus na placa do servidor\nDesce a água pelo banho e pela estufa em pleno ardor\nEm quatro degraus serenos aquece a raiz do chão\nSem desperdiçar a força num chuveiro em combustão\nE se o código dormir quando a tormenta escurecer\nA Alavanca de Latão Vermelho está na mão pra proteger!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.1,
+          "endTime": 151.0,
+          "lines": [
+            "[Refrão]",
+            "Quatrocentos milímetros de taipa contra o frio",
+            "Guardando o sol da tarde até a aurora junto ao rio",
+            "O calor das duas horas bate ao quarto às seis e dez",
+            "Com uma chave dez-milímetros pra tudo o que se fez",
+            "A olivina não incendeia, o inteiro não se esvai",
+            "O chão soberano sob os pés é a herança que não cai!"
+          ],
+          "text": "[Refrão]\nQuatrocentos milímetros de taipa contra o frio\nGuardando o sol da tarde até a aurora junto ao rio\nO calor das duas horas bate ao quarto às seis e dez\nCom uma chave dez-milímetros pra tudo o que se fez\nA olivina não incendeia, o inteiro não se esvai\nO chão soberano sob os pés é a herança que não cai!"
+        },
+        {
+          "index": 4,
+          "startTime": 151.0,
+          "endTime": 165.9,
+          "lines": [
+            "[Outro]",
+            "Zero software na terra... cem segundos no capacitor...",
+            "O chão guarda a semente do nosso próprio labor."
+          ],
+          "text": "[Outro]\nZero software na terra... cem segundos no capacitor...\nO chão guarda a semente do nosso próprio labor."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 3,
+      "numberStr": "03",
+      "slug": "03-setenta-e-cinco-nanoamperes",
+      "title": "Setenta e Cinco Nanoamperes ao Amanhecer",
+      "subtitle": "O Ferro Frio Acorda",
+      "fullTitle": "Setenta e Cinco Nanoamperes ao Amanhecer (O Ferro Frio Acorda)",
+      "side": "A",
+      "style": "Folk Atmosférico / Post-Rock Acústico",
+      "bpm": 96,
+      "durationSeconds": 179.8,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Depois de duas semanas de tormenta com a bateria zerada, um comparador analógico de 75 nA acorda o nó ao primeiro raio de sol — seguido de hidrologia Keyline, Terra Preta de biocarvão e cristais de estruvita.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/03-setenta-e-cinco-nanoamperes.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/03-setenta-e-cinco-nanoamperes.m4a",
+      "rawFile": "audio/03-setenta-e-cinco-nanoamperes.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verso 1]\nDuas semanas de nevasca e a bateria zerou\nTodo computador dormiu, o ferro frio esfriou\nMas quando o primeiro raio de sol tocou o telhado nu\nSetenta e cinco nanoamperes abriram o céu azul\nSem gasolina, sem motor, o comparador despertou\nE em sete passos de silêncio o contator atracou!\n\n[Refrão]\nDa chuva que corre da grota pra crista do espigão\nAo biocarvão que segura a água no coração do chão\nCristais brancos de estruvita fechando o ciclo do mar\nE o código aberto no livro sem nada pra ocultar\nQuando a engenharia é honesta e respeita a lei natural\nO vale inteiro floresce livre do vendaval!\n\n[Verso 2]\nQuatro fios na ponte Kelvin medindo o calor real\nFiltro Sallen-Key cortando o ruído industrial\nO armário do Cenário Zero aquece a água do lar\nEnquanto dorme na Assíntota esperando o chip mudar\nE o guarda épsilon no zero impede a conta de cair\nPra que no primeiro segundo a semente possa abrir!\n\n[Refrão]\nDa chuva que corre da grota pra crista do espigão\nAo biocarvão que segura a água no coração do chão\nCristais brancos de estruvita fechando o ciclo do mar\nE o código aberto no livro sem nada pra ocultar\nQuando a engenharia é honesta e respeita a lei natural\nO vale inteiro floresce livre do vendaval!\n\n[Outro]\nSetenta e cinco nanoamperes... o sol bateu no painel...\nE a terra viva responde debaixo do mesmo céu.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verso 1]",
+            "Duas semanas de nevasca e a bateria zerou",
+            "Todo computador dormiu, o ferro frio esfriou",
+            "Mas quando o primeiro raio de sol tocou o telhado nu",
+            "Setenta e cinco nanoamperes abriram o céu azul",
+            "Sem gasolina, sem motor, o comparador despertou",
+            "E em sete passos de silêncio o contator atracou!"
+          ],
+          "text": "[Verso 1]\nDuas semanas de nevasca e a bateria zerou\nTodo computador dormiu, o ferro frio esfriou\nMas quando o primeiro raio de sol tocou o telhado nu\nSetenta e cinco nanoamperes abriram o céu azul\nSem gasolina, sem motor, o comparador despertou\nE em sete passos de silêncio o contator atracou!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.3,
+          "lines": [
+            "[Refrão]",
+            "Da chuva que corre da grota pra crista do espigão",
+            "Ao biocarvão que segura a água no coração do chão",
+            "Cristais brancos de estruvita fechando o ciclo do mar",
+            "E o código aberto no livro sem nada pra ocultar",
+            "Quando a engenharia é honesta e respeita a lei natural",
+            "O vale inteiro floresce livre do vendaval!"
+          ],
+          "text": "[Refrão]\nDa chuva que corre da grota pra crista do espigão\nAo biocarvão que segura a água no coração do chão\nCristais brancos de estruvita fechando o ciclo do mar\nE o código aberto no livro sem nada pra ocultar\nQuando a engenharia é honesta e respeita a lei natural\nO vale inteiro floresce livre do vendaval!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.3,
+          "endTime": 116.1,
+          "lines": [
+            "[Verso 2]",
+            "Quatro fios na ponte Kelvin medindo o calor real",
+            "Filtro Sallen-Key cortando o ruído industrial",
+            "O armário do Cenário Zero aquece a água do lar",
+            "Enquanto dorme na Assíntota esperando o chip mudar",
+            "E o guarda épsilon no zero impede a conta de cair",
+            "Pra que no primeiro segundo a semente possa abrir!"
+          ],
+          "text": "[Verso 2]\nQuatro fios na ponte Kelvin medindo o calor real\nFiltro Sallen-Key cortando o ruído industrial\nO armário do Cenário Zero aquece a água do lar\nEnquanto dorme na Assíntota esperando o chip mudar\nE o guarda épsilon no zero impede a conta de cair\nPra que no primeiro segundo a semente possa abrir!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.1,
+          "endTime": 150.9,
+          "lines": [
+            "[Refrão]",
+            "Da chuva que corre da grota pra crista do espigão",
+            "Ao biocarvão que segura a água no coração do chão",
+            "Cristais brancos de estruvita fechando o ciclo do mar",
+            "E o código aberto no livro sem nada pra ocultar",
+            "Quando a engenharia é honesta e respeita a lei natural",
+            "O vale inteiro floresce livre do vendaval!"
+          ],
+          "text": "[Refrão]\nDa chuva que corre da grota pra crista do espigão\nAo biocarvão que segura a água no coração do chão\nCristais brancos de estruvita fechando o ciclo do mar\nE o código aberto no livro sem nada pra ocultar\nQuando a engenharia é honesta e respeita a lei natural\nO vale inteiro floresce livre do vendaval!"
+        },
+        {
+          "index": 4,
+          "startTime": 150.9,
+          "endTime": 165.8,
+          "lines": [
+            "[Outro]",
+            "Setenta e cinco nanoamperes... o sol bateu no painel...",
+            "E a terra viva responde debaixo do mesmo céu."
+          ],
+          "text": "[Outro]\nSetenta e cinco nanoamperes... o sol bateu no painel...\nE a terra viva responde debaixo do mesmo céu."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 4,
+      "numberStr": "04",
+      "slug": "04-a-alavanca-de-latao-vermelho",
+      "title": "A Alavanca de Latão Vermelho e o Moinho Silencioso",
+      "subtitle": null,
+      "fullTitle": "A Alavanca de Latão Vermelho e o Moinho Silencioso",
+      "side": "A",
+      "style": "Solarpunk Folk-Rock Brasileiro",
+      "bpm": 96,
+      "durationSeconds": 180.0,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "A geladeira usada resgatada na chuva no Lote 402, o retrofit RISC-V que salva quatrocentos quilos de bom ferro, microfones de centibéis que apagam a voz em 125ms e a Via Rápida no cano estourado das 21h15.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/04-a-alavanca-de-latao-vermelho.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/04-a-alavanca-de-latao-vermelho.m4a",
+      "rawFile": "audio/04-a-alavanca-de-latao-vermelho.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verso 1]\nTrouxemos a geladeira usada na chuva pro Lote Quatro-Zero-Dois\nA placa afogada em resina preta pra cobrar tributo depois\nPedia Wi-Fi da matriz só pra manter o leite a quatro graus\nE piscava erro zero-quatro espalhando o caos\nEntão a Maya prendeu uma garra de corrente no fio de entrada\nE encaixou um capuz de fotodiodos na fachada\nAté a Guilda Pi mandar a placa RISC-V com parafuso M-Seis—\nSalvamos quatrocentos quilos de bom ferro de uma vez!\n\n[Refrão]\nSem câmera na cumeeira, sem radar no seu pulmão\nNenhum algoritmo cronometrando a pausa do irmão\nSó microjoules e milikelvins assinados pelo vidro\nDois mil e quinhentos volts onde o raio não tem abrigo\nE se o silício adormecer ou o temporal cortar a linha\nVocê puxa a Alavanca Vermelha ao lado da cozinha—\nQuando a máquina silencia e o rolamento avisa a hora\nA tarde inteira é toda nossa pra viver lá fora!\n\n[Verso 2]\nO estúdio guarda quarenta e dois decibéis pra violino tocar\nEnquanto o berçário dorme em paz no segundo andar\nO microfone na parede conta os centibéis no chão\nE apaga a onda em cem milissegundos sem guardar conversação\nE quando o cano estourou às nove e quinze no porão\nNinguém precisou votar no escuro da inundação—\nA Via Rápida abriu a bomba e salvou o assoalho\nE amanhã o diff escreve a regra pro nosso trabalho!\n\n[Outro]\nCinco minutos com a chave M-Seis, quarenta horas antes de quebrar...\nA membrana sai de cena e deixa o tempo respirar.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 58.0,
+          "lines": [
+            "[Verso 1]",
+            "Trouxemos a geladeira usada na chuva pro Lote Quatro-Zero-Dois",
+            "A placa afogada em resina preta pra cobrar tributo depois",
+            "Pedia Wi-Fi da matriz só pra manter o leite a quatro graus",
+            "E piscava erro zero-quatro espalhando o caos",
+            "Então a Maya prendeu uma garra de corrente no fio de entrada",
+            "E encaixou um capuz de fotodiodos na fachada",
+            "Até a Guilda Pi mandar a placa RISC-V com parafuso M-Seis—",
+            "Salvamos quatrocentos quilos de bom ferro de uma vez!"
+          ],
+          "text": "[Verso 1]\nTrouxemos a geladeira usada na chuva pro Lote Quatro-Zero-Dois\nA placa afogada em resina preta pra cobrar tributo depois\nPedia Wi-Fi da matriz só pra manter o leite a quatro graus\nE piscava erro zero-quatro espalhando o caos\nEntão a Maya prendeu uma garra de corrente no fio de entrada\nE encaixou um capuz de fotodiodos na fachada\nAté a Guilda Pi mandar a placa RISC-V com parafuso M-Seis—\nSalvamos quatrocentos quilos de bom ferro de uma vez!"
+        },
+        {
+          "index": 1,
+          "startTime": 58.0,
+          "endTime": 104.3,
+          "lines": [
+            "[Refrão]",
+            "Sem câmera na cumeeira, sem radar no seu pulmão",
+            "Nenhum algoritmo cronometrando a pausa do irmão",
+            "Só microjoules e milikelvins assinados pelo vidro",
+            "Dois mil e quinhentos volts onde o raio não tem abrigo",
+            "E se o silício adormecer ou o temporal cortar a linha",
+            "Você puxa a Alavanca Vermelha ao lado da cozinha—",
+            "Quando a máquina silencia e o rolamento avisa a hora",
+            "A tarde inteira é toda nossa pra viver lá fora!"
+          ],
+          "text": "[Refrão]\nSem câmera na cumeeira, sem radar no seu pulmão\nNenhum algoritmo cronometrando a pausa do irmão\nSó microjoules e milikelvins assinados pelo vidro\nDois mil e quinhentos volts onde o raio não tem abrigo\nE se o silício adormecer ou o temporal cortar a linha\nVocê puxa a Alavanca Vermelha ao lado da cozinha—\nQuando a máquina silencia e o rolamento avisa a hora\nA tarde inteira é toda nossa pra viver lá fora!"
+        },
+        {
+          "index": 2,
+          "startTime": 104.3,
+          "endTime": 150.6,
+          "lines": [
+            "[Verso 2]",
+            "O estúdio guarda quarenta e dois decibéis pra violino tocar",
+            "Enquanto o berçário dorme em paz no segundo andar",
+            "O microfone na parede conta os centibéis no chão",
+            "E apaga a onda em cem milissegundos sem guardar conversação",
+            "E quando o cano estourou às nove e quinze no porão",
+            "Ninguém precisou votar no escuro da inundação—",
+            "A Via Rápida abriu a bomba e salvou o assoalho",
+            "E amanhã o diff escreve a regra pro nosso trabalho!"
+          ],
+          "text": "[Verso 2]\nO estúdio guarda quarenta e dois decibéis pra violino tocar\nEnquanto o berçário dorme em paz no segundo andar\nO microfone na parede conta os centibéis no chão\nE apaga a onda em cem milissegundos sem guardar conversação\nE quando o cano estourou às nove e quinze no porão\nNinguém precisou votar no escuro da inundação—\nA Via Rápida abriu a bomba e salvou o assoalho\nE amanhã o diff escreve a regra pro nosso trabalho!"
+        },
+        {
+          "index": 3,
+          "startTime": 150.6,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Cinco minutos com a chave M-Seis, quarenta horas antes de quebrar...",
+            "A membrana sai de cena e deixa o tempo respirar."
+          ],
+          "text": "[Outro]\nCinco minutos com a chave M-Seis, quarenta horas antes de quebrar...\nA membrana sai de cena e deixa o tempo respirar."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 5,
+      "numberStr": "05",
+      "slug": "05-va-subir-a-serra-na-sexta",
+      "title": "Vá Subir a Serra na Sexta de Manhã",
+      "subtitle": "Quando as Máquinas Sabem Silenciar",
+      "fullTitle": "Vá Subir a Serra na Sexta de Manhã (Quando as Máquinas Sabem Silenciar)",
+      "side": "A",
+      "style": "MPB Folk Contemporânea / Indie-Roots",
+      "bpm": 98,
+      "durationSeconds": 179.96,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 3.5,
+      "linerNote": "Arrume a mochila sem GPS nem explicação: a balança da Despensa deixa o lease expirar em paz, o rádio LoRa Reticulum cruza o nevoeiro entre vales e o silício dá um passo atrás para devolver a tarde inteira.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/05-va-subir-a-serra-na-sexta.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/05-va-subir-a-serra-na-sexta.m4a",
+      "rawFile": "audio/05-va-subir-a-serra-na-sexta.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verso 1]\nArrume a mochila na sexta de manhã e suba pro espigão\nNinguém rastreia o seu caminho, nem cobra explicação\nA balança na Despensa vê a pausa no quintal\nE deixa o lease expirar em paz no relógio natural\nEnquanto os cinco padeiros guardam quinze por cento da farinha\nPra testar um pão selvagem no calor da nossa cozinha!\n\n[Refrão]\nQuando as máquinas aprendem a trabalhar em paz\nQuarenta horas antes o rolamento avisa o que se faz\nCinco minutos com a chave métrica antes do sol nascer\nE o barramento de falhas cala pra gente viver\nO produto mais bonito que o silício pode dar\nÉ uma tarde inteira livre pra cantar e conversar!\n\n[Verso 2]\nSe a tampa for violada, dez microssegundos no cristal\nApagam toda chave antes de qualquer sinal\nE pelo rádio LoRa atravessando o nevoeiro\nA biblioteca aberta chega ao vale companheiro\nSem câmera no quarto do avô, sem preço no hospital\nA membrana guarda a vida no compasso natural!\n\n[Refrão]\nQuando as máquinas aprendem a trabalhar em paz\nQuarenta horas antes o rolamento avisa o que se faz\nCinco minutos com a chave métrica antes do sol nascer\nE o barramento de falhas cala pra gente viver\nO produto mais bonito que o silício pode dar\nÉ uma tarde inteira livre pra cantar e conversar!\n\n[Outro]\nOs pinos foram lidos, a raiz já se assinou...\nA máquina deu um passo atrás e a vida começou.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verso 1]",
+            "Arrume a mochila na sexta de manhã e suba pro espigão",
+            "Ninguém rastreia o seu caminho, nem cobra explicação",
+            "A balança na Despensa vê a pausa no quintal",
+            "E deixa o lease expirar em paz no relógio natural",
+            "Enquanto os cinco padeiros guardam quinze por cento da farinha",
+            "Pra testar um pão selvagem no calor da nossa cozinha!"
+          ],
+          "text": "[Verso 1]\nArrume a mochila na sexta de manhã e suba pro espigão\nNinguém rastreia o seu caminho, nem cobra explicação\nA balança na Despensa vê a pausa no quintal\nE deixa o lease expirar em paz no relógio natural\nEnquanto os cinco padeiros guardam quinze por cento da farinha\nPra testar um pão selvagem no calor da nossa cozinha!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.4,
+          "lines": [
+            "[Refrão]",
+            "Quando as máquinas aprendem a trabalhar em paz",
+            "Quarenta horas antes o rolamento avisa o que se faz",
+            "Cinco minutos com a chave métrica antes do sol nascer",
+            "E o barramento de falhas cala pra gente viver",
+            "O produto mais bonito que o silício pode dar",
+            "É uma tarde inteira livre pra cantar e conversar!"
+          ],
+          "text": "[Refrão]\nQuando as máquinas aprendem a trabalhar em paz\nQuarenta horas antes o rolamento avisa o que se faz\nCinco minutos com a chave métrica antes do sol nascer\nE o barramento de falhas cala pra gente viver\nO produto mais bonito que o silício pode dar\nÉ uma tarde inteira livre pra cantar e conversar!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.4,
+          "endTime": 116.2,
+          "lines": [
+            "[Verso 2]",
+            "Se a tampa for violada, dez microssegundos no cristal",
+            "Apagam toda chave antes de qualquer sinal",
+            "E pelo rádio LoRa atravessando o nevoeiro",
+            "A biblioteca aberta chega ao vale companheiro",
+            "Sem câmera no quarto do avô, sem preço no hospital",
+            "A membrana guarda a vida no compasso natural!"
+          ],
+          "text": "[Verso 2]\nSe a tampa for violada, dez microssegundos no cristal\nApagam toda chave antes de qualquer sinal\nE pelo rádio LoRa atravessando o nevoeiro\nA biblioteca aberta chega ao vale companheiro\nSem câmera no quarto do avô, sem preço no hospital\nA membrana guarda a vida no compasso natural!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.2,
+          "endTime": 151.0,
+          "lines": [
+            "[Refrão]",
+            "Quando as máquinas aprendem a trabalhar em paz",
+            "Quarenta horas antes o rolamento avisa o que se faz",
+            "Cinco minutos com a chave métrica antes do sol nascer",
+            "E o barramento de falhas cala pra gente viver",
+            "O produto mais bonito que o silício pode dar",
+            "É uma tarde inteira livre pra cantar e conversar!"
+          ],
+          "text": "[Refrão]\nQuando as máquinas aprendem a trabalhar em paz\nQuarenta horas antes o rolamento avisa o que se faz\nCinco minutos com a chave métrica antes do sol nascer\nE o barramento de falhas cala pra gente viver\nO produto mais bonito que o silício pode dar\nÉ uma tarde inteira livre pra cantar e conversar!"
+        },
+        {
+          "index": 4,
+          "startTime": 151.0,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Os pinos foram lidos, a raiz já se assinou...",
+            "A máquina deu um passo atrás e a vida começou."
+          ],
+          "text": "[Outro]\nOs pinos foram lidos, a raiz já se assinou...\nA máquina deu um passo atrás e a vida começou."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 6,
+      "numberStr": "06",
+      "slug": "06-sem-etiqueta-de-preco-na-chaleira",
+      "title": "Sem Etiqueta de Preço na Chaleira",
+      "subtitle": "O Livro que Desaparece",
+      "fullTitle": "Sem Etiqueta de Preço na Chaleira (O Livro que Desaparece)",
+      "side": "B",
+      "style": "Indie-Folk Brasileiro / Chamber Groove",
+      "bpm": 98,
+      "durationSeconds": 179.96,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Aposentando o leilão e o cassino das moedas com vetores SI de Otto Neurath, dez mil pontos-base sob o luar, cubas Gastronorm e um livro contábil desenhado para sumir da ansiedade cotidiana.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/06-sem-etiqueta-de-preco-na-chaleira.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/06-sem-etiqueta-de-preco-na-chaleira.m4a",
+      "rawFile": "audio/06-sem-etiqueta-de-preco-na-chaleira.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verso 1]\nCinquenta toneladas de ferro e o banco solar de inverno\nDez hectares de cedro no riacho calmo e terno\nTente dobrar tudo num cifrão, tente cunhar uma moeda só\nE a planilha logo esquece o que a água une sem nó\nEntão jogamos fora o leilão e aposentamos o cassino\nGuardamos miligramas e kelvins pelo nome cristalino\nUm miliwatt por um milissegundo a brilhar\nÉ um microjoule de fogo pra comuna partilhar!\n\n[Refrão]\nNão tem etiqueta na chaleira, nem tarifa na canção de ninar\nDez mil pontos-base sob a luz desse luar\nQuando o sol de sexta brilha e você sobe pro espigão\nA Despensa expira o lease sem cobrar satisfação\nSem mensagem no telefone, sem um pão pra apodrecer\nSó um livro feito pra sumir e nos deixar viver!\n\n[Verso 2]\nResgatamos um forno antigo da sucata do galpão\nCom a placa presa em cola preta pra forçar submissão\nCom uma chave M-Oito e um cérebro aberto a pulsar\nQuatrocentos quilos de bom ferro voltamos a salvar!\nA cuba Gastronorm desliza direto pro caminhão\nE quando o código termina como a velha edição\nA reputação descansa em zero onde o bug adormeceu\nMas o piso de um-mais-R guarda o voto que é meu e seu!\n\n[Refrão]\nNão tem etiqueta na chaleira, nem tarifa na canção de ninar\nDez mil pontos-base sob a luz desse luar\nQuando o sol de sexta brilha e você sobe pro espigão\nA Despensa expira o lease sem cobrar satisfação\nSem mensagem no telefone, sem um pão pra apodrecer\nSó um livro feito pra sumir e nos deixar viver!\n\n[Outro]\nCenouras contam kelvins... plainas contam o girar...\nO barramento de falhas dorme enquanto o fogo crepitar.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 51.4,
+          "lines": [
+            "[Verso 1]",
+            "Cinquenta toneladas de ferro e o banco solar de inverno",
+            "Dez hectares de cedro no riacho calmo e terno",
+            "Tente dobrar tudo num cifrão, tente cunhar uma moeda só",
+            "E a planilha logo esquece o que a água une sem nó",
+            "Então jogamos fora o leilão e aposentamos o cassino",
+            "Guardamos miligramas e kelvins pelo nome cristalino",
+            "Um miliwatt por um milissegundo a brilhar",
+            "É um microjoule de fogo pra comuna partilhar!"
+          ],
+          "text": "[Verso 1]\nCinquenta toneladas de ferro e o banco solar de inverno\nDez hectares de cedro no riacho calmo e terno\nTente dobrar tudo num cifrão, tente cunhar uma moeda só\nE a planilha logo esquece o que a água une sem nó\nEntão jogamos fora o leilão e aposentamos o cassino\nGuardamos miligramas e kelvins pelo nome cristalino\nUm miliwatt por um milissegundo a brilhar\nÉ um microjoule de fogo pra comuna partilhar!"
+        },
+        {
+          "index": 1,
+          "startTime": 51.4,
+          "endTime": 82.2,
+          "lines": [
+            "[Refrão]",
+            "Não tem etiqueta na chaleira, nem tarifa na canção de ninar",
+            "Dez mil pontos-base sob a luz desse luar",
+            "Quando o sol de sexta brilha e você sobe pro espigão",
+            "A Despensa expira o lease sem cobrar satisfação",
+            "Sem mensagem no telefone, sem um pão pra apodrecer",
+            "Só um livro feito pra sumir e nos deixar viver!"
+          ],
+          "text": "[Refrão]\nNão tem etiqueta na chaleira, nem tarifa na canção de ninar\nDez mil pontos-base sob a luz desse luar\nQuando o sol de sexta brilha e você sobe pro espigão\nA Despensa expira o lease sem cobrar satisfação\nSem mensagem no telefone, sem um pão pra apodrecer\nSó um livro feito pra sumir e nos deixar viver!"
+        },
+        {
+          "index": 2,
+          "startTime": 82.2,
+          "endTime": 121.9,
+          "lines": [
+            "[Verso 2]",
+            "Resgatamos um forno antigo da sucata do galpão",
+            "Com a placa presa em cola preta pra forçar submissão",
+            "Com uma chave M-Oito e um cérebro aberto a pulsar",
+            "Quatrocentos quilos de bom ferro voltamos a salvar!",
+            "A cuba Gastronorm desliza direto pro caminhão",
+            "E quando o código termina como a velha edição",
+            "A reputação descansa em zero onde o bug adormeceu",
+            "Mas o piso de um-mais-R guarda o voto que é meu e seu!"
+          ],
+          "text": "[Verso 2]\nResgatamos um forno antigo da sucata do galpão\nCom a placa presa em cola preta pra forçar submissão\nCom uma chave M-Oito e um cérebro aberto a pulsar\nQuatrocentos quilos de bom ferro voltamos a salvar!\nA cuba Gastronorm desliza direto pro caminhão\nE quando o código termina como a velha edição\nA reputação descansa em zero onde o bug adormeceu\nMas o piso de um-mais-R guarda o voto que é meu e seu!"
+        },
+        {
+          "index": 3,
+          "startTime": 121.9,
+          "endTime": 152.7,
+          "lines": [
+            "[Refrão]",
+            "Não tem etiqueta na chaleira, nem tarifa na canção de ninar",
+            "Dez mil pontos-base sob a luz desse luar",
+            "Quando o sol de sexta brilha e você sobe pro espigão",
+            "A Despensa expira o lease sem cobrar satisfação",
+            "Sem mensagem no telefone, sem um pão pra apodrecer",
+            "Só um livro feito pra sumir e nos deixar viver!"
+          ],
+          "text": "[Refrão]\nNão tem etiqueta na chaleira, nem tarifa na canção de ninar\nDez mil pontos-base sob a luz desse luar\nQuando o sol de sexta brilha e você sobe pro espigão\nA Despensa expira o lease sem cobrar satisfação\nSem mensagem no telefone, sem um pão pra apodrecer\nSó um livro feito pra sumir e nos deixar viver!"
+        },
+        {
+          "index": 4,
+          "startTime": 152.7,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Cenouras contam kelvins... plainas contam o girar...",
+            "O barramento de falhas dorme enquanto o fogo crepitar."
+          ],
+          "text": "[Outro]\nCenouras contam kelvins... plainas contam o girar...\nO barramento de falhas dorme enquanto o fogo crepitar."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 7,
+      "numberStr": "07",
+      "slug": "07-soma-zero-entre-os-vales",
+      "title": "Soma Zero Entre os Vales",
+      "subtitle": "A Voz do Ancião Não Decai",
+      "fullTitle": "Soma Zero Entre os Vales (A Voz do Ancião Não Decai)",
+      "side": "B",
+      "style": "Toada Mineira / Chamber-Folk",
+      "bpm": 94,
+      "durationSeconds": 179.96,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Canais bilaterais de soma zero sem juro entre vales vizinhos, a regra de falha antes de malícia diante de um hidrômetro desviado e o piso cívico eterno de quem pendura o formão após uma vida de cuidado.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/07-soma-zero-entre-os-vales.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/07-soma-zero-entre-os-vales.m4a",
+      "rawFile": "audio/07-soma-zero-entre-os-vales.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Verso 1]\nSe a barreira cair na serra e cortar o fio do chão\nCada vale guarda a semente dentro da própria mão\nNão existe moeda solta pra quebrar em gasto dobrado\nCada saco de trigo branco ao seu teto está ancorado\nE se o hidrômetro da horta desviar na medição\nA gente olha a teia de aranha antes de julgar o irmão!\n\n[Refrão]\nSoma zero entre os dois vales, sem um juro pra cobrar\nO que desce em lenha seca sobe em pão pra partilhar\nE quando o velho carpinteiro pendurar o seu formão\nO bônus pode ir embora com a brisa do verão\nMas os dez mil pontos-base nunca deixam de brilhar\nQue a voz de quem cuidou da vida permanece no lugar!\n\n[Verso 2]\nDoze grupos sob o mesmo teto sem brigar pelo salão\nDoze leases de fronteira bastam pra nossa união\nO aprendiz assina junto com o mestre a restaurar\nGanha trezentos e cinquenta pontos vendo o forno despertar\nE quando a tempestade passa, o Jubileu limpa o painel\nPra que o livro saia de cena debaixo desse céu!\n\n[Refrão]\nSoma zero entre os dois vales, sem um juro pra cobrar\nO que desce em lenha seca sobe em pão pra partilhar\nE quando o velho carpinteiro pendurar o seu formão\nO bônus pode ir embora com a brisa do verão\nMas os dez mil pontos-base nunca deixam de brilhar\nQue a voz de quem cuidou da vida permanece no lugar!\n\n[Outro]\nSem dívida no caderno... sem medo de envelhecer...\nA abundância é o silêncio que nos deixa florescer.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 46.5,
+          "lines": [
+            "[Verso 1]",
+            "Se a barreira cair na serra e cortar o fio do chão",
+            "Cada vale guarda a semente dentro da própria mão",
+            "Não existe moeda solta pra quebrar em gasto dobrado",
+            "Cada saco de trigo branco ao seu teto está ancorado",
+            "E se o hidrômetro da horta desviar na medição",
+            "A gente olha a teia de aranha antes de julgar o irmão!"
+          ],
+          "text": "[Verso 1]\nSe a barreira cair na serra e cortar o fio do chão\nCada vale guarda a semente dentro da própria mão\nNão existe moeda solta pra quebrar em gasto dobrado\nCada saco de trigo branco ao seu teto está ancorado\nE se o hidrômetro da horta desviar na medição\nA gente olha a teia de aranha antes de julgar o irmão!"
+        },
+        {
+          "index": 1,
+          "startTime": 46.5,
+          "endTime": 81.4,
+          "lines": [
+            "[Refrão]",
+            "Soma zero entre os dois vales, sem um juro pra cobrar",
+            "O que desce em lenha seca sobe em pão pra partilhar",
+            "E quando o velho carpinteiro pendurar o seu formão",
+            "O bônus pode ir embora com a brisa do verão",
+            "Mas os dez mil pontos-base nunca deixam de brilhar",
+            "Que a voz de quem cuidou da vida permanece no lugar!"
+          ],
+          "text": "[Refrão]\nSoma zero entre os dois vales, sem um juro pra cobrar\nO que desce em lenha seca sobe em pão pra partilhar\nE quando o velho carpinteiro pendurar o seu formão\nO bônus pode ir embora com a brisa do verão\nMas os dez mil pontos-base nunca deixam de brilhar\nQue a voz de quem cuidou da vida permanece no lugar!"
+        },
+        {
+          "index": 2,
+          "startTime": 81.4,
+          "endTime": 116.2,
+          "lines": [
+            "[Verso 2]",
+            "Doze grupos sob o mesmo teto sem brigar pelo salão",
+            "Doze leases de fronteira bastam pra nossa união",
+            "O aprendiz assina junto com o mestre a restaurar",
+            "Ganha trezentos e cinquenta pontos vendo o forno despertar",
+            "E quando a tempestade passa, o Jubileu limpa o painel",
+            "Pra que o livro saia de cena debaixo desse céu!"
+          ],
+          "text": "[Verso 2]\nDoze grupos sob o mesmo teto sem brigar pelo salão\nDoze leases de fronteira bastam pra nossa união\nO aprendiz assina junto com o mestre a restaurar\nGanha trezentos e cinquenta pontos vendo o forno despertar\nE quando a tempestade passa, o Jubileu limpa o painel\nPra que o livro saia de cena debaixo desse céu!"
+        },
+        {
+          "index": 3,
+          "startTime": 116.2,
+          "endTime": 151.0,
+          "lines": [
+            "[Refrão]",
+            "Soma zero entre os dois vales, sem um juro pra cobrar",
+            "O que desce em lenha seca sobe em pão pra partilhar",
+            "E quando o velho carpinteiro pendurar o seu formão",
+            "O bônus pode ir embora com a brisa do verão",
+            "Mas os dez mil pontos-base nunca deixam de brilhar",
+            "Que a voz de quem cuidou da vida permanece no lugar!"
+          ],
+          "text": "[Refrão]\nSoma zero entre os dois vales, sem um juro pra cobrar\nO que desce em lenha seca sobe em pão pra partilhar\nE quando o velho carpinteiro pendurar o seu formão\nO bônus pode ir embora com a brisa do verão\nMas os dez mil pontos-base nunca deixam de brilhar\nQue a voz de quem cuidou da vida permanece no lugar!"
+        },
+        {
+          "index": 4,
+          "startTime": 151.0,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Sem dívida no caderno... sem medo de envelhecer...",
+            "A abundância é o silêncio que nos deixa florescer."
+          ],
+          "text": "[Outro]\nSem dívida no caderno... sem medo de envelhecer...\nA abundância é o silêncio que nos deixa florescer."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 8,
+      "numberStr": "08",
+      "slug": "08-o-metronomo-silencioso",
+      "title": "O Metrônomo Silencioso",
+      "subtitle": "Samba da Oficina Sem Patrão",
+      "fullTitle": "O Metrônomo Silencioso (Samba da Oficina Sem Patrão)",
+      "side": "B",
+      "style": "Samba-Choro Acústico de Oficina",
+      "bpm": 104,
+      "durationSeconds": 166.76,
+      "durationFormatted": "02:47",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Violão de 7 cordas, cavaquinho, pandeiro e clarinete numa roda de oficina sem apito de fábrica: ClaimHandles de 24 bytes, Sagas de Salvamento termodinâmico e a partitura convivial que respeita o ritmo humano.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/08-o-metronomo-silencioso.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/08-o-metronomo-silencioso.m4a",
+      "rawFile": "audio/08-o-metronomo-silencioso.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Intro: Violão de 7 cordas fazendo uma baixaria elegante, acompanhado pelo clique rítmico de um metrônomo de madeira e o chiar de uma pá de padaria]\n\n[Verse 1]\nNão tem apito de fábrica, não tem tela a vigiar\nNão tem gerente algorítmico dizendo a hora de respirar\nNa parede da oficina o papel E-Ink não faz alarde\nMostra a receita do pão no sol tranquilo da tarde\nVinte e quatro bytes no ClaimHandle, a farinha já reservou\nSem ponto flutuante errante, o inteiro exato fechou!\n\n[Chorus]\nÉ o metrônomo silencioso da nossa liberdade\nComo uma roda de choro tocando na mesma cidade\nA partitura segura a memória na palma da mão\nPra gente ter arte e conversa ao redor do fogão!\nNão é chicote, é compasso, é ferramenta convivial\nNa Franquia de Código Aberto do nosso quintal!\n\n[Verse 2]\nE se a nuvem fechar lá fora e o forno grande cair\nNa física não tem control-Z, mas ninguém vai desistir\nGeorgescu-Roegen ensinou que a matéria quer caminhar\nA Saga de Salvamento põe a massa pra transformar\nNada vira lixo sem dono, nada vira culpa ou prisão\nO que não foi pro forno hoje vira gás e adubo no chão!\n\n[Bridge: Solo virtuoso de clarinete e cavaquinho conversando em contraponto com o pedal da bancada]\n\n[Outro]\nPisa no pedal de ferro com a mão cheia de farinha\nO relógio da comunidade bate junto com a cozinha\nZero float, zero patrão...\nSó o compasso do coração.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 10.8,
+          "endTime": 20.3,
+          "lines": [
+            "[Intro: Violão de 7 cordas fazendo uma baixaria elegante, acompanhado pelo clique rítmico de um metrônomo de madeira e o chiar de uma pá de padaria]"
+          ],
+          "text": "[Intro: Violão de 7 cordas fazendo uma baixaria elegante, acompanhado pelo clique rítmico de um metrônomo de madeira e o chiar de uma pá de padaria]"
+        },
+        {
+          "index": 1,
+          "startTime": 20.3,
+          "endTime": 53.6,
+          "lines": [
+            "[Verse 1]",
+            "Não tem apito de fábrica, não tem tela a vigiar",
+            "Não tem gerente algorítmico dizendo a hora de respirar",
+            "Na parede da oficina o papel E-Ink não faz alarde",
+            "Mostra a receita do pão no sol tranquilo da tarde",
+            "Vinte e quatro bytes no ClaimHandle, a farinha já reservou",
+            "Sem ponto flutuante errante, o inteiro exato fechou!"
+          ],
+          "text": "[Verse 1]\nNão tem apito de fábrica, não tem tela a vigiar\nNão tem gerente algorítmico dizendo a hora de respirar\nNa parede da oficina o papel E-Ink não faz alarde\nMostra a receita do pão no sol tranquilo da tarde\nVinte e quatro bytes no ClaimHandle, a farinha já reservou\nSem ponto flutuante errante, o inteiro exato fechou!"
+        },
+        {
+          "index": 2,
+          "startTime": 53.6,
+          "endTime": 86.9,
+          "lines": [
+            "[Chorus]",
+            "É o metrônomo silencioso da nossa liberdade",
+            "Como uma roda de choro tocando na mesma cidade",
+            "A partitura segura a memória na palma da mão",
+            "Pra gente ter arte e conversa ao redor do fogão!",
+            "Não é chicote, é compasso, é ferramenta convivial",
+            "Na Franquia de Código Aberto do nosso quintal!"
+          ],
+          "text": "[Chorus]\nÉ o metrônomo silencioso da nossa liberdade\nComo uma roda de choro tocando na mesma cidade\nA partitura segura a memória na palma da mão\nPra gente ter arte e conversa ao redor do fogão!\nNão é chicote, é compasso, é ferramenta convivial\nNa Franquia de Código Aberto do nosso quintal!"
+        },
+        {
+          "index": 3,
+          "startTime": 86.9,
+          "endTime": 120.2,
+          "lines": [
+            "[Verse 2]",
+            "E se a nuvem fechar lá fora e o forno grande cair",
+            "Na física não tem control-Z, mas ninguém vai desistir",
+            "Georgescu-Roegen ensinou que a matéria quer caminhar",
+            "A Saga de Salvamento põe a massa pra transformar",
+            "Nada vira lixo sem dono, nada vira culpa ou prisão",
+            "O que não foi pro forno hoje vira gás e adubo no chão!"
+          ],
+          "text": "[Verse 2]\nE se a nuvem fechar lá fora e o forno grande cair\nNa física não tem control-Z, mas ninguém vai desistir\nGeorgescu-Roegen ensinou que a matéria quer caminhar\nA Saga de Salvamento põe a massa pra transformar\nNada vira lixo sem dono, nada vira culpa ou prisão\nO que não foi pro forno hoje vira gás e adubo no chão!"
+        },
+        {
+          "index": 4,
+          "startTime": 120.2,
+          "endTime": 129.7,
+          "lines": [
+            "[Bridge: Solo virtuoso de clarinete e cavaquinho conversando em contraponto com o pedal da bancada]"
+          ],
+          "text": "[Bridge: Solo virtuoso de clarinete e cavaquinho conversando em contraponto com o pedal da bancada]"
+        },
+        {
+          "index": 5,
+          "startTime": 129.7,
+          "endTime": 153.4,
+          "lines": [
+            "[Outro]",
+            "Pisa no pedal de ferro com a mão cheia de farinha",
+            "O relógio da comunidade bate junto com a cozinha",
+            "Zero float, zero patrão...",
+            "Só o compasso do coração."
+          ],
+          "text": "[Outro]\nPisa no pedal de ferro com a mão cheia de farinha\nO relógio da comunidade bate junto com a cozinha\nZero float, zero patrão...\nSó o compasso do coração."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 9,
+      "numberStr": "09",
+      "slug": "09-dez-mil-ticks-antes-da-aurora",
+      "title": "Dez Mil Ticks Antes da Aurora",
+      "subtitle": null,
+      "fullTitle": "Dez Mil Ticks Antes da Aurora",
+      "side": "B",
+      "style": "MPB Progressiva / Clube da Esquina",
+      "bpm": 92,
+      "durationSeconds": 221.16,
+      "durationFormatted": "03:41",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Violão de 12 cordas, piano Rhodes e flauta mineira celebrando o ensaio de dez mil auroras no espelho do Oasis antes de tocar qualquer relé real — e o instante em que a máquina manda desligar os tornos para a festa do bairro.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/09-dez-mil-ticks-antes-da-aurora.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/09-dez-mil-ticks-antes-da-aurora.m4a",
+      "rawFile": "audio/09-dez-mil-ticks-antes-da-aurora.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Intro: Dedilhado cristalino de violão de 12 cordas e flauta de madeira evocando o amanhecer na serra]\n\n[Verse 1]\nAntes que a chave toque o ferro da subestação\nAntes que o fogo acenda o forno do nosso pão\nDez mil auroras já correram dentro do simulador\nNo espelho d'água do Oasis a tempestade já passou\nNinguém é cobaia da pressa, ninguém trabalha no escuro\nO código dança com a física antes de tocar o futuro.\n\n[Chorus]\nDez mil ticks antes da aurora, a semente já provou\nQue aguenta a seca de agosto e a nuvem que carregou\nVinte e cinco caminhos abertos, do incêndio à festa do grão\nQuando a máquina aprende o silêncio, floresce a conversação!\n\n[Verse 2]\nNa serraria a tora espera dezoito luas secar\nNa casa de acolhida a noite tem quem venha vigiar\nSe chegam duzentos irmãos fugindo da grande enchente\nA cozinha multiplica o caldo e a mesa abraça toda gente\nE quando a colheita termina, o próprio sistema diz:\n\"Desliguem os tornos agora, que hoje o bairro vai ser feliz!\"\n\n[Bridge: Harmonia vocal a quatro vozes ao estilo mineiro com piano Rhodes e percussão de sementes]\n\n[Outro]\nNo Horizonte Omega o pão já saiu do calor\nNão tem tela brilhando no rosto, não tem chefe nem cobrador\nSó o cheiro de café fresco na brisa da manhã...\nE a liberdade inteira de uma vida sã.",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 12.0,
+          "endTime": 25.9,
+          "lines": [
+            "[Intro: Dedilhado cristalino de violão de 12 cordas e flauta de madeira evocando o amanhecer na serra]"
+          ],
+          "text": "[Intro: Dedilhado cristalino de violão de 12 cordas e flauta de madeira evocando o amanhecer na serra]"
+        },
+        {
+          "index": 1,
+          "startTime": 25.9,
+          "endTime": 74.7,
+          "lines": [
+            "[Verse 1]",
+            "Antes que a chave toque o ferro da subestação",
+            "Antes que o fogo acenda o forno do nosso pão",
+            "Dez mil auroras já correram dentro do simulador",
+            "No espelho d'água do Oasis a tempestade já passou",
+            "Ninguém é cobaia da pressa, ninguém trabalha no escuro",
+            "O código dança com a física antes de tocar o futuro."
+          ],
+          "text": "[Verse 1]\nAntes que a chave toque o ferro da subestação\nAntes que o fogo acenda o forno do nosso pão\nDez mil auroras já correram dentro do simulador\nNo espelho d'água do Oasis a tempestade já passou\nNinguém é cobaia da pressa, ninguém trabalha no escuro\nO código dança com a física antes de tocar o futuro."
+        },
+        {
+          "index": 2,
+          "startTime": 74.7,
+          "endTime": 109.6,
+          "lines": [
+            "[Chorus]",
+            "Dez mil ticks antes da aurora, a semente já provou",
+            "Que aguenta a seca de agosto e a nuvem que carregou",
+            "Vinte e cinco caminhos abertos, do incêndio à festa do grão",
+            "Quando a máquina aprende o silêncio, floresce a conversação!"
+          ],
+          "text": "[Chorus]\nDez mil ticks antes da aurora, a semente já provou\nQue aguenta a seca de agosto e a nuvem que carregou\nVinte e cinco caminhos abertos, do incêndio à festa do grão\nQuando a máquina aprende o silêncio, floresce a conversação!"
+        },
+        {
+          "index": 3,
+          "startTime": 109.6,
+          "endTime": 158.4,
+          "lines": [
+            "[Verse 2]",
+            "Na serraria a tora espera dezoito luas secar",
+            "Na casa de acolhida a noite tem quem venha vigiar",
+            "Se chegam duzentos irmãos fugindo da grande enchente",
+            "A cozinha multiplica o caldo e a mesa abraça toda gente",
+            "E quando a colheita termina, o próprio sistema diz:",
+            "\"Desliguem os tornos agora, que hoje o bairro vai ser feliz!\""
+          ],
+          "text": "[Verse 2]\nNa serraria a tora espera dezoito luas secar\nNa casa de acolhida a noite tem quem venha vigiar\nSe chegam duzentos irmãos fugindo da grande enchente\nA cozinha multiplica o caldo e a mesa abraça toda gente\nE quando a colheita termina, o próprio sistema diz:\n\"Desliguem os tornos agora, que hoje o bairro vai ser feliz!\""
+        },
+        {
+          "index": 4,
+          "startTime": 158.4,
+          "endTime": 172.3,
+          "lines": [
+            "[Bridge: Harmonia vocal a quatro vozes ao estilo mineiro com piano Rhodes e percussão de sementes]"
+          ],
+          "text": "[Bridge: Harmonia vocal a quatro vozes ao estilo mineiro com piano Rhodes e percussão de sementes]"
+        },
+        {
+          "index": 5,
+          "startTime": 172.3,
+          "endTime": 207.2,
+          "lines": [
+            "[Outro]",
+            "No Horizonte Omega o pão já saiu do calor",
+            "Não tem tela brilhando no rosto, não tem chefe nem cobrador",
+            "Só o cheiro de café fresco na brisa da manhã...",
+            "E a liberdade inteira de uma vida sã."
+          ],
+          "text": "[Outro]\nNo Horizonte Omega o pão já saiu do calor\nNão tem tela brilhando no rosto, não tem chefe nem cobrador\nSó o cheiro de café fresco na brisa da manhã...\nE a liberdade inteira de uma vida sã."
+        }
+      ],
+      "songbook": null
+    },
+    {
+      "number": 10,
+      "numberStr": "10",
+      "slug": "10-ninguem-vale-menos-que-um",
+      "title": "Ninguém Vale Menos que Um",
+      "subtitle": "E o Teto é Pi",
+      "fullTitle": "Ninguém Vale Menos que Um (E o Teto é Pi)",
+      "side": "B",
+      "style": "Baião-Jazz Acústico (Sanfona & Zabumba)",
+      "bpm": 108,
+      "durationSeconds": 180.0,
+      "durationFormatted": "03:00",
+      "pauseAfterSeconds": 0,
+      "linerNote": "Sanfona virtuosa, triângulo e zabumba celebrando o fim da reunião de condomínio até meia-noite: piso sagrado B=1 para todos, mérito técnico de ofício limitado pela assíntota de Knuth em 3,14 e regras com pôr-do-sol.",
+      "coverUrl": "/lps/radio-lambda-brasil-s2/tracks/10-ninguem-vale-menos-que-um.jpg",
+      "audioUrl": "/lps/radio-lambda-brasil-s2/audio/10-ninguem-vale-menos-que-um.m4a",
+      "rawFile": "audio/10-ninguem-vale-menos-que-um.m4a",
+      "masterWavFile": "",
+      "masterFlacFile": "",
+      "lyrics": "[Intro: Sanfona e flauta fazendo uma melodia sincopada em compasso matemático que desemboca num baião gostoso de dançar]\n\n[Verse 1]\nAcabou a reunião de condomínio até meia-noite\nAcabou o dono da senha com o seu açoite\nO usuário root sumiu na poeira da história\nA chave mora no silício e na nossa memória\nSe Dona Maria perder o cartão lá no pomar\nTrês vizinhos no café vêm ajudar a recuperar!\n\n[Chorus]\nNa nossa roda ninguém vale menos que Um!\nEsse é o chão sagrado de todo mundo no Comum!\nMas quem suou na turbina e conhece o fio de cor\nSoma o mérito do ofício pra cuidar do gerador\nVai subindo devagar, sem virar rei por aqui\nPorque a curva de Knuth tem o teto lá no Pi!\nTrês vírgula quatorze, nem um milésimo a mais\nQuatro aprendizes juntos têm a força dos cardeais!\n\n[Verse 2]\nA engenheira lá na usina pesa quatro no painel\nMas quando o assunto é a escola ou a praça sob o céu\nO voto dela volta a ser exatamente igual ao meu\nNão tem casta, não tem trono, nem cacique que venceu\nE toda regra já nasce com data pra pôr-do-sol\nSe não servir mais pra vida, desmancha como farol!\n\n[Bridge: Solo alegre de sanfona e triângulo conversando com batidas de chaveiro criptográfico]\n\n[Outro]\nVinte minutos por semana e o resto é pra viver\nPedersen guarda o segredo do que você escolher\nNinguém vale menos que Um...\nE o teto é Pi no nosso Comum!",
+      "stanzas": [
+        {
+          "index": 0,
+          "startTime": 11.7,
+          "endTime": 21.3,
+          "lines": [
+            "[Intro: Sanfona e flauta fazendo uma melodia sincopada em compasso matemático que desemboca num baião gostoso de dançar]"
+          ],
+          "text": "[Intro: Sanfona e flauta fazendo uma melodia sincopada em compasso matemático que desemboca num baião gostoso de dançar]"
+        },
+        {
+          "index": 1,
+          "startTime": 21.3,
+          "endTime": 55.1,
+          "lines": [
+            "[Verse 1]",
+            "Acabou a reunião de condomínio até meia-noite",
+            "Acabou o dono da senha com o seu açoite",
+            "O usuário root sumiu na poeira da história",
+            "A chave mora no silício e na nossa memória",
+            "Se Dona Maria perder o cartão lá no pomar",
+            "Três vizinhos no café vêm ajudar a recuperar!"
+          ],
+          "text": "[Verse 1]\nAcabou a reunião de condomínio até meia-noite\nAcabou o dono da senha com o seu açoite\nO usuário root sumiu na poeira da história\nA chave mora no silício e na nossa memória\nSe Dona Maria perder o cartão lá no pomar\nTrês vizinhos no café vêm ajudar a recuperar!"
+        },
+        {
+          "index": 2,
+          "startTime": 55.1,
+          "endTime": 98.5,
+          "lines": [
+            "[Chorus]",
+            "Na nossa roda ninguém vale menos que Um!",
+            "Esse é o chão sagrado de todo mundo no Comum!",
+            "Mas quem suou na turbina e conhece o fio de cor",
+            "Soma o mérito do ofício pra cuidar do gerador",
+            "Vai subindo devagar, sem virar rei por aqui",
+            "Porque a curva de Knuth tem o teto lá no Pi!",
+            "Três vírgula quatorze, nem um milésimo a mais",
+            "Quatro aprendizes juntos têm a força dos cardeais!"
+          ],
+          "text": "[Chorus]\nNa nossa roda ninguém vale menos que Um!\nEsse é o chão sagrado de todo mundo no Comum!\nMas quem suou na turbina e conhece o fio de cor\nSoma o mérito do ofício pra cuidar do gerador\nVai subindo devagar, sem virar rei por aqui\nPorque a curva de Knuth tem o teto lá no Pi!\nTrês vírgula quatorze, nem um milésimo a mais\nQuatro aprendizes juntos têm a força dos cardeais!"
+        },
+        {
+          "index": 3,
+          "startTime": 98.5,
+          "endTime": 132.2,
+          "lines": [
+            "[Verse 2]",
+            "A engenheira lá na usina pesa quatro no painel",
+            "Mas quando o assunto é a escola ou a praça sob o céu",
+            "O voto dela volta a ser exatamente igual ao meu",
+            "Não tem casta, não tem trono, nem cacique que venceu",
+            "E toda regra já nasce com data pra pôr-do-sol",
+            "Se não servir mais pra vida, desmancha como farol!"
+          ],
+          "text": "[Verse 2]\nA engenheira lá na usina pesa quatro no painel\nMas quando o assunto é a escola ou a praça sob o céu\nO voto dela volta a ser exatamente igual ao meu\nNão tem casta, não tem trono, nem cacique que venceu\nE toda regra já nasce com data pra pôr-do-sol\nSe não servir mais pra vida, desmancha como farol!"
+        },
+        {
+          "index": 4,
+          "startTime": 132.2,
+          "endTime": 141.9,
+          "lines": [
+            "[Bridge: Solo alegre de sanfona e triângulo conversando com batidas de chaveiro criptográfico]"
+          ],
+          "text": "[Bridge: Solo alegre de sanfona e triângulo conversando com batidas de chaveiro criptográfico]"
+        },
+        {
+          "index": 5,
+          "startTime": 141.9,
+          "endTime": 166.0,
+          "lines": [
+            "[Outro]",
+            "Vinte minutos por semana e o resto é pra viver",
+            "Pedersen guarda o segredo do que você escolher",
+            "Ninguém vale menos que Um...",
+            "E o teto é Pi no nosso Comum!"
+          ],
+          "text": "[Outro]\nVinte minutos por semana e o resto é pra viver\nPedersen guarda o segredo do que você escolher\nNinguém vale menos que Um...\nE o teto é Pi no nosso Comum!"
+        }
+      ],
+      "songbook": null
+    }
+  ],
+  "youtubeChapters": [
+    {
+      "trackNumber": "01",
+      "title": "O Solo e a Colheita",
+      "side": "A",
+      "startSeconds": 0.0,
+      "timestamp": "00:00",
+      "line": "00:00 01. O Solo e a Colheita"
+    },
+    {
+      "trackNumber": "02",
+      "title": "O Chão Soberano Sob os Nossos Pés",
+      "side": "A",
+      "startSeconds": 179.96,
+      "timestamp": "03:00",
+      "line": "03:00 02. O Chão Soberano Sob os Nossos Pés"
+    },
+    {
+      "trackNumber": "03",
+      "title": "Setenta e Cinco Nanoamperes ao Amanhecer",
+      "side": "A",
+      "startSeconds": 359.84,
+      "timestamp": "06:00",
+      "line": "06:00 03. Setenta e Cinco Nanoamperes ao Amanhecer"
+    },
+    {
+      "trackNumber": "04",
+      "title": "A Alavanca de Latão Vermelho e o Moinho Silencioso",
+      "side": "A",
+      "startSeconds": 539.64,
+      "timestamp": "09:00",
+      "line": "09:00 04. A Alavanca de Latão Vermelho e o Moinho Silencioso"
+    },
+    {
+      "trackNumber": "05",
+      "title": "Vá Subir a Serra na Sexta de Manhã",
+      "side": "A",
+      "startSeconds": 719.64,
+      "timestamp": "12:00",
+      "line": "12:00 05. Vá Subir a Serra na Sexta de Manhã"
+    },
+    {
+      "trackNumber": "06",
+      "title": "Sem Etiqueta de Preço na Chaleira",
+      "side": "B",
+      "startSeconds": 903.1,
+      "timestamp": "15:03",
+      "line": "15:03 06. Sem Etiqueta de Preço na Chaleira"
+    },
+    {
+      "trackNumber": "07",
+      "title": "Soma Zero Entre os Vales",
+      "side": "B",
+      "startSeconds": 1083.06,
+      "timestamp": "18:03",
+      "line": "18:03 07. Soma Zero Entre os Vales"
+    },
+    {
+      "trackNumber": "08",
+      "title": "O Metrônomo Silencioso",
+      "side": "B",
+      "startSeconds": 1263.02,
+      "timestamp": "21:03",
+      "line": "21:03 08. O Metrônomo Silencioso"
+    },
+    {
+      "trackNumber": "09",
+      "title": "Dez Mil Ticks Antes da Aurora",
+      "side": "B",
+      "startSeconds": 1429.78,
+      "timestamp": "23:50",
+      "line": "23:50 09. Dez Mil Ticks Antes da Aurora"
+    },
+    {
+      "trackNumber": "10",
+      "title": "Ninguém Vale Menos que Um",
+      "side": "B",
+      "startSeconds": 1650.94,
+      "timestamp": "27:31",
+      "line": "27:31 10. Ninguém Vale Menos que Um"
+    }
+  ]
+}

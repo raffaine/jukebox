@@ -4597,6 +4597,857 @@
           "line": "27:31 10. Ninguém Vale Menos que Um"
         }
       ]
+    },
+    {
+      "id": "radio-lambda-brasil-s2-disco-2",
+      "slug": "radio-lambda-brasil-s2-disco-2",
+      "title": "Rádio Lambda Brasil — 2ª Temp. (Disco 2)",
+      "subtitle": "As Frequências de 48 Volts · Disco 2 (Faixas 11–17 · PT-BR)",
+      "artist": "Rádio Lambda Brasil (Theo & Maya)",
+      "year": 2026,
+      "genre": "Afro-Samba / Bossa-Nova / Partido-Alto / Maracatu / Clube da Esquina",
+      "format": "LP Duplo — Disco 2 de 2 (Vinil 12\" & Edição Digital dos Comuns)",
+      "license": "CC BY-SA 4.0",
+      "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/cover.jpg",
+      "storeCoverFile": "cover.jpg",
+      "bookletPdfUrl": "",
+      "songbookPdfUrl": "",
+      "chordShapes": {},
+      "palette": {
+        "bgPrimary": "#130f0c",
+        "bgSecondary": "#1f1712",
+        "accent": "#e5a24a",
+        "accentWarm": "#f3c778",
+        "textMain": "#f5efe6",
+        "textMuted": "#b39f89",
+        "labelSideA": "#a84c2c",
+        "labelSideB": "#2b6b5a"
+      },
+      "epigraph": "“Não é sonho pro futuro, a semente está na mão — começa na nossa rua, começa no nosso pão. Bem-vindos ao Horizonte Comum.”",
+      "backCoverText": [
+        "O Disco 2 conclui a travessia musical da 2ª Temporada da Rádio Lambda Brasil com sete canções que percorrem a riqueza rítmica do país — do afro-samba e da bossa-nova ao partido-alto, maracatu, ciranda, viola caipira de 10 cordas e o sopro cinematográfico do Clube da Esquina.",
+        "No Lado A (Porto Seguro, Lentes e Cimbre), a música desce às camadas humanas da arquitetura: o cuidado incondicional de zero tokens e a saída de Porto Seguro em 500ms, as cinco lentes semânticas que unem saber quilombola, indígena e física SI, a tela E-Ink que sabe ficar em silêncio e o partido-alto da carapaça cooperativa brasileira.",
+        "Ao virar o vinil para o Lado B (Cunha, Gênesis e Horizonte Comum), o maracatu celebra o dia em que a dependência externa zera (Phi = 0) e o cimbre cai, a viola caipira acende o primeiro LED no barro do mutirão Gênesis e o grande final abre as janelas de uma terça-feira comum onde as sete camadas dormem sob o chão para a vida inteira florescer."
+      ],
+      "credits": {
+        "production": "Produzido para a Rádio Lambda Brasil (2ª Temporada — Disco 2 de 2) — O Coletivo · Comuns Cenário Lambda.",
+        "dedication": "Dedicado aos mutirões, às rodas restaurativas, às cozinhas solidárias e a cada vizinhança que já pratica o Horizonte Comum hoje.",
+        "masteringSpec": "AAC Estéreo 48 kHz (256 kbps) — Edição Livre dos Comuns"
+      },
+      "sides": {
+        "A": {
+          "id": "A",
+          "title": "Porto Seguro, Lentes e Cimbre",
+          "subtitle": "Faixas 01 a 04 (Eps. 11–14)",
+          "description": "Cuidado de zero tokens e saída em 500ms, cinco lentes para a mesma luz, telas E-Ink que sabem calar e o samba de partido-alto da carapaça cooperativa.",
+          "durationSeconds": 739.08,
+          "durationFormatted": "12:19",
+          "trackNumbers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "turnPauseSeconds": 3.5
+        },
+        "B": {
+          "id": "B",
+          "title": "Cunha, Gênesis e Horizonte Comum",
+          "subtitle": "Faixas 05 a 07 (Eps. 15–17)",
+          "description": "Maracatu e ciranda da retirada das cunhas (Phi = 0), viola caipira do primeiro LED no barro e o grande final de uma terça-feira no Horizonte Comum.",
+          "durationSeconds": 639.16,
+          "durationFormatted": "10:39",
+          "trackNumbers": [
+            5,
+            6,
+            7
+          ],
+          "turnPauseSeconds": 0
+        }
+      },
+      "totalDurationSeconds": 1378.24,
+      "totalDurationFormatted": "22:58",
+      "tracks": [
+        {
+          "number": 1,
+          "numberStr": "01",
+          "slug": "01-quinhentos-milissegundos-para-a-liberdade",
+          "title": "Quinhentos Milissegundos para a Liberdade",
+          "subtitle": null,
+          "fullTitle": "Quinhentos Milissegundos para a Liberdade",
+          "side": "A",
+          "style": "Afro-Samba / MPB Contemporânea",
+          "bpm": 92,
+          "durationSeconds": 183.16,
+          "durationFormatted": "03:03",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Violão de nylon, atabaque suave e coro comunitário celebrando o Invariante de Cuidado de Zero Tokens, a Saída de Porto Seguro em 500ms sem pedir permissão a conselho e a justiça restaurativa sem prisões.",
+          "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/tracks/01-quinhentos-milissegundos-para-a-liberdade.jpg",
+          "audioUrl": "/lps/radio-lambda-brasil-s2-disco-2/audio/01-quinhentos-milissegundos-para-a-liberdade.m4a",
+          "rawFile": "audio/01-quinhentos-milissegundos-para-a-liberdade.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "[Intro: Violão de nylon e violoncelo em diálogo profundo, seguidos pelo pulso calmo de um coração em percussão de madeira]\n\n[Verse 1]\nAqui a criança que acabou de nascer\nE o velho Joaquim que começa a esquecer\nNão precisam provar em planilha ou moeda\nQue merecem o pão, o pomar e a vereda\nPorque a vida não pede licença ao balcão\nO cuidado é a raiz da nossa Constituição!\n\n[Chorus]\nE toda porta que abriga também sabe libertar\nEm quinhentos milissegundos o ferrolho vai mudar\nNenhuma mulher fica presa no medo ou na escuridão\nNão precisa pedir pra conselho, nem pedir autorização!\nPorto Seguro aceso no toque da própria mão\nSó é livre a morada que não vira prisão!\n\n[Verse 2]\nSe o torno falhou na oficina, ninguém vai caçar culpado\nA caixa-preta no Oasis conserta o passo errado\nE se a dor foi entre irmãos, não tem cela nem juiz\nTem a roda restaurativa pra curar nossa cicatriz\nTodo decreto de crise já nasce pra terminar\nEm setenta e duas horas o poder volta pro lugar!\n\n[Bridge: Coro comunitário luminoso subindo com violoncelo e percussão afro-brasileira]\n\n[Outro]\nSem rei, sem refém, sem colônia ao dividir\nO nó que nasce da gente já nasce livre pra ir\nQuinhentos milissegundos...\nE a vida inteira pra florir.",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 12.8,
+              "endTime": 23.1,
+              "lines": [
+                "[Intro: Violão de nylon e violoncelo em diálogo profundo, seguidos pelo pulso calmo de um coração em percussão de madeira]"
+              ],
+              "text": "[Intro: Violão de nylon e violoncelo em diálogo profundo, seguidos pelo pulso calmo de um coração em percussão de madeira]"
+            },
+            {
+              "index": 1,
+              "startTime": 23.1,
+              "endTime": 59.3,
+              "lines": [
+                "[Verse 1]",
+                "Aqui a criança que acabou de nascer",
+                "E o velho Joaquim que começa a esquecer",
+                "Não precisam provar em planilha ou moeda",
+                "Que merecem o pão, o pomar e a vereda",
+                "Porque a vida não pede licença ao balcão",
+                "O cuidado é a raiz da nossa Constituição!"
+              ],
+              "text": "[Verse 1]\nAqui a criança que acabou de nascer\nE o velho Joaquim que começa a esquecer\nNão precisam provar em planilha ou moeda\nQue merecem o pão, o pomar e a vereda\nPorque a vida não pede licença ao balcão\nO cuidado é a raiz da nossa Constituição!"
+            },
+            {
+              "index": 2,
+              "startTime": 59.3,
+              "endTime": 95.4,
+              "lines": [
+                "[Chorus]",
+                "E toda porta que abriga também sabe libertar",
+                "Em quinhentos milissegundos o ferrolho vai mudar",
+                "Nenhuma mulher fica presa no medo ou na escuridão",
+                "Não precisa pedir pra conselho, nem pedir autorização!",
+                "Porto Seguro aceso no toque da própria mão",
+                "Só é livre a morada que não vira prisão!"
+              ],
+              "text": "[Chorus]\nE toda porta que abriga também sabe libertar\nEm quinhentos milissegundos o ferrolho vai mudar\nNenhuma mulher fica presa no medo ou na escuridão\nNão precisa pedir pra conselho, nem pedir autorização!\nPorto Seguro aceso no toque da própria mão\nSó é livre a morada que não vira prisão!"
+            },
+            {
+              "index": 3,
+              "startTime": 95.4,
+              "endTime": 131.5,
+              "lines": [
+                "[Verse 2]",
+                "Se o torno falhou na oficina, ninguém vai caçar culpado",
+                "A caixa-preta no Oasis conserta o passo errado",
+                "E se a dor foi entre irmãos, não tem cela nem juiz",
+                "Tem a roda restaurativa pra curar nossa cicatriz",
+                "Todo decreto de crise já nasce pra terminar",
+                "Em setenta e duas horas o poder volta pro lugar!"
+              ],
+              "text": "[Verse 2]\nSe o torno falhou na oficina, ninguém vai caçar culpado\nA caixa-preta no Oasis conserta o passo errado\nE se a dor foi entre irmãos, não tem cela nem juiz\nTem a roda restaurativa pra curar nossa cicatriz\nTodo decreto de crise já nasce pra terminar\nEm setenta e duas horas o poder volta pro lugar!"
+            },
+            {
+              "index": 4,
+              "startTime": 131.5,
+              "endTime": 141.8,
+              "lines": [
+                "[Bridge: Coro comunitário luminoso subindo com violoncelo e percussão afro-brasileira]"
+              ],
+              "text": "[Bridge: Coro comunitário luminoso subindo com violoncelo e percussão afro-brasileira]"
+            },
+            {
+              "index": 5,
+              "startTime": 141.8,
+              "endTime": 167.6,
+              "lines": [
+                "[Outro]",
+                "Sem rei, sem refém, sem colônia ao dividir",
+                "O nó que nasce da gente já nasce livre pra ir",
+                "Quinhentos milissegundos...",
+                "E a vida inteira pra florir."
+              ],
+              "text": "[Outro]\nSem rei, sem refém, sem colônia ao dividir\nO nó que nasce da gente já nasce livre pra ir\nQuinhentos milissegundos...\nE a vida inteira pra florir."
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 2,
+          "numberStr": "02",
+          "slug": "02-cinco-lentes-para-a-mesma-luz",
+          "title": "Cinco Lentes para a Mesma Luz",
+          "subtitle": null,
+          "fullTitle": "Cinco Lentes para a Mesma Luz",
+          "side": "A",
+          "style": "Bossa-Nova / Samba-Canção MPB",
+          "bpm": 98,
+          "durationSeconds": 207.96,
+          "durationFormatted": "03:28",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Flauta de bambu, kalimba e dueto solar descolonizando a interface: na lente da cozinha o Joule vira forno e pão, na floresta é lua cheia no sertão e o Descompilador bloqueia qualquer jabuti antes do voto.",
+          "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/tracks/02-cinco-lentes-para-a-mesma-luz.jpg",
+          "audioUrl": "/lps/radio-lambda-brasil-s2-disco-2/audio/02-cinco-lentes-para-a-mesma-luz.m4a",
+          "rawFile": "audio/02-cinco-lentes-para-a-mesma-luz.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "[Intro: Flauta de bambu e violão de nylon dedilhando uma harmonia solar acompanhada por chocalho de sementes]\n\n[Verse 1]\nAcabou o latim dos engenheiros no altar\nNinguém precisa ler binário pra poder participar\nA mesma luz que vem do chão, da água e do metal\nAtravessa o prisma limpo do nosso cristal\nCinco lentes diferentes pra mesma verdade brilhar\nSem mentira na tela, sem ninguém manipular!\n\n[Chorus]\nNa lente da cozinha o Joule vira forno e pão\nNa lente da floresta é lua cheia no sertão\nA criança vê o rio brincando no simulador\nA raizeira vê a folha que cura a nossa dor\nE o código não mente pro português da gente\nCinco lentes pra mesma luz, na mesma semente!\n\n[Verse 2]\nSe alguém tentar esconder jabuti na tubulação\nO Descompilador avisa antes da votação\nE a inteligência artificial que mora no galpão\nÉ bibliotecária sábia, mas não tem chave na mão\nNão tem voto, não tem trono, nem válvula pra abrir\nSó faz pergunta bonita pra ajudar a descobrir!\n\n[Bridge: Flauta de bambu e kalimba conversando com um coro suave em harmonia]\n\n[Outro]\nDo quilombo ao laboratório, da semente ao silício\nToda língua tem morada, todo saber tem ofício\nCinco lentes para a mesma luz...\nQue a nossa mão conduz.",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 14,
+              "endTime": 25.9,
+              "lines": [
+                "[Intro: Flauta de bambu e violão de nylon dedilhando uma harmonia solar acompanhada por chocalho de sementes]"
+              ],
+              "text": "[Intro: Flauta de bambu e violão de nylon dedilhando uma harmonia solar acompanhada por chocalho de sementes]"
+            },
+            {
+              "index": 1,
+              "startTime": 25.9,
+              "endTime": 67.4,
+              "lines": [
+                "[Verse 1]",
+                "Acabou o latim dos engenheiros no altar",
+                "Ninguém precisa ler binário pra poder participar",
+                "A mesma luz que vem do chão, da água e do metal",
+                "Atravessa o prisma limpo do nosso cristal",
+                "Cinco lentes diferentes pra mesma verdade brilhar",
+                "Sem mentira na tela, sem ninguém manipular!"
+              ],
+              "text": "[Verse 1]\nAcabou o latim dos engenheiros no altar\nNinguém precisa ler binário pra poder participar\nA mesma luz que vem do chão, da água e do metal\nAtravessa o prisma limpo do nosso cristal\nCinco lentes diferentes pra mesma verdade brilhar\nSem mentira na tela, sem ninguém manipular!"
+            },
+            {
+              "index": 2,
+              "startTime": 67.4,
+              "endTime": 108.9,
+              "lines": [
+                "[Chorus]",
+                "Na lente da cozinha o Joule vira forno e pão",
+                "Na lente da floresta é lua cheia no sertão",
+                "A criança vê o rio brincando no simulador",
+                "A raizeira vê a folha que cura a nossa dor",
+                "E o código não mente pro português da gente",
+                "Cinco lentes pra mesma luz, na mesma semente!"
+              ],
+              "text": "[Chorus]\nNa lente da cozinha o Joule vira forno e pão\nNa lente da floresta é lua cheia no sertão\nA criança vê o rio brincando no simulador\nA raizeira vê a folha que cura a nossa dor\nE o código não mente pro português da gente\nCinco lentes pra mesma luz, na mesma semente!"
+            },
+            {
+              "index": 3,
+              "startTime": 108.9,
+              "endTime": 150.4,
+              "lines": [
+                "[Verse 2]",
+                "Se alguém tentar esconder jabuti na tubulação",
+                "O Descompilador avisa antes da votação",
+                "E a inteligência artificial que mora no galpão",
+                "É bibliotecária sábia, mas não tem chave na mão",
+                "Não tem voto, não tem trono, nem válvula pra abrir",
+                "Só faz pergunta bonita pra ajudar a descobrir!"
+              ],
+              "text": "[Verse 2]\nSe alguém tentar esconder jabuti na tubulação\nO Descompilador avisa antes da votação\nE a inteligência artificial que mora no galpão\nÉ bibliotecária sábia, mas não tem chave na mão\nNão tem voto, não tem trono, nem válvula pra abrir\nSó faz pergunta bonita pra ajudar a descobrir!"
+            },
+            {
+              "index": 4,
+              "startTime": 150.4,
+              "endTime": 162.3,
+              "lines": [
+                "[Bridge: Flauta de bambu e kalimba conversando com um coro suave em harmonia]"
+              ],
+              "text": "[Bridge: Flauta de bambu e kalimba conversando com um coro suave em harmonia]"
+            },
+            {
+              "index": 5,
+              "startTime": 162.3,
+              "endTime": 192,
+              "lines": [
+                "[Outro]",
+                "Do quilombo ao laboratório, da semente ao silício",
+                "Toda língua tem morada, todo saber tem ofício",
+                "Cinco lentes para a mesma luz...",
+                "Que a nossa mão conduz."
+              ],
+              "text": "[Outro]\nDo quilombo ao laboratório, da semente ao silício\nToda língua tem morada, todo saber tem ofício\nCinco lentes para a mesma luz...\nQue a nossa mão conduz."
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 3,
+          "numberStr": "03",
+          "slug": "03-quando-a-tela-sabe-calar",
+          "title": "Quando a Tela Sabe Calar",
+          "subtitle": null,
+          "fullTitle": "Quando a Tela Sabe Calar",
+          "side": "A",
+          "style": "MPB Acústica Serena / Câmara",
+          "bpm": 84,
+          "durationSeconds": 210,
+          "durationFormatted": "03:30",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Violão dedilhado, violoncelo aveludado e vibrafone para a soberania da atenção: zero bolinhas vermelhas, tinta E-Ink de 0 mW descansando na parede e quinze horas de vida depois de dez segundos de leitura.",
+          "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/tracks/03-quando-a-tela-sabe-calar.jpg",
+          "audioUrl": "/lps/radio-lambda-brasil-s2-disco-2/audio/03-quando-a-tela-sabe-calar.m4a",
+          "rawFile": "audio/03-quando-a-tela-sabe-calar.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "[Intro: Violão de nylon dedilhado bem de perto, acompanhado por notas suaves de vibrafone e o canto distante de uma sabiá na manhã]\n\n[Verse 1]\nNão tem bolinha vermelha gritando na sua mão\nNão tem rolagem infinita roubando a sua atenção\nNa parede da cozinha a tinta dorme em paz\nZero miliwatts na folha que a manhã nos traz\nVocê lê em dez segundos o recado do pomar\nE depois fecha o caderno pra viver e conversar.\n\n[Chorus]\nQuando a tela sabe calar, a cidade volta a ouvir\nO barulho da cachoeira e as crianças a sorrir\nNenhuma voz pequenina é varrida pro tapete\nAté quem votou vencido assina o próprio lembrete\nPorque a verdade inteira não tem medo de escutar\nQuando a tela sabe calar, a gente volta a se olhar!\n\n[Verse 2]\nSe a fumaça vem da serra, a letra cresce no mural\nMostra a rota do abrigo com clareza de cristal\nE quando chega a colheita e o sábado de luar\nO painel da marcenaria põe poema no lugar\nNão fomos feitos pro vidro, nem pra luz artificial\nNossa lente mais bonita é o encontro no quintal!\n\n[Bridge: Solo delicado de violoncelo e violão de nylon em compasso de canção de ninar]\n\n[Outro]\nDez segundos de leitura, quinze horas de viver\nVocê está em dia com o mundo, não há nada a temer\nA tela soube calar...\nDeixa a vida conversar.",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 14,
+              "endTime": 26,
+              "lines": [
+                "[Intro: Violão de nylon dedilhado bem de perto, acompanhado por notas suaves de vibrafone e o canto distante de uma sabiá na manhã]"
+              ],
+              "text": "[Intro: Violão de nylon dedilhado bem de perto, acompanhado por notas suaves de vibrafone e o canto distante de uma sabiá na manhã]"
+            },
+            {
+              "index": 1,
+              "startTime": 26,
+              "endTime": 68,
+              "lines": [
+                "[Verse 1]",
+                "Não tem bolinha vermelha gritando na sua mão",
+                "Não tem rolagem infinita roubando a sua atenção",
+                "Na parede da cozinha a tinta dorme em paz",
+                "Zero miliwatts na folha que a manhã nos traz",
+                "Você lê em dez segundos o recado do pomar",
+                "E depois fecha o caderno pra viver e conversar."
+              ],
+              "text": "[Verse 1]\nNão tem bolinha vermelha gritando na sua mão\nNão tem rolagem infinita roubando a sua atenção\nNa parede da cozinha a tinta dorme em paz\nZero miliwatts na folha que a manhã nos traz\nVocê lê em dez segundos o recado do pomar\nE depois fecha o caderno pra viver e conversar."
+            },
+            {
+              "index": 2,
+              "startTime": 68,
+              "endTime": 110,
+              "lines": [
+                "[Chorus]",
+                "Quando a tela sabe calar, a cidade volta a ouvir",
+                "O barulho da cachoeira e as crianças a sorrir",
+                "Nenhuma voz pequenina é varrida pro tapete",
+                "Até quem votou vencido assina o próprio lembrete",
+                "Porque a verdade inteira não tem medo de escutar",
+                "Quando a tela sabe calar, a gente volta a se olhar!"
+              ],
+              "text": "[Chorus]\nQuando a tela sabe calar, a cidade volta a ouvir\nO barulho da cachoeira e as crianças a sorrir\nNenhuma voz pequenina é varrida pro tapete\nAté quem votou vencido assina o próprio lembrete\nPorque a verdade inteira não tem medo de escutar\nQuando a tela sabe calar, a gente volta a se olhar!"
+            },
+            {
+              "index": 3,
+              "startTime": 110,
+              "endTime": 152,
+              "lines": [
+                "[Verse 2]",
+                "Se a fumaça vem da serra, a letra cresce no mural",
+                "Mostra a rota do abrigo com clareza de cristal",
+                "E quando chega a colheita e o sábado de luar",
+                "O painel da marcenaria põe poema no lugar",
+                "Não fomos feitos pro vidro, nem pra luz artificial",
+                "Nossa lente mais bonita é o encontro no quintal!"
+              ],
+              "text": "[Verse 2]\nSe a fumaça vem da serra, a letra cresce no mural\nMostra a rota do abrigo com clareza de cristal\nE quando chega a colheita e o sábado de luar\nO painel da marcenaria põe poema no lugar\nNão fomos feitos pro vidro, nem pra luz artificial\nNossa lente mais bonita é o encontro no quintal!"
+            },
+            {
+              "index": 4,
+              "startTime": 152,
+              "endTime": 164,
+              "lines": [
+                "[Bridge: Solo delicado de violoncelo e violão de nylon em compasso de canção de ninar]"
+              ],
+              "text": "[Bridge: Solo delicado de violoncelo e violão de nylon em compasso de canção de ninar]"
+            },
+            {
+              "index": 5,
+              "startTime": 164,
+              "endTime": 194,
+              "lines": [
+                "[Outro]",
+                "Dez segundos de leitura, quinze horas de viver",
+                "Você está em dia com o mundo, não há nada a temer",
+                "A tela soube calar...",
+                "Deixa a vida conversar."
+              ],
+              "text": "[Outro]\nDez segundos de leitura, quinze horas de viver\nVocê está em dia com o mundo, não há nada a temer\nA tela soube calar...\nDeixa a vida conversar."
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 4,
+          "numberStr": "04",
+          "slug": "04-o-cimbre-de-madeira-e-a-pedra-fecho",
+          "title": "O Cimbre de Madeira e a Pedra-Fecho",
+          "subtitle": null,
+          "fullTitle": "O Cimbre de Madeira e a Pedra-Fecho",
+          "side": "A",
+          "style": "Samba de Roda / Partido-Alto Acústico",
+          "bpm": 106,
+          "durationSeconds": 137.96,
+          "durationFormatted": "02:18",
+          "pauseAfterSeconds": 3.5,
+          "linerNote": "Cavaquinho chorado, violão de 7 cordas e pandeiro traduzindo a carapaça cooperativa brasileira: Artigo 5º, Ato Cooperativo, Termo Territorial Coletivo, RPPN, Cozinha Solidária e Taxa de Câmbio Zero.",
+          "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/tracks/04-o-cimbre-de-madeira-e-a-pedra-fecho.jpg",
+          "audioUrl": "/lps/radio-lambda-brasil-s2-disco-2/audio/04-o-cimbre-de-madeira-e-a-pedra-fecho.m4a",
+          "rawFile": "audio/04-o-cimbre-de-madeira-e-a-pedra-fecho.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "[Intro: Cavaquinho e violão de 7 cordas abrindo um partido-alto elegante com pandeiro e tamborim]\n\n[Verse 1]\nPra levantar uma ponte de pedra sobre o ribeirão\nO mestre carpinteiro ergue o cimbre de madeira no chão\nA madeira segura a abóbada enquanto a obra vai subir\nMas quando a pedra-fecho encaixa, o arco não vai mais cair!\nA Camada Sete é o nosso cimbre, nossa casca de proteção\nPra semente crescer tranquila no coração da Constituição!\n\n[Chorus]\nNão somos parasitas, somos a flor do lugar!\nArtigo Quinto garante o direito de se associar!\nNo Ato Cooperativo o pão não vira mercadoria\nÉ a família repartindo o fruto da correria\nE o Imposto da Gambiarra todo mês vai diminuir\nAté o arco de pedra sozinho se sustentar e sorrir!\n\n[Verse 2]\nA terra fica guardada no Termo Territorial\nRPPN na floresta protege o nosso manancial\nDa Cozinha Solidária sai a merenda escolar\nE a Farmácia Viva tem erva pra todo o bairro curar\nDinheiro lá de fora aqui dentro não compra voto nem altar\nTaxa de câmbio é zero onde a vida vem em primeiro lugar!\n\n[Bridge: Roda de samba em coro batendo na palma da mão com solo de cavaquinho]\n\n[Outro]\nBate na cunha de madeira, mestre pedreiro do amanhã\nQue o arco já está fechado na nossa manhã\nO cimbre cumpriu seu papel...\nE a ponte já toca o céu!",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 9.7,
+              "endTime": 17.4,
+              "lines": [
+                "[Intro: Cavaquinho e violão de 7 cordas abrindo um partido-alto elegante com pandeiro e tamborim]"
+              ],
+              "text": "[Intro: Cavaquinho e violão de 7 cordas abrindo um partido-alto elegante com pandeiro e tamborim]"
+            },
+            {
+              "index": 1,
+              "startTime": 17.4,
+              "endTime": 44.6,
+              "lines": [
+                "[Verse 1]",
+                "Pra levantar uma ponte de pedra sobre o ribeirão",
+                "O mestre carpinteiro ergue o cimbre de madeira no chão",
+                "A madeira segura a abóbada enquanto a obra vai subir",
+                "Mas quando a pedra-fecho encaixa, o arco não vai mais cair!",
+                "A Camada Sete é o nosso cimbre, nossa casca de proteção",
+                "Pra semente crescer tranquila no coração da Constituição!"
+              ],
+              "text": "[Verse 1]\nPra levantar uma ponte de pedra sobre o ribeirão\nO mestre carpinteiro ergue o cimbre de madeira no chão\nA madeira segura a abóbada enquanto a obra vai subir\nMas quando a pedra-fecho encaixa, o arco não vai mais cair!\nA Camada Sete é o nosso cimbre, nossa casca de proteção\nPra semente crescer tranquila no coração da Constituição!"
+            },
+            {
+              "index": 2,
+              "startTime": 44.6,
+              "endTime": 71.8,
+              "lines": [
+                "[Chorus]",
+                "Não somos parasitas, somos a flor do lugar!",
+                "Artigo Quinto garante o direito de se associar!",
+                "No Ato Cooperativo o pão não vira mercadoria",
+                "É a família repartindo o fruto da correria",
+                "E o Imposto da Gambiarra todo mês vai diminuir",
+                "Até o arco de pedra sozinho se sustentar e sorrir!"
+              ],
+              "text": "[Chorus]\nNão somos parasitas, somos a flor do lugar!\nArtigo Quinto garante o direito de se associar!\nNo Ato Cooperativo o pão não vira mercadoria\nÉ a família repartindo o fruto da correria\nE o Imposto da Gambiarra todo mês vai diminuir\nAté o arco de pedra sozinho se sustentar e sorrir!"
+            },
+            {
+              "index": 3,
+              "startTime": 71.8,
+              "endTime": 99,
+              "lines": [
+                "[Verse 2]",
+                "A terra fica guardada no Termo Territorial",
+                "RPPN na floresta protege o nosso manancial",
+                "Da Cozinha Solidária sai a merenda escolar",
+                "E a Farmácia Viva tem erva pra todo o bairro curar",
+                "Dinheiro lá de fora aqui dentro não compra voto nem altar",
+                "Taxa de câmbio é zero onde a vida vem em primeiro lugar!"
+              ],
+              "text": "[Verse 2]\nA terra fica guardada no Termo Territorial\nRPPN na floresta protege o nosso manancial\nDa Cozinha Solidária sai a merenda escolar\nE a Farmácia Viva tem erva pra todo o bairro curar\nDinheiro lá de fora aqui dentro não compra voto nem altar\nTaxa de câmbio é zero onde a vida vem em primeiro lugar!"
+            },
+            {
+              "index": 4,
+              "startTime": 99,
+              "endTime": 106.8,
+              "lines": [
+                "[Bridge: Roda de samba em coro batendo na palma da mão com solo de cavaquinho]"
+              ],
+              "text": "[Bridge: Roda de samba em coro batendo na palma da mão com solo de cavaquinho]"
+            },
+            {
+              "index": 5,
+              "startTime": 106.8,
+              "endTime": 126.2,
+              "lines": [
+                "[Outro]",
+                "Bate na cunha de madeira, mestre pedreiro do amanhã",
+                "Que o arco já está fechado na nossa manhã",
+                "O cimbre cumpriu seu papel...",
+                "E a ponte já toca o céu!"
+              ],
+              "text": "[Outro]\nBate na cunha de madeira, mestre pedreiro do amanhã\nQue o arco já está fechado na nossa manhã\nO cimbre cumpriu seu papel...\nE a ponte já toca o céu!"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 5,
+          "numberStr": "05",
+          "slug": "05-bate-na-cunha",
+          "title": "Bate na Cunha",
+          "subtitle": "A Canção do Fim do Cimbre",
+          "fullTitle": "Bate na Cunha (A Canção do Fim do Cimbre)",
+          "side": "B",
+          "style": "Maracatu Rural / Ciranda Pernambucana",
+          "bpm": 112,
+          "durationSeconds": 159.6,
+          "durationFormatted": "02:40",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Alfaia, viola de 10 cordas, metais festivos e roda de ciranda celebrando o dia em que Phi zera por quatro estações, o servidor comercial desliga e a abóbada de pedra se sustenta sozinha sob o sol.",
+          "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/tracks/05-bate-na-cunha.jpg",
+          "audioUrl": "/lps/radio-lambda-brasil-s2-disco-2/audio/05-bate-na-cunha.m4a",
+          "rawFile": "audio/05-bate-na-cunha.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "[Intro: Toque solene de alfaia e viola de 10 cordas que se abre num sopro luminoso de metais e roda de ciranda na praça]\n\n[Verse 1]\nSe a rede lá de fora cair na tempestade\nEm dezesseis milissegundos fecha a chave da cidade\nMas na portaria aberta tem tomada e água fria\nPra ajudar o bairro vizinho a atravessar a ventania\nE se vierem perguntar da nossa intimidade\nO que nunca foi vigiado mora na eternidade!\n\n[Chorus]\nOlha o painel na praça, o número zerou!\nQuatro estações inteiras que a semente se bastou!\nBate na cunha, mestre, pode o cimbre retirar\nQue a pedra-fecho da abóbada já sabe segurar!\nÉ a única estrutura desenhada pra sumir\nQuando a liberdade inteira aprender a existir!\n\n[Verse 2]\nDerreteu a inflação lá no banco comercial\nMas aqui dentro o quilo de farinha vale igual\nA bacia conversa com a serra, a serra abraça o litoral\nNão precisa de atravessador pra cuidar do manancial\nDesliga o servidor da fronteira devagar\nQue hoje a Camada Sete vai pra praça cirandar!\n\n[Bridge: Grande roda de ciranda cantando em uníssono com metais e percussão de madeira]\n\n[Outro]\nPhi igual a zero sob o sol da manhã\nO arco está de pé, nossa casa está sã\nRetiramos o cimbre...\nE a ponte ficou pra sempre!",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 11.2,
+              "endTime": 20.2,
+              "lines": [
+                "[Intro: Toque solene de alfaia e viola de 10 cordas que se abre num sopro luminoso de metais e roda de ciranda na praça]"
+              ],
+              "text": "[Intro: Toque solene de alfaia e viola de 10 cordas que se abre num sopro luminoso de metais e roda de ciranda na praça]"
+            },
+            {
+              "index": 1,
+              "startTime": 20.2,
+              "endTime": 51.6,
+              "lines": [
+                "[Verse 1]",
+                "Se a rede lá de fora cair na tempestade",
+                "Em dezesseis milissegundos fecha a chave da cidade",
+                "Mas na portaria aberta tem tomada e água fria",
+                "Pra ajudar o bairro vizinho a atravessar a ventania",
+                "E se vierem perguntar da nossa intimidade",
+                "O que nunca foi vigiado mora na eternidade!"
+              ],
+              "text": "[Verse 1]\nSe a rede lá de fora cair na tempestade\nEm dezesseis milissegundos fecha a chave da cidade\nMas na portaria aberta tem tomada e água fria\nPra ajudar o bairro vizinho a atravessar a ventania\nE se vierem perguntar da nossa intimidade\nO que nunca foi vigiado mora na eternidade!"
+            },
+            {
+              "index": 2,
+              "startTime": 51.6,
+              "endTime": 83.1,
+              "lines": [
+                "[Chorus]",
+                "Olha o painel na praça, o número zerou!",
+                "Quatro estações inteiras que a semente se bastou!",
+                "Bate na cunha, mestre, pode o cimbre retirar",
+                "Que a pedra-fecho da abóbada já sabe segurar!",
+                "É a única estrutura desenhada pra sumir",
+                "Quando a liberdade inteira aprender a existir!"
+              ],
+              "text": "[Chorus]\nOlha o painel na praça, o número zerou!\nQuatro estações inteiras que a semente se bastou!\nBate na cunha, mestre, pode o cimbre retirar\nQue a pedra-fecho da abóbada já sabe segurar!\nÉ a única estrutura desenhada pra sumir\nQuando a liberdade inteira aprender a existir!"
+            },
+            {
+              "index": 3,
+              "startTime": 83.1,
+              "endTime": 114.6,
+              "lines": [
+                "[Verse 2]",
+                "Derreteu a inflação lá no banco comercial",
+                "Mas aqui dentro o quilo de farinha vale igual",
+                "A bacia conversa com a serra, a serra abraça o litoral",
+                "Não precisa de atravessador pra cuidar do manancial",
+                "Desliga o servidor da fronteira devagar",
+                "Que hoje a Camada Sete vai pra praça cirandar!"
+              ],
+              "text": "[Verse 2]\nDerreteu a inflação lá no banco comercial\nMas aqui dentro o quilo de farinha vale igual\nA bacia conversa com a serra, a serra abraça o litoral\nNão precisa de atravessador pra cuidar do manancial\nDesliga o servidor da fronteira devagar\nQue hoje a Camada Sete vai pra praça cirandar!"
+            },
+            {
+              "index": 4,
+              "startTime": 114.6,
+              "endTime": 123.6,
+              "lines": [
+                "[Bridge: Grande roda de ciranda cantando em uníssono com metais e percussão de madeira]"
+              ],
+              "text": "[Bridge: Grande roda de ciranda cantando em uníssono com metais e percussão de madeira]"
+            },
+            {
+              "index": 5,
+              "startTime": 123.6,
+              "endTime": 146,
+              "lines": [
+                "[Outro]",
+                "Phi igual a zero sob o sol da manhã",
+                "O arco está de pé, nossa casa está sã",
+                "Retiramos o cimbre...",
+                "E a ponte ficou pra sempre!"
+              ],
+              "text": "[Outro]\nPhi igual a zero sob o sol da manhã\nO arco está de pé, nossa casa está sã\nRetiramos o cimbre...\nE a ponte ficou pra sempre!"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 6,
+          "numberStr": "06",
+          "slug": "06-o-primeiro-led-no-barro",
+          "title": "O Primeiro LED no Barro",
+          "subtitle": "Canção do Mutirão Gênesis",
+          "fullTitle": "O Primeiro LED no Barro (Canção do Mutirão Gênesis)",
+          "side": "B",
+          "style": "Viola Caipira / Folclore MPB de Raiz",
+          "bpm": 96,
+          "durationSeconds": 207.6,
+          "durationFormatted": "03:28",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Ponteio cristalino de viola caipira de 10 cordas para os trinta dias de acolhida, a quitação ablativa das dívidas bancárias, a água correndo na curva Keyline e a mitose celular pacífica em 1.500 vizinhos.",
+          "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/tracks/06-o-primeiro-led-no-barro.jpg",
+          "audioUrl": "/lps/radio-lambda-brasil-s2-disco-2/audio/06-o-primeiro-led-no-barro.m4a",
+          "rawFile": "audio/06-o-primeiro-led-no-barro.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "[Intro: Ponteio cristalino de viola caipira de 10 cordas ao amanhecer, acompanhado pelo som de água correndo na vala recém-aberta]\n\n[Verse 1]\nQuem chega cansado da grande cidade\nPrimeiro descansa, respira a verdade\nTrinta dias de sombra, de sopa e pomar\nPro peito aprender outra vez a confiar\nA dívida velha que o banco inflamou\nO fundo do povo quitou e apagou\nSem juros internos, sem nada dever\nAqui todo mundo começa a viver!\n\n[Chorus]\nAcendeu o primeiro LED no barro!\nA água já corre na curva do chão!\nQuarenta e oito volts brilhando no telhado\nE o cheiro de lenha no nosso fogão!\nNão tem fuzil, não tem muro fechado\nNossa fortaleza é repartir o pão\nQuando a escola vizinha come do nosso roçado\nA bacia inteira protege o mutirão!\n\n[Verse 2]\nNo espelho do Oasis a chuva já veio\nMostrou onde o açude segura o recreio\nNão é criptomoeda pra especular\nMérito que não suou não dá pra comprar\nE quando a aldeia chegar a mil e quinhentos\nNão vira metrópole de apartamentos\nComo a célula viva que sabe florir\nDá a mão pra semente e volta a dividir!\n\n[Bridge: Solo emocionante de viola de 10 cordas e flauta com coro de mutirão batendo palma no compasso]\n\n[Outro]\nDo barro à estrela, da enxada ao sensor\nO nó-filho nasce com o mesmo calor\nAcendeu o primeiro LED...\nE a vida inteira começou.",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 14,
+              "endTime": 23.9,
+              "lines": [
+                "[Intro: Ponteio cristalino de viola caipira de 10 cordas ao amanhecer, acompanhado pelo som de água correndo na vala recém-aberta]"
+              ],
+              "text": "[Intro: Ponteio cristalino de viola caipira de 10 cordas ao amanhecer, acompanhado pelo som de água correndo na vala recém-aberta]"
+            },
+            {
+              "index": 1,
+              "startTime": 23.9,
+              "endTime": 68.3,
+              "lines": [
+                "[Verse 1]",
+                "Quem chega cansado da grande cidade",
+                "Primeiro descansa, respira a verdade",
+                "Trinta dias de sombra, de sopa e pomar",
+                "Pro peito aprender outra vez a confiar",
+                "A dívida velha que o banco inflamou",
+                "O fundo do povo quitou e apagou",
+                "Sem juros internos, sem nada dever",
+                "Aqui todo mundo começa a viver!"
+              ],
+              "text": "[Verse 1]\nQuem chega cansado da grande cidade\nPrimeiro descansa, respira a verdade\nTrinta dias de sombra, de sopa e pomar\nPro peito aprender outra vez a confiar\nA dívida velha que o banco inflamou\nO fundo do povo quitou e apagou\nSem juros internos, sem nada dever\nAqui todo mundo começa a viver!"
+            },
+            {
+              "index": 2,
+              "startTime": 68.3,
+              "endTime": 112.7,
+              "lines": [
+                "[Chorus]",
+                "Acendeu o primeiro LED no barro!",
+                "A água já corre na curva do chão!",
+                "Quarenta e oito volts brilhando no telhado",
+                "E o cheiro de lenha no nosso fogão!",
+                "Não tem fuzil, não tem muro fechado",
+                "Nossa fortaleza é repartir o pão",
+                "Quando a escola vizinha come do nosso roçado",
+                "A bacia inteira protege o mutirão!"
+              ],
+              "text": "[Chorus]\nAcendeu o primeiro LED no barro!\nA água já corre na curva do chão!\nQuarenta e oito volts brilhando no telhado\nE o cheiro de lenha no nosso fogão!\nNão tem fuzil, não tem muro fechado\nNossa fortaleza é repartir o pão\nQuando a escola vizinha come do nosso roçado\nA bacia inteira protege o mutirão!"
+            },
+            {
+              "index": 3,
+              "startTime": 112.7,
+              "endTime": 157.1,
+              "lines": [
+                "[Verse 2]",
+                "No espelho do Oasis a chuva já veio",
+                "Mostrou onde o açude segura o recreio",
+                "Não é criptomoeda pra especular",
+                "Mérito que não suou não dá pra comprar",
+                "E quando a aldeia chegar a mil e quinhentos",
+                "Não vira metrópole de apartamentos",
+                "Como a célula viva que sabe florir",
+                "Dá a mão pra semente e volta a dividir!"
+              ],
+              "text": "[Verse 2]\nNo espelho do Oasis a chuva já veio\nMostrou onde o açude segura o recreio\nNão é criptomoeda pra especular\nMérito que não suou não dá pra comprar\nE quando a aldeia chegar a mil e quinhentos\nNão vira metrópole de apartamentos\nComo a célula viva que sabe florir\nDá a mão pra semente e volta a dividir!"
+            },
+            {
+              "index": 4,
+              "startTime": 157.1,
+              "endTime": 166.9,
+              "lines": [
+                "[Bridge: Solo emocionante de viola de 10 cordas e flauta com coro de mutirão batendo palma no compasso]"
+              ],
+              "text": "[Bridge: Solo emocionante de viola de 10 cordas e flauta com coro de mutirão batendo palma no compasso]"
+            },
+            {
+              "index": 5,
+              "startTime": 166.9,
+              "endTime": 191.6,
+              "lines": [
+                "[Outro]",
+                "Do barro à estrela, da enxada ao sensor",
+                "O nó-filho nasce com o mesmo calor",
+                "Acendeu o primeiro LED...",
+                "E a vida inteira começou."
+              ],
+              "text": "[Outro]\nDo barro à estrela, da enxada ao sensor\nO nó-filho nasce com o mesmo calor\nAcendeu o primeiro LED...\nE a vida inteira começou."
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 7,
+          "numberStr": "07",
+          "slug": "07-terca-feira-no-horizonte-comum",
+          "title": "Terça-Feira no Horizonte Comum",
+          "subtitle": null,
+          "fullTitle": "Terça-Feira no Horizonte Comum",
+          "side": "B",
+          "style": "MPB Cinematográfica / Clube da Esquina",
+          "bpm": 94,
+          "durationSeconds": 271.96,
+          "durationFormatted": "04:32",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Grande final épico da 2ª Temporada: das 05h45 com banho aquecido pelo forno do pão até a Via Láctea na praça, cinquenta furadeiras unidas numa oficina e sete camadas dormindo embaixo do chão para a vida ser comunhão.",
+          "coverUrl": "/lps/radio-lambda-brasil-s2-disco-2/tracks/07-terca-feira-no-horizonte-comum.jpg",
+          "audioUrl": "/lps/radio-lambda-brasil-s2-disco-2/audio/07-terca-feira-no-horizonte-comum.m4a",
+          "rawFile": "audio/07-terca-feira-no-horizonte-comum.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "[Intro: Violão de nylon dedilhado suavemente com o som real do vento nas folhas da agrofloresta e o canto de pássaros às cinco e meia da manhã]\n\n[Verse 1]\nCinco e quarenta e cinco de uma terça-feira qualquer\nNão tem sirene de fábrica, nem medo do que vier\nA água morna do banho veio do forno do pão\nQue trabalhou de madrugada aquecendo o nosso chão\nNa padaria da esquina a Elena sorri pra mim\nNão tem carteira, não tem preço, nem cobrança sem fim\nO pão já nasce quitado pelo sol que nos criou\nNa balança silenciosa que a manhã abençoou.\n\n[Verse 2]\nLá na rua do subúrbio cinquenta muros caíram\nCinquenta furadeiras velhas numa oficina se uniram\nNo galpão que era veneno o girassol já limpou\nE no pasto que era seco a nascente rebrotou!\nÀs duas horas da tarde o turno já terminou\nPorque sem juro e sem patrão o nosso tempo sobrou!\n\n[Chorus]\nÉ terça-feira no Horizonte Comum!\nOnde todos têm tudo e ninguém vale menos que Um!\nA criança aprende a física na roda do ribeirão\nA tarde inteira é de música, luteria e criação!\nSete camadas de pedra dormem embaixo do chão\nPra que a vida lá em cima seja pura comunhão!\n\n[Bridge: Solo emocionante de violoncelo, flauta e violão de 7 cordas enquanto a noite cai e o coro da praça entra suavemente]\n\n[Verse 3]\nQuando a noite acende a Via Láctea lá no céu\nA tela E-Ink descansa quieta como um papel\nAs sete camadas velam o sono do nosso lar\nEsperando as duas horas pra farinha fermentar...\n\n[Outro: Coro comunitário a capella com violão suave diminuindo até o som de grilos e água corrente]\nNão é sonho pro futuro, a semente está na mão\nComeça na nossa rua, começa no nosso pão\nBem-vindos ao Horizonte Comum...\nOnde a vida é de cada um.",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 14,
+              "endTime": 27.1,
+              "lines": [
+                "[Intro: Violão de nylon dedilhado suavemente com o som real do vento nas folhas da agrofloresta e o canto de pássaros às cinco e meia da manhã]"
+              ],
+              "text": "[Intro: Violão de nylon dedilhado suavemente com o som real do vento nas folhas da agrofloresta e o canto de pássaros às cinco e meia da manhã]"
+            },
+            {
+              "index": 1,
+              "startTime": 27.1,
+              "endTime": 85.9,
+              "lines": [
+                "[Verse 1]",
+                "Cinco e quarenta e cinco de uma terça-feira qualquer",
+                "Não tem sirene de fábrica, nem medo do que vier",
+                "A água morna do banho veio do forno do pão",
+                "Que trabalhou de madrugada aquecendo o nosso chão",
+                "Na padaria da esquina a Elena sorri pra mim",
+                "Não tem carteira, não tem preço, nem cobrança sem fim",
+                "O pão já nasce quitado pelo sol que nos criou",
+                "Na balança silenciosa que a manhã abençoou."
+              ],
+              "text": "[Verse 1]\nCinco e quarenta e cinco de uma terça-feira qualquer\nNão tem sirene de fábrica, nem medo do que vier\nA água morna do banho veio do forno do pão\nQue trabalhou de madrugada aquecendo o nosso chão\nNa padaria da esquina a Elena sorri pra mim\nNão tem carteira, não tem preço, nem cobrança sem fim\nO pão já nasce quitado pelo sol que nos criou\nNa balança silenciosa que a manhã abençoou."
+            },
+            {
+              "index": 2,
+              "startTime": 85.9,
+              "endTime": 131.7,
+              "lines": [
+                "[Verse 2]",
+                "Lá na rua do subúrbio cinquenta muros caíram",
+                "Cinquenta furadeiras velhas numa oficina se uniram",
+                "No galpão que era veneno o girassol já limpou",
+                "E no pasto que era seco a nascente rebrotou!",
+                "Às duas horas da tarde o turno já terminou",
+                "Porque sem juro e sem patrão o nosso tempo sobrou!"
+              ],
+              "text": "[Verse 2]\nLá na rua do subúrbio cinquenta muros caíram\nCinquenta furadeiras velhas numa oficina se uniram\nNo galpão que era veneno o girassol já limpou\nE no pasto que era seco a nascente rebrotou!\nÀs duas horas da tarde o turno já terminou\nPorque sem juro e sem patrão o nosso tempo sobrou!"
+            },
+            {
+              "index": 3,
+              "startTime": 131.7,
+              "endTime": 177.5,
+              "lines": [
+                "[Chorus]",
+                "É terça-feira no Horizonte Comum!",
+                "Onde todos têm tudo e ninguém vale menos que Um!",
+                "A criança aprende a física na roda do ribeirão",
+                "A tarde inteira é de música, luteria e criação!",
+                "Sete camadas de pedra dormem embaixo do chão",
+                "Pra que a vida lá em cima seja pura comunhão!"
+              ],
+              "text": "[Chorus]\nÉ terça-feira no Horizonte Comum!\nOnde todos têm tudo e ninguém vale menos que Um!\nA criança aprende a física na roda do ribeirão\nA tarde inteira é de música, luteria e criação!\nSete camadas de pedra dormem embaixo do chão\nPra que a vida lá em cima seja pura comunhão!"
+            },
+            {
+              "index": 4,
+              "startTime": 177.5,
+              "endTime": 190.6,
+              "lines": [
+                "[Bridge: Solo emocionante de violoncelo, flauta e violão de 7 cordas enquanto a noite cai e o coro da praça entra suavemente]"
+              ],
+              "text": "[Bridge: Solo emocionante de violoncelo, flauta e violão de 7 cordas enquanto a noite cai e o coro da praça entra suavemente]"
+            },
+            {
+              "index": 5,
+              "startTime": 190.6,
+              "endTime": 223.3,
+              "lines": [
+                "[Verse 3]",
+                "Quando a noite acende a Via Láctea lá no céu",
+                "A tela E-Ink descansa quieta como um papel",
+                "As sete camadas velam o sono do nosso lar",
+                "Esperando as duas horas pra farinha fermentar..."
+              ],
+              "text": "[Verse 3]\nQuando a noite acende a Via Láctea lá no céu\nA tela E-Ink descansa quieta como um papel\nAs sete camadas velam o sono do nosso lar\nEsperando as duas horas pra farinha fermentar..."
+            },
+            {
+              "index": 6,
+              "startTime": 223.3,
+              "endTime": 256,
+              "lines": [
+                "[Outro: Coro comunitário a capella com violão suave diminuindo até o som de grilos e água corrente]",
+                "Não é sonho pro futuro, a semente está na mão",
+                "Começa na nossa rua, começa no nosso pão",
+                "Bem-vindos ao Horizonte Comum...",
+                "Onde a vida é de cada um."
+              ],
+              "text": "[Outro: Coro comunitário a capella com violão suave diminuindo até o som de grilos e água corrente]\nNão é sonho pro futuro, a semente está na mão\nComeça na nossa rua, começa no nosso pão\nBem-vindos ao Horizonte Comum...\nOnde a vida é de cada um."
+            }
+          ],
+          "songbook": null
+        }
+      ],
+      "youtubeChapters": [
+        {
+          "trackNumber": "01",
+          "title": "Quinhentos Milissegundos para a Liberdade",
+          "side": "A",
+          "startSeconds": 0,
+          "timestamp": "00:00",
+          "line": "00:00 01. Quinhentos Milissegundos para a Liberdade"
+        },
+        {
+          "trackNumber": "02",
+          "title": "Cinco Lentes para a Mesma Luz",
+          "side": "A",
+          "startSeconds": 183.16,
+          "timestamp": "03:03",
+          "line": "03:03 02. Cinco Lentes para a Mesma Luz"
+        },
+        {
+          "trackNumber": "03",
+          "title": "Quando a Tela Sabe Calar",
+          "side": "A",
+          "startSeconds": 391.12,
+          "timestamp": "06:31",
+          "line": "06:31 03. Quando a Tela Sabe Calar"
+        },
+        {
+          "trackNumber": "04",
+          "title": "O Cimbre de Madeira e a Pedra-Fecho",
+          "side": "A",
+          "startSeconds": 601.12,
+          "timestamp": "10:01",
+          "line": "10:01 04. O Cimbre de Madeira e a Pedra-Fecho"
+        },
+        {
+          "trackNumber": "05",
+          "title": "Bate na Cunha",
+          "side": "B",
+          "startSeconds": 742.58,
+          "timestamp": "12:23",
+          "line": "12:23 05. Bate na Cunha"
+        },
+        {
+          "trackNumber": "06",
+          "title": "O Primeiro LED no Barro",
+          "side": "B",
+          "startSeconds": 902.18,
+          "timestamp": "15:02",
+          "line": "15:02 06. O Primeiro LED no Barro"
+        },
+        {
+          "trackNumber": "07",
+          "title": "Terça-Feira no Horizonte Comum",
+          "side": "B",
+          "startSeconds": 1109.78,
+          "timestamp": "18:30",
+          "line": "18:30 07. Terça-Feira no Horizonte Comum"
+        }
+      ]
     }
   ]
 }

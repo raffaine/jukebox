@@ -2335,6 +2335,1277 @@
       ]
     },
     {
+      "id": "america-dear",
+      "slug": "america-dear",
+      "title": "America, Dear",
+      "subtitle": "Concept LP — 9 Tracks (EN)",
+      "artist": "Julio",
+      "year": 2026,
+      "genre": "Brazilian Rhythms in English / Samba-Rock / Maracatu / Forró / Prog Metal / Reggae",
+      "format": "Concept LP (12\" Vinyl & Digital Commons Edition)",
+      "license": "CC BY 4.0",
+      "coverUrl": "/lps/america-dear/cover.jpg",
+      "storeCoverFile": "cover.jpg",
+      "bookletPdfUrl": "",
+      "songbookPdfUrl": "",
+      "chordShapes": {},
+      "palette": {
+        "bgPrimary": "#101113",
+        "bgSecondary": "#191b1f",
+        "accent": "#e5b83b",
+        "accentWarm": "#f2cf66",
+        "textMain": "#f0ece4",
+        "textMuted": "#9ea3ab",
+        "labelSideA": "#8f3829",
+        "labelSideB": "#1f6a46"
+      },
+      "epigraph": "“12 years later and I am looking for the light — not the fake one, the real one.”",
+      "backCoverText": [
+        "America, Dear is a nine-track letter written from the threshold — twelve years of lived immigrant experience in the United States wrapped in an explosive blend of Brazilian rhythms performed in English.",
+        "On Side A (The Mirage & The Swamp), cold CRT glare gives way to brawling 1970s samba-rock brass, stark boom-bap samba-rap, dark escalating bossa nova, and thunderous Pernambucano maracatu satire — tracing the promise, the gaslighting spectacle, the digital cage, and the flooded suburban banquet sinking in its own paranoia.",
+        "Flip the vinyl to Side B (The Soil & The Horizon) and the gaze turns inward and forward: fast modern forró-frevo breaks two immigrant prisons, Angra-spirit progressive metal cracks the concrete toward a razor-thin dawn, sunlit samba-rock celebrates the unpriced collective table, and an orchestral concerto fused with Bahian roots reggae leaves the neighborhood singing long after the king on the hill is locked out."
+      ],
+      "credits": {
+        "production": "Concept, lyrics, curation, sequencing, and visual direction by Julio. Audio production assisted by Suno (paid commercial-rights tier).",
+        "dedication": "Dedicated to every immigrant building a real light inside the noise — and to the collective table that needs no ledger.",
+        "masteringSpec": "AAC Stereo 48 kHz (256 kbps) — Linear-Gain Master (-14.0 LUFS, CC BY 4.0)"
+      },
+      "sides": {
+        "A": {
+          "id": "A",
+          "title": "The Mirage & The Swamp",
+          "subtitle": "Tracks 01–05",
+          "description": "Twelve years of promise, media spectacle, unmarked raids, parasocial vanity, and golden shackles sinking in the mud.",
+          "durationSeconds": 1252.28,
+          "durationFormatted": "20:52",
+          "trackNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "turnPauseSeconds": 3.5
+        },
+        "B": {
+          "id": "B",
+          "title": "The Soil & The Horizon",
+          "subtitle": "Tracks 06–09",
+          "description": "Breaking two prisons, cracking the concrete toward dawn, waking the collective table, and singing beneath golden bars.",
+          "durationSeconds": 1285.16,
+          "durationFormatted": "21:25",
+          "trackNumbers": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "turnPauseSeconds": 0
+        }
+      },
+      "totalDurationSeconds": 2537.44,
+      "totalDurationFormatted": "42:17",
+      "tracks": [
+        {
+          "number": 1,
+          "numberStr": "01",
+          "slug": "01-mirage-of-the-free",
+          "title": "Mirage of the Free",
+          "subtitle": null,
+          "fullTitle": "Mirage of the Free",
+          "side": "A",
+          "style": "Brazilian Alternative / MPB Rock",
+          "bpm": 104,
+          "durationSeconds": 211.16,
+          "durationFormatted": "03:31",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Twelve years into building a life in the US, the album opens on a cold CRT wall where cable-news spectacle collides with Brazilian rhythm — looking past the fake light toward the real one.",
+          "coverUrl": "/lps/america-dear/tracks/01-mirage-of-the-free.jpg",
+          "audioUrl": "/lps/america-dear/audio/01-mirage-of-the-free.m4a",
+          "rawFile": "audio/01-mirage-of-the-free.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Twelve years running clock is ticking thin\nLooking at the mirror wondering where I have been\nUsed to be a dream a mirage on the screen\nNow I see the gears inside the big machine\nThey sold the plural path the land of the brave\nBut the past is holding on digging out the grave\nIt is a gaslight nation flickering the light\nWhile they feed the hate in the middle of the night\n\nIt is a mirage of the free can not you see\nBuilding up the walls while they claim that they are at sea\nAmerica is bleeding trapped in its own cage\nSelling decadence on every single page\nYeah a mirage of the free for you and for me\nLost in the stagnation wanting to be me\n\nI am redefining Saudade that word in my chest\nIt is not just a memory it is a permanent test\nThey take the immigrant's grit they take all our soul\nThen they sell us decay demanding total control\nThe freedom they promise is a hollow design\nWhile the country drifts away and the stars do not align\nIt is a lonely ascent in a land built by us\nBut the roots turn to ash and the dreams turn to rust\n\nIt is a mirage of the free can not you see\nBuilding up the walls while they claim that they are at sea\nAmerica is bleeding trapped in its own cage\nSelling decadence on every single page\nYeah a mirage of the free for you and for me\nLost in the stagnation wanting to be me\n\n12 years later and I am looking for the light\nNot the fake one\nThe real one",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 37.1,
+              "endTime": 79.4,
+              "lines": [
+                "Twelve years running clock is ticking thin",
+                "Looking at the mirror wondering where I have been",
+                "Used to be a dream a mirage on the screen",
+                "Now I see the gears inside the big machine",
+                "They sold the plural path the land of the brave",
+                "But the past is holding on digging out the grave",
+                "It is a gaslight nation flickering the light",
+                "While they feed the hate in the middle of the night"
+              ],
+              "text": "Twelve years running clock is ticking thin\nLooking at the mirror wondering where I have been\nUsed to be a dream a mirage on the screen\nNow I see the gears inside the big machine\nThey sold the plural path the land of the brave\nBut the past is holding on digging out the grave\nIt is a gaslight nation flickering the light\nWhile they feed the hate in the middle of the night"
+            },
+            {
+              "index": 1,
+              "startTime": 79.4,
+              "endTime": 111.2,
+              "lines": [
+                "It is a mirage of the free can not you see",
+                "Building up the walls while they claim that they are at sea",
+                "America is bleeding trapped in its own cage",
+                "Selling decadence on every single page",
+                "Yeah a mirage of the free for you and for me",
+                "Lost in the stagnation wanting to be me"
+              ],
+              "text": "It is a mirage of the free can not you see\nBuilding up the walls while they claim that they are at sea\nAmerica is bleeding trapped in its own cage\nSelling decadence on every single page\nYeah a mirage of the free for you and for me\nLost in the stagnation wanting to be me"
+            },
+            {
+              "index": 2,
+              "startTime": 111.2,
+              "endTime": 153.5,
+              "lines": [
+                "I am redefining Saudade that word in my chest",
+                "It is not just a memory it is a permanent test",
+                "They take the immigrant's grit they take all our soul",
+                "Then they sell us decay demanding total control",
+                "The freedom they promise is a hollow design",
+                "While the country drifts away and the stars do not align",
+                "It is a lonely ascent in a land built by us",
+                "But the roots turn to ash and the dreams turn to rust"
+              ],
+              "text": "I am redefining Saudade that word in my chest\nIt is not just a memory it is a permanent test\nThey take the immigrant's grit they take all our soul\nThen they sell us decay demanding total control\nThe freedom they promise is a hollow design\nWhile the country drifts away and the stars do not align\nIt is a lonely ascent in a land built by us\nBut the roots turn to ash and the dreams turn to rust"
+            },
+            {
+              "index": 3,
+              "startTime": 153.5,
+              "endTime": 185.3,
+              "lines": [
+                "It is a mirage of the free can not you see",
+                "Building up the walls while they claim that they are at sea",
+                "America is bleeding trapped in its own cage",
+                "Selling decadence on every single page",
+                "Yeah a mirage of the free for you and for me",
+                "Lost in the stagnation wanting to be me"
+              ],
+              "text": "It is a mirage of the free can not you see\nBuilding up the walls while they claim that they are at sea\nAmerica is bleeding trapped in its own cage\nSelling decadence on every single page\nYeah a mirage of the free for you and for me\nLost in the stagnation wanting to be me"
+            },
+            {
+              "index": 4,
+              "startTime": 185.3,
+              "endTime": 201.2,
+              "lines": [
+                "12 years later and I am looking for the light",
+                "Not the fake one",
+                "The real one"
+              ],
+              "text": "12 years later and I am looking for the light\nNot the fake one\nThe real one"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 2,
+          "numberStr": "02",
+          "slug": "02-saudade-is-a-weapon",
+          "title": "Saudade Is a Weapon",
+          "subtitle": null,
+          "fullTitle": "Saudade Is a Weapon",
+          "side": "A",
+          "style": "Samba-Rock / Brazilian Funk-Soul",
+          "bpm": 122,
+          "durationSeconds": 271.56,
+          "durationFormatted": "04:32",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Flips Track 01's saudade from a permanent test into unstoppable cultural defiance — heavy 1970s samba-rock, brawling brass, and relentless cozinha percussion.",
+          "coverUrl": "/lps/america-dear/tracks/02-saudade-is-a-weapon.jpg",
+          "audioUrl": "/lps/america-dear/audio/02-saudade-is-a-weapon.m4a",
+          "rawFile": "audio/02-saudade-is-a-weapon.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Twelve years gone and the dust don't settle!\nLiving in the grease, living in the metal!\n\nTwelve years spinning in this concrete wheel,\nThey sell you the fire but they give you the steel.\nThe mirage is shiny on the screen so bright,\nBut the shadows grow long in the cold city light.\nI stepped off the plane with a heart full of heat,\nNow I'm learning the rhythm of the desperate street.\nSaudade in my pocket like a rusted old key,\nIn the land of the brave, what is left for me!\n\nThis is the land of the brave and the bound!\nWhere you lose what you have and you lose what you found!\nSaudade is a weapon, saudade is a fire!\nBurning the chains of a false empire!\nYou sell us a dream but we pay in our blood!\nLifting our roots from the swamp and the mud!\nTwelve years of gaslight, twelve years of lies!\nBut we see the sun that's about to rise!\n\nYou paint a picture where everything's grand,\nBut the roots of this tree grew in stolen land.\nImmigrant hands holding up the whole sky,\nWhile the masters are watching with a cold, glassy eye.\nYou feed on the past and you choke on the new,\nAfraid of the colors that are coming for you.\nI'm not a ghost and I won't be erased,\nI can see the fear on your porcelain face.\n\nThis is the land of the brave and the bound!\nWhere you lose what you have and you lose what you found!\nSaudade is a weapon, saudade is a fire!\nBurning the chains of a false empire!\nYou sell us a dream but we pay in our blood!\nLifting our roots from the swamp and the mud!\nTwelve years of gaslight, twelve years of lies!\nBut we see the sun that's about to rise!\n\nTwelve years gone!\nStill standing tall!\nThe wall didn't break me, I'm breaking the wall!\nSaudade is life, saudade is power!\nAnd this is our time, and this is our hour!",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 61.1,
+              "endTime": 71.4,
+              "lines": [
+                "Twelve years gone and the dust don't settle!",
+                "Living in the grease, living in the metal!"
+              ],
+              "text": "Twelve years gone and the dust don't settle!\nLiving in the grease, living in the metal!"
+            },
+            {
+              "index": 1,
+              "startTime": 71.4,
+              "endTime": 112.5,
+              "lines": [
+                "Twelve years spinning in this concrete wheel,",
+                "They sell you the fire but they give you the steel.",
+                "The mirage is shiny on the screen so bright,",
+                "But the shadows grow long in the cold city light.",
+                "I stepped off the plane with a heart full of heat,",
+                "Now I'm learning the rhythm of the desperate street.",
+                "Saudade in my pocket like a rusted old key,",
+                "In the land of the brave, what is left for me!"
+              ],
+              "text": "Twelve years spinning in this concrete wheel,\nThey sell you the fire but they give you the steel.\nThe mirage is shiny on the screen so bright,\nBut the shadows grow long in the cold city light.\nI stepped off the plane with a heart full of heat,\nNow I'm learning the rhythm of the desperate street.\nSaudade in my pocket like a rusted old key,\nIn the land of the brave, what is left for me!"
+            },
+            {
+              "index": 2,
+              "startTime": 112.5,
+              "endTime": 153.6,
+              "lines": [
+                "This is the land of the brave and the bound!",
+                "Where you lose what you have and you lose what you found!",
+                "Saudade is a weapon, saudade is a fire!",
+                "Burning the chains of a false empire!",
+                "You sell us a dream but we pay in our blood!",
+                "Lifting our roots from the swamp and the mud!",
+                "Twelve years of gaslight, twelve years of lies!",
+                "But we see the sun that's about to rise!"
+              ],
+              "text": "This is the land of the brave and the bound!\nWhere you lose what you have and you lose what you found!\nSaudade is a weapon, saudade is a fire!\nBurning the chains of a false empire!\nYou sell us a dream but we pay in our blood!\nLifting our roots from the swamp and the mud!\nTwelve years of gaslight, twelve years of lies!\nBut we see the sun that's about to rise!"
+            },
+            {
+              "index": 3,
+              "startTime": 153.6,
+              "endTime": 194.7,
+              "lines": [
+                "You paint a picture where everything's grand,",
+                "But the roots of this tree grew in stolen land.",
+                "Immigrant hands holding up the whole sky,",
+                "While the masters are watching with a cold, glassy eye.",
+                "You feed on the past and you choke on the new,",
+                "Afraid of the colors that are coming for you.",
+                "I'm not a ghost and I won't be erased,",
+                "I can see the fear on your porcelain face."
+              ],
+              "text": "You paint a picture where everything's grand,\nBut the roots of this tree grew in stolen land.\nImmigrant hands holding up the whole sky,\nWhile the masters are watching with a cold, glassy eye.\nYou feed on the past and you choke on the new,\nAfraid of the colors that are coming for you.\nI'm not a ghost and I won't be erased,\nI can see the fear on your porcelain face."
+            },
+            {
+              "index": 4,
+              "startTime": 194.7,
+              "endTime": 235.9,
+              "lines": [
+                "This is the land of the brave and the bound!",
+                "Where you lose what you have and you lose what you found!",
+                "Saudade is a weapon, saudade is a fire!",
+                "Burning the chains of a false empire!",
+                "You sell us a dream but we pay in our blood!",
+                "Lifting our roots from the swamp and the mud!",
+                "Twelve years of gaslight, twelve years of lies!",
+                "But we see the sun that's about to rise!"
+              ],
+              "text": "This is the land of the brave and the bound!\nWhere you lose what you have and you lose what you found!\nSaudade is a weapon, saudade is a fire!\nBurning the chains of a false empire!\nYou sell us a dream but we pay in our blood!\nLifting our roots from the swamp and the mud!\nTwelve years of gaslight, twelve years of lies!\nBut we see the sun that's about to rise!"
+            },
+            {
+              "index": 5,
+              "startTime": 235.9,
+              "endTime": 261.6,
+              "lines": [
+                "Twelve years gone!",
+                "Still standing tall!",
+                "The wall didn't break me, I'm breaking the wall!",
+                "Saudade is life, saudade is power!",
+                "And this is our time, and this is our hour!"
+              ],
+              "text": "Twelve years gone!\nStill standing tall!\nThe wall didn't break me, I'm breaking the wall!\nSaudade is life, saudade is power!\nAnd this is our time, and this is our hour!"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 3,
+          "numberStr": "03",
+          "slug": "03-lady-liberty-down",
+          "title": "Lady Liberty Down",
+          "subtitle": null,
+          "fullTitle": "Lady Liberty Down",
+          "side": "A",
+          "style": "Brazilian Samba-Rap / Punk-Funk",
+          "bpm": 97,
+          "durationSeconds": 230.76,
+          "durationFormatted": "03:51",
+          "pauseAfterSeconds": 0,
+          "linerNote": "The album's most politically charged track: dusty 1990s boom-bap, bright cavaquinho, and punk-funk grit tracing a stark 24-hour cycle from dusk harbor to morning fog.",
+          "coverUrl": "/lps/america-dear/tracks/03-lady-liberty-down.jpg",
+          "audioUrl": "/lps/america-dear/audio/03-lady-liberty-down.m4a",
+          "rawFile": "audio/03-lady-liberty-down.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Check the harbor! Check the stone!\nRead the words before you throw the first bone!\n\nUnmarked vans rolling slow down the block,\nNo badge on the chest, no warrant, no knock.\nBlacked-out windows, boots on the stair,\nSecret police in the midnight air.\nLooking for shadows, looking for names,\nDragging out families to feed to the flames.\nThen a green copper shadow stepped into the street,\nTorch in her hand and the mud on her feet.\n\nLady Liberty down! Face in the dust!\nShot by the guards that she taught how to trust!\nShe stepped in the doorway to shelter the poor,\nAnd took the whole raid on the kitchen floor!\nYeah, Lady Liberty down! Torch in the drain!\nAn accidental victim of her own domain!\n\nShe was only obeying the words on her base,\n\"Give me your tired, give me your grace!\nYour huddled masses yearning to breathe!\"\nShe stood in the hallway and refused to leave.\nShe wrapped her iron arms 'round a mother and child,\nWhile the masked-up squad started swinging wild.\n\"Step back, ma'am! Show us your papers right now!\"\nShe pointed to the crown that was carved on her brow.\n\nLady Liberty down! Face in the dust!\nShot by the guards that she taught how to trust!\nShe stepped in the doorway to shelter the poor,\nAnd took the whole raid on the kitchen floor!\nYeah, Lady Liberty down! Torch in the drain!\nAn accidental victim of her own domain!\n\nNo badge! No name! (Put out the flame!)\nNo badge! No name! (Who takes the blame?!)\nShielding the weak! (Concrete on her cheek!)\n\nToo dark in the alley, they couldn't see green,\nJust another body blocking up the machine.\nOne flash of the muzzle, one heavy fall,\nThree hundred feet of promise hitting the wall.\nTomorrow on the news they'll call it a slip,\n\"Collateral damage on a routine trip.\"\nThey'll sweep up the copper and polish the lie,\nWhile the huddled masses watch the statue die.\n\nLady Liberty down! Face in the dust!\nShot by the guards that she taught how to trust!\nShe stepped in the doorway to shelter the poor,\nAnd took the whole raid on the kitchen floor!\nYeah, Lady Liberty down! Torch in the drain!\nAn accidental victim of her own domain!\n\nGive me your tired...\nGive me your poor...\nSorry, lady...\nWe don't read that anymore.",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 43.5,
+              "endTime": 50.5,
+              "lines": [
+                "Check the harbor! Check the stone!",
+                "Read the words before you throw the first bone!"
+              ],
+              "text": "Check the harbor! Check the stone!\nRead the words before you throw the first bone!"
+            },
+            {
+              "index": 1,
+              "startTime": 50.5,
+              "endTime": 78.3,
+              "lines": [
+                "Unmarked vans rolling slow down the block,",
+                "No badge on the chest, no warrant, no knock.",
+                "Blacked-out windows, boots on the stair,",
+                "Secret police in the midnight air.",
+                "Looking for shadows, looking for names,",
+                "Dragging out families to feed to the flames.",
+                "Then a green copper shadow stepped into the street,",
+                "Torch in her hand and the mud on her feet."
+              ],
+              "text": "Unmarked vans rolling slow down the block,\nNo badge on the chest, no warrant, no knock.\nBlacked-out windows, boots on the stair,\nSecret police in the midnight air.\nLooking for shadows, looking for names,\nDragging out families to feed to the flames.\nThen a green copper shadow stepped into the street,\nTorch in her hand and the mud on her feet."
+            },
+            {
+              "index": 2,
+              "startTime": 78.3,
+              "endTime": 99.1,
+              "lines": [
+                "Lady Liberty down! Face in the dust!",
+                "Shot by the guards that she taught how to trust!",
+                "She stepped in the doorway to shelter the poor,",
+                "And took the whole raid on the kitchen floor!",
+                "Yeah, Lady Liberty down! Torch in the drain!",
+                "An accidental victim of her own domain!"
+              ],
+              "text": "Lady Liberty down! Face in the dust!\nShot by the guards that she taught how to trust!\nShe stepped in the doorway to shelter the poor,\nAnd took the whole raid on the kitchen floor!\nYeah, Lady Liberty down! Torch in the drain!\nAn accidental victim of her own domain!"
+            },
+            {
+              "index": 3,
+              "startTime": 99.1,
+              "endTime": 126.9,
+              "lines": [
+                "She was only obeying the words on her base,",
+                "\"Give me your tired, give me your grace!",
+                "Your huddled masses yearning to breathe!\"",
+                "She stood in the hallway and refused to leave.",
+                "She wrapped her iron arms 'round a mother and child,",
+                "While the masked-up squad started swinging wild.",
+                "\"Step back, ma'am! Show us your papers right now!\"",
+                "She pointed to the crown that was carved on her brow."
+              ],
+              "text": "She was only obeying the words on her base,\n\"Give me your tired, give me your grace!\nYour huddled masses yearning to breathe!\"\nShe stood in the hallway and refused to leave.\nShe wrapped her iron arms 'round a mother and child,\nWhile the masked-up squad started swinging wild.\n\"Step back, ma'am! Show us your papers right now!\"\nShe pointed to the crown that was carved on her brow."
+            },
+            {
+              "index": 4,
+              "startTime": 126.9,
+              "endTime": 147.8,
+              "lines": [
+                "Lady Liberty down! Face in the dust!",
+                "Shot by the guards that she taught how to trust!",
+                "She stepped in the doorway to shelter the poor,",
+                "And took the whole raid on the kitchen floor!",
+                "Yeah, Lady Liberty down! Torch in the drain!",
+                "An accidental victim of her own domain!"
+              ],
+              "text": "Lady Liberty down! Face in the dust!\nShot by the guards that she taught how to trust!\nShe stepped in the doorway to shelter the poor,\nAnd took the whole raid on the kitchen floor!\nYeah, Lady Liberty down! Torch in the drain!\nAn accidental victim of her own domain!"
+            },
+            {
+              "index": 5,
+              "startTime": 147.8,
+              "endTime": 158.2,
+              "lines": [
+                "No badge! No name! (Put out the flame!)",
+                "No badge! No name! (Who takes the blame?!)",
+                "Shielding the weak! (Concrete on her cheek!)"
+              ],
+              "text": "No badge! No name! (Put out the flame!)\nNo badge! No name! (Who takes the blame?!)\nShielding the weak! (Concrete on her cheek!)"
+            },
+            {
+              "index": 6,
+              "startTime": 158.2,
+              "endTime": 186,
+              "lines": [
+                "Too dark in the alley, they couldn't see green,",
+                "Just another body blocking up the machine.",
+                "One flash of the muzzle, one heavy fall,",
+                "Three hundred feet of promise hitting the wall.",
+                "Tomorrow on the news they'll call it a slip,",
+                "\"Collateral damage on a routine trip.\"",
+                "They'll sweep up the copper and polish the lie,",
+                "While the huddled masses watch the statue die."
+              ],
+              "text": "Too dark in the alley, they couldn't see green,\nJust another body blocking up the machine.\nOne flash of the muzzle, one heavy fall,\nThree hundred feet of promise hitting the wall.\nTomorrow on the news they'll call it a slip,\n\"Collateral damage on a routine trip.\"\nThey'll sweep up the copper and polish the lie,\nWhile the huddled masses watch the statue die."
+            },
+            {
+              "index": 7,
+              "startTime": 186,
+              "endTime": 206.9,
+              "lines": [
+                "Lady Liberty down! Face in the dust!",
+                "Shot by the guards that she taught how to trust!",
+                "She stepped in the doorway to shelter the poor,",
+                "And took the whole raid on the kitchen floor!",
+                "Yeah, Lady Liberty down! Torch in the drain!",
+                "An accidental victim of her own domain!"
+              ],
+              "text": "Lady Liberty down! Face in the dust!\nShot by the guards that she taught how to trust!\nShe stepped in the doorway to shelter the poor,\nAnd took the whole raid on the kitchen floor!\nYeah, Lady Liberty down! Torch in the drain!\nAn accidental victim of her own domain!"
+            },
+            {
+              "index": 8,
+              "startTime": 206.9,
+              "endTime": 220.8,
+              "lines": [
+                "Give me your tired...",
+                "Give me your poor...",
+                "Sorry, lady...",
+                "We don't read that anymore."
+              ],
+              "text": "Give me your tired...\nGive me your poor...\nSorry, lady...\nWe don't read that anymore."
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 4,
+          "numberStr": "04",
+          "slug": "04-curated-banner",
+          "title": "Curated Banner",
+          "subtitle": null,
+          "fullTitle": "Curated Banner",
+          "side": "A",
+          "style": "Dark Bossa Nova / Samba-Jazz",
+          "bpm": 132,
+          "durationSeconds": 277.2,
+          "durationFormatted": "04:37",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Intimate nylon-string bossa nova that escalates like punk rock, dissecting parasocial feeds, commodified empathy, and the beautiful, polished prison cell.",
+          "coverUrl": "/lps/america-dear/tracks/04-curated-banner.jpg",
+          "audioUrl": "/lps/america-dear/audio/04-curated-banner.m4a",
+          "rawFile": "audio/04-curated-banner.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Cold glow paints the quiet room\nSilent ghosts of freedom bloom\nFeeding shadows in the space\nHiding every human face\n\nI stare at the endless feed\nTrading what I really need\nWe call this the free world\nA curated banner is unfurled\nI watch from my isolation\nThis fabricated, quiet nation\nNo speaking of politics here\nOnly smiles and digital cheer\n\nWelcome to this hollow, synthetic space\nWhere we smile with an artificial face\nVanity is crowned the ultimate virtue tonight\nIn this lonely, blinding, glowing light\nParasocial bonds are replacing our home\nWhile together, we are completely alone\nIn the land of the free\nWhere we only care what they see\n\nYou love a screen stranger\nBlind to the real world danger\nThey take all your affection\nIn this simulated, false connection\nYou ignore your own blood\nFor this endless digital flood\nEmpathy is treated like vice\nEverything has a market price\n\nWelcome to this hollow, synthetic space\nWhere we smile with an artificial face\nVanity is crowned the ultimate virtue tonight\nIn this lonely, blinding, glowing light\nParasocial bonds are replacing our home\nWhile together, we are completely alone\nIn the land of the free\nWhere we only care what they see\n\nWe can't speak our truth\nIn this sanitized world of youth\nThey sell us this liberty facade\nTo a digital, unblinking god\nWe cannot sing about politics here\nLest we disturb the manufactured cheer\nIt's a beautiful, polished prison cell\nWhere we comfortably, silently dwell\n\nI turn off the screen now\nJust the darkness, and how...\nFreedom feels so heavy here\nIn this echo chamber of fear",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 45.9,
+              "endTime": 64.3,
+              "lines": [
+                "Cold glow paints the quiet room",
+                "Silent ghosts of freedom bloom",
+                "Feeding shadows in the space",
+                "Hiding every human face"
+              ],
+              "text": "Cold glow paints the quiet room\nSilent ghosts of freedom bloom\nFeeding shadows in the space\nHiding every human face"
+            },
+            {
+              "index": 1,
+              "startTime": 64.3,
+              "endTime": 101.2,
+              "lines": [
+                "I stare at the endless feed",
+                "Trading what I really need",
+                "We call this the free world",
+                "A curated banner is unfurled",
+                "I watch from my isolation",
+                "This fabricated, quiet nation",
+                "No speaking of politics here",
+                "Only smiles and digital cheer"
+              ],
+              "text": "I stare at the endless feed\nTrading what I really need\nWe call this the free world\nA curated banner is unfurled\nI watch from my isolation\nThis fabricated, quiet nation\nNo speaking of politics here\nOnly smiles and digital cheer"
+            },
+            {
+              "index": 2,
+              "startTime": 101.2,
+              "endTime": 138.1,
+              "lines": [
+                "Welcome to this hollow, synthetic space",
+                "Where we smile with an artificial face",
+                "Vanity is crowned the ultimate virtue tonight",
+                "In this lonely, blinding, glowing light",
+                "Parasocial bonds are replacing our home",
+                "While together, we are completely alone",
+                "In the land of the free",
+                "Where we only care what they see"
+              ],
+              "text": "Welcome to this hollow, synthetic space\nWhere we smile with an artificial face\nVanity is crowned the ultimate virtue tonight\nIn this lonely, blinding, glowing light\nParasocial bonds are replacing our home\nWhile together, we are completely alone\nIn the land of the free\nWhere we only care what they see"
+            },
+            {
+              "index": 3,
+              "startTime": 138.1,
+              "endTime": 175,
+              "lines": [
+                "You love a screen stranger",
+                "Blind to the real world danger",
+                "They take all your affection",
+                "In this simulated, false connection",
+                "You ignore your own blood",
+                "For this endless digital flood",
+                "Empathy is treated like vice",
+                "Everything has a market price"
+              ],
+              "text": "You love a screen stranger\nBlind to the real world danger\nThey take all your affection\nIn this simulated, false connection\nYou ignore your own blood\nFor this endless digital flood\nEmpathy is treated like vice\nEverything has a market price"
+            },
+            {
+              "index": 4,
+              "startTime": 175,
+              "endTime": 211.9,
+              "lines": [
+                "Welcome to this hollow, synthetic space",
+                "Where we smile with an artificial face",
+                "Vanity is crowned the ultimate virtue tonight",
+                "In this lonely, blinding, glowing light",
+                "Parasocial bonds are replacing our home",
+                "While together, we are completely alone",
+                "In the land of the free",
+                "Where we only care what they see"
+              ],
+              "text": "Welcome to this hollow, synthetic space\nWhere we smile with an artificial face\nVanity is crowned the ultimate virtue tonight\nIn this lonely, blinding, glowing light\nParasocial bonds are replacing our home\nWhile together, we are completely alone\nIn the land of the free\nWhere we only care what they see"
+            },
+            {
+              "index": 5,
+              "startTime": 211.9,
+              "endTime": 248.8,
+              "lines": [
+                "We can't speak our truth",
+                "In this sanitized world of youth",
+                "They sell us this liberty facade",
+                "To a digital, unblinking god",
+                "We cannot sing about politics here",
+                "Lest we disturb the manufactured cheer",
+                "It's a beautiful, polished prison cell",
+                "Where we comfortably, silently dwell"
+              ],
+              "text": "We can't speak our truth\nIn this sanitized world of youth\nThey sell us this liberty facade\nTo a digital, unblinking god\nWe cannot sing about politics here\nLest we disturb the manufactured cheer\nIt's a beautiful, polished prison cell\nWhere we comfortably, silently dwell"
+            },
+            {
+              "index": 6,
+              "startTime": 248.8,
+              "endTime": 267.2,
+              "lines": [
+                "I turn off the screen now",
+                "Just the darkness, and how...",
+                "Freedom feels so heavy here",
+                "In this echo chamber of fear"
+              ],
+              "text": "I turn off the screen now\nJust the darkness, and how...\nFreedom feels so heavy here\nIn this echo chamber of fear"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 5,
+          "numberStr": "05",
+          "slug": "05-golden-shackles-in-the-mud",
+          "title": "Golden Shackles in the Mud",
+          "subtitle": null,
+          "fullTitle": "Golden Shackles in the Mud",
+          "side": "A",
+          "style": "Pernambucano Maracatu / Samba-Rock",
+          "bpm": 125,
+          "durationSeconds": 261.6,
+          "durationFormatted": "04:22",
+          "pauseAfterSeconds": 3.5,
+          "linerNote": "Thunderous baque virado alfaias, metallic gonguê, and fuzz-drenched samba-rock skewer self-imprisonment at a flooded banquet — ending Side A as the dry wider world moves forward.",
+          "coverUrl": "/lps/america-dear/tracks/05-golden-shackles-in-the-mud.jpg",
+          "audioUrl": "/lps/america-dear/audio/05-golden-shackles-in-the-mud.m4a",
+          "rawFile": "audio/05-golden-shackles-in-the-mud.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Mud on the boots, gold on the tongue!\nSinging of glory with mud in the lung!\n\nKnee-deep in the water, sinking in the clay\nToasting to a kingdom that is rotting away\nBackroom deals in the dead of the night\nBought with your coin while you turn off the light\nYou sign on the line with a blindfolded eye\nFunding the vultures that darken your sky\n\nDancing in the swamp, shouting out your pride!\nNowhere left to run, nowhere left to hide!\nPolishing the iron, kissing every chain!\nCalling paranoia the shelter from the rain!\nYeah, golden shackles in the mud!\nPaid with your sweat, sealed with your blood!\n\nLocking every window, bolting every door\nScared of your neighbor, begging for more\nSo long in the cellar, so used to the cage\nYou wear your own handcuffs like a crown on the stage\nThey sell you the panic, you buy up the fear\nCheering the jailer year after year\n\nDancing in the swamp, shouting out your pride!\nNowhere left to run, nowhere left to hide!\nPolishing the iron, kissing every chain!\nCalling paranoia the shelter from the rain!\nYeah, golden shackles in the mud!\nPaid with your sweat, sealed with your blood!\n\nDeep in the mud...\nArrogant and blind!\nYou bought the chain...\nThat locks your mind!\nBeat the drum!\nWatch it sink!",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 51.7,
+              "endTime": 64.2,
+              "lines": [
+                "Mud on the boots, gold on the tongue!",
+                "Singing of glory with mud in the lung!"
+              ],
+              "text": "Mud on the boots, gold on the tongue!\nSinging of glory with mud in the lung!"
+            },
+            {
+              "index": 1,
+              "startTime": 64.2,
+              "endTime": 101.7,
+              "lines": [
+                "Knee-deep in the water, sinking in the clay",
+                "Toasting to a kingdom that is rotting away",
+                "Backroom deals in the dead of the night",
+                "Bought with your coin while you turn off the light",
+                "You sign on the line with a blindfolded eye",
+                "Funding the vultures that darken your sky"
+              ],
+              "text": "Knee-deep in the water, sinking in the clay\nToasting to a kingdom that is rotting away\nBackroom deals in the dead of the night\nBought with your coin while you turn off the light\nYou sign on the line with a blindfolded eye\nFunding the vultures that darken your sky"
+            },
+            {
+              "index": 2,
+              "startTime": 101.7,
+              "endTime": 139.2,
+              "lines": [
+                "Dancing in the swamp, shouting out your pride!",
+                "Nowhere left to run, nowhere left to hide!",
+                "Polishing the iron, kissing every chain!",
+                "Calling paranoia the shelter from the rain!",
+                "Yeah, golden shackles in the mud!",
+                "Paid with your sweat, sealed with your blood!"
+              ],
+              "text": "Dancing in the swamp, shouting out your pride!\nNowhere left to run, nowhere left to hide!\nPolishing the iron, kissing every chain!\nCalling paranoia the shelter from the rain!\nYeah, golden shackles in the mud!\nPaid with your sweat, sealed with your blood!"
+            },
+            {
+              "index": 3,
+              "startTime": 139.2,
+              "endTime": 176.6,
+              "lines": [
+                "Locking every window, bolting every door",
+                "Scared of your neighbor, begging for more",
+                "So long in the cellar, so used to the cage",
+                "You wear your own handcuffs like a crown on the stage",
+                "They sell you the panic, you buy up the fear",
+                "Cheering the jailer year after year"
+              ],
+              "text": "Locking every window, bolting every door\nScared of your neighbor, begging for more\nSo long in the cellar, so used to the cage\nYou wear your own handcuffs like a crown on the stage\nThey sell you the panic, you buy up the fear\nCheering the jailer year after year"
+            },
+            {
+              "index": 4,
+              "startTime": 176.6,
+              "endTime": 214.1,
+              "lines": [
+                "Dancing in the swamp, shouting out your pride!",
+                "Nowhere left to run, nowhere left to hide!",
+                "Polishing the iron, kissing every chain!",
+                "Calling paranoia the shelter from the rain!",
+                "Yeah, golden shackles in the mud!",
+                "Paid with your sweat, sealed with your blood!"
+              ],
+              "text": "Dancing in the swamp, shouting out your pride!\nNowhere left to run, nowhere left to hide!\nPolishing the iron, kissing every chain!\nCalling paranoia the shelter from the rain!\nYeah, golden shackles in the mud!\nPaid with your sweat, sealed with your blood!"
+            },
+            {
+              "index": 5,
+              "startTime": 214.1,
+              "endTime": 251.6,
+              "lines": [
+                "Deep in the mud...",
+                "Arrogant and blind!",
+                "You bought the chain...",
+                "That locks your mind!",
+                "Beat the drum!",
+                "Watch it sink!"
+              ],
+              "text": "Deep in the mud...\nArrogant and blind!\nYou bought the chain...\nThat locks your mind!\nBeat the drum!\nWatch it sink!"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 6,
+          "numberStr": "06",
+          "slug": "06-colors-ours",
+          "title": "Colors Ours",
+          "subtitle": null,
+          "fullTitle": "Colors Ours",
+          "side": "B",
+          "style": "Modern Forró / Frevo",
+          "bpm": 136,
+          "durationSeconds": 295.2,
+          "durationFormatted": "04:55",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Side B opens by turning the mirror inward on the immigrant community — exposing assimilation and cultural silos as two different prisons before painting a shared future under new stars.",
+          "coverUrl": "/lps/america-dear/tracks/06-colors-ours.jpg",
+          "audioUrl": "/lps/america-dear/audio/06-colors-ours.m4a",
+          "rawFile": "audio/06-colors-ours.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "I watch you run from the ghost of the past\nA mirror shattered too heavy to last\nYou changed the accent you changed up the walk\nBut shadows listen and know how you talk\nYou kick the ladder that helped you arrive\nPretending only the polished survive\nYou burn the bridges that brought you across\nTo buy a win at the cost of the loss\nAnd on the other side deep in the zone\nYou build a fortress and call it a home\nRefusing the ground that is feeding your roots\nWearing your history like iron boots\nThe friction is burning the mistrust is wide\nTwo different prisons on either side\n\nWe didn't choose the blood in the vein!\nWe didn't choose the dust or the rain!\nBorn in a history heavy and deep\nPromises that we are forced here to keep\nBut look at the canvas the colors are ours!\nPainting a future under new stars\nNo ladder to kick and no bridge to destroy\nA new way to live and a new way to joy\n\nThe neighborhood whispers and watches and waits\nDivided by walls and by invisible gates\nThose who established they look with a frown\nWhile we tear each other and push each one down\nIt's a mirror of what we are running to find\nLeaving the best of our spirits behind\nThe ladder is broken the bridge is in smoke\nWe laugh at the culture and turn it to joke\nBut the soil doesn't care who is planting the seed\nIt only provides what the living will need\nWe can't change the cradle we can't change the birth\nWe only can choose how we walk on this earth\nSo drop all the armor and let the light in\nThis is where the story can finally begin\n\nWe didn't choose the blood in the vein!\nWe didn't choose the dust or the rain!\nBorn in a history heavy and deep\nPromises that we are forced here to keep\nBut look at the canvas the colors are ours!\nPainting a future under new stars\nNo ladder to kick and no bridge to destroy\nA new way to live and a new way to joy\n\nWe didn't choose the blood in the vein!\nWe didn't choose the dust or the rain!\nBorn in a history heavy and deep\nPromises that we are forced here to keep\nBut look at the canvas the colors are ours!\nPainting a future under new stars\nNo ladder to kick and no bridge to destroy\nA new way to live and a new way to joy\n\nPainting together\nA future we choose\nNo more bridges to burn\nNo more ladders to lose",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 42.8,
+              "endTime": 103.4,
+              "lines": [
+                "I watch you run from the ghost of the past",
+                "A mirror shattered too heavy to last",
+                "You changed the accent you changed up the walk",
+                "But shadows listen and know how you talk",
+                "You kick the ladder that helped you arrive",
+                "Pretending only the polished survive",
+                "You burn the bridges that brought you across",
+                "To buy a win at the cost of the loss",
+                "And on the other side deep in the zone",
+                "You build a fortress and call it a home",
+                "Refusing the ground that is feeding your roots",
+                "Wearing your history like iron boots",
+                "The friction is burning the mistrust is wide",
+                "Two different prisons on either side"
+              ],
+              "text": "I watch you run from the ghost of the past\nA mirror shattered too heavy to last\nYou changed the accent you changed up the walk\nBut shadows listen and know how you talk\nYou kick the ladder that helped you arrive\nPretending only the polished survive\nYou burn the bridges that brought you across\nTo buy a win at the cost of the loss\nAnd on the other side deep in the zone\nYou build a fortress and call it a home\nRefusing the ground that is feeding your roots\nWearing your history like iron boots\nThe friction is burning the mistrust is wide\nTwo different prisons on either side"
+            },
+            {
+              "index": 1,
+              "startTime": 103.4,
+              "endTime": 138,
+              "lines": [
+                "We didn't choose the blood in the vein!",
+                "We didn't choose the dust or the rain!",
+                "Born in a history heavy and deep",
+                "Promises that we are forced here to keep",
+                "But look at the canvas the colors are ours!",
+                "Painting a future under new stars",
+                "No ladder to kick and no bridge to destroy",
+                "A new way to live and a new way to joy"
+              ],
+              "text": "We didn't choose the blood in the vein!\nWe didn't choose the dust or the rain!\nBorn in a history heavy and deep\nPromises that we are forced here to keep\nBut look at the canvas the colors are ours!\nPainting a future under new stars\nNo ladder to kick and no bridge to destroy\nA new way to live and a new way to joy"
+            },
+            {
+              "index": 2,
+              "startTime": 138,
+              "endTime": 198.6,
+              "lines": [
+                "The neighborhood whispers and watches and waits",
+                "Divided by walls and by invisible gates",
+                "Those who established they look with a frown",
+                "While we tear each other and push each one down",
+                "It's a mirror of what we are running to find",
+                "Leaving the best of our spirits behind",
+                "The ladder is broken the bridge is in smoke",
+                "We laugh at the culture and turn it to joke",
+                "But the soil doesn't care who is planting the seed",
+                "It only provides what the living will need",
+                "We can't change the cradle we can't change the birth",
+                "We only can choose how we walk on this earth",
+                "So drop all the armor and let the light in",
+                "This is where the story can finally begin"
+              ],
+              "text": "The neighborhood whispers and watches and waits\nDivided by walls and by invisible gates\nThose who established they look with a frown\nWhile we tear each other and push each one down\nIt's a mirror of what we are running to find\nLeaving the best of our spirits behind\nThe ladder is broken the bridge is in smoke\nWe laugh at the culture and turn it to joke\nBut the soil doesn't care who is planting the seed\nIt only provides what the living will need\nWe can't change the cradle we can't change the birth\nWe only can choose how we walk on this earth\nSo drop all the armor and let the light in\nThis is where the story can finally begin"
+            },
+            {
+              "index": 3,
+              "startTime": 198.6,
+              "endTime": 233.3,
+              "lines": [
+                "We didn't choose the blood in the vein!",
+                "We didn't choose the dust or the rain!",
+                "Born in a history heavy and deep",
+                "Promises that we are forced here to keep",
+                "But look at the canvas the colors are ours!",
+                "Painting a future under new stars",
+                "No ladder to kick and no bridge to destroy",
+                "A new way to live and a new way to joy"
+              ],
+              "text": "We didn't choose the blood in the vein!\nWe didn't choose the dust or the rain!\nBorn in a history heavy and deep\nPromises that we are forced here to keep\nBut look at the canvas the colors are ours!\nPainting a future under new stars\nNo ladder to kick and no bridge to destroy\nA new way to live and a new way to joy"
+            },
+            {
+              "index": 4,
+              "startTime": 233.3,
+              "endTime": 267.9,
+              "lines": [
+                "We didn't choose the blood in the vein!",
+                "We didn't choose the dust or the rain!",
+                "Born in a history heavy and deep",
+                "Promises that we are forced here to keep",
+                "But look at the canvas the colors are ours!",
+                "Painting a future under new stars",
+                "No ladder to kick and no bridge to destroy",
+                "A new way to live and a new way to joy"
+              ],
+              "text": "We didn't choose the blood in the vein!\nWe didn't choose the dust or the rain!\nBorn in a history heavy and deep\nPromises that we are forced here to keep\nBut look at the canvas the colors are ours!\nPainting a future under new stars\nNo ladder to kick and no bridge to destroy\nA new way to live and a new way to joy"
+            },
+            {
+              "index": 5,
+              "startTime": 267.9,
+              "endTime": 285.2,
+              "lines": [
+                "Painting together",
+                "A future we choose",
+                "No more bridges to burn",
+                "No more ladders to lose"
+              ],
+              "text": "Painting together\nA future we choose\nNo more bridges to burn\nNo more ladders to lose"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 7,
+          "numberStr": "07",
+          "slug": "07-no-leverage-in-the-ash",
+          "title": "No Leverage in the Ash",
+          "subtitle": null,
+          "fullTitle": "No Leverage in the Ash",
+          "side": "B",
+          "style": "Brazilian Progressive Power Metal / Maracatu",
+          "bpm": 136,
+          "durationSeconds": 357.96,
+          "durationFormatted": "05:58",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Angra-spirit twin-guitar shred and drop-D funk-metal collide with maracatu alfaias — chronicling empire decline while holding dawn to a razor-thin line on the far horizon.",
+          "coverUrl": "/lps/america-dear/tracks/07-no-leverage-in-the-ash.jpg",
+          "audioUrl": "/lps/america-dear/audio/07-no-leverage-in-the-ash.m4a",
+          "rawFile": "audio/07-no-leverage-in-the-ash.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Hear the planet screaming! Hear the iron groan!\nSitting in your glass tower, counting up the bone!\nYou think your paper castles gonna hold the flood?\nYou built a dead empire on a river of blood!\nA dying beast never goes down with grace!\nIt thrashes in the dark! It claws at the face!\nBiting every hand, burning every field,\nTerrified of the truth that is finally revealed!\n\nYour vaults are empty! Your ledgers are dust!\nWhat good is a contract when nobody can trust?!\n\nNo leverage in the ash! No crown in the flame!\nThe dead society can't buy its way out of the blame!\nLet the monster thrash! Let the old walls fall!\nThere's a wave on the horizon coming for us all!\nA tide of the collective, sweeping out the rot!\nTo wake the real human that the sickness forgot!\n\nVehicles of trust from a world that is dead,\nPromises of gold while we're begging for bread.\nYour courts and your markets, your borders and walls,\nHave zero leverage when the avalanche falls!\nThe ruling class panics, they rattle the cage,\nThrowing every match just to hold the stage!\nYeah, the beast is bleeding, it's swinging wild and blind,\nTrying to drag the whole earth down behind!\n\nYour vaults are empty! Your ledgers are dust!\nWhat good is a contract when nobody can trust?!\n\nNo leverage in the ash! No crown in the flame!\nThe dead society can't buy its way out of the blame!\nLet the monster thrash! Let the old walls fall!\nThere's a wave on the horizon coming for us all!\nA tide of the collective, sweeping out the rot!\nTo wake the real human that the sickness forgot!\n\nThe beast is dying! (Let it fall!)\nThe wave is rising! (Hear the call!)\nNo more masters! (No more chains!)\nWash the sickness from our veins!\n\nNo leverage in the ash! No crown in the flame!\nThe dead society can't buy its way out of the blame!\nLet the monster thrash! Let the old walls fall!\nThere's a wave on the horizon coming for us all!\nA tide of the collective, sweeping out the rot!\nTo wake the real human that the sickness forgot!\n\nBuried under the concrete...\nBuried under the greed...\nThe real human is breathing!\nAnd the land will be freed!",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 66.4,
+              "endTime": 115.4,
+              "lines": [
+                "Hear the planet screaming! Hear the iron groan!",
+                "Sitting in your glass tower, counting up the bone!",
+                "You think your paper castles gonna hold the flood?",
+                "You built a dead empire on a river of blood!",
+                "A dying beast never goes down with grace!",
+                "It thrashes in the dark! It claws at the face!",
+                "Biting every hand, burning every field,",
+                "Terrified of the truth that is finally revealed!"
+              ],
+              "text": "Hear the planet screaming! Hear the iron groan!\nSitting in your glass tower, counting up the bone!\nYou think your paper castles gonna hold the flood?\nYou built a dead empire on a river of blood!\nA dying beast never goes down with grace!\nIt thrashes in the dark! It claws at the face!\nBiting every hand, burning every field,\nTerrified of the truth that is finally revealed!"
+            },
+            {
+              "index": 1,
+              "startTime": 115.4,
+              "endTime": 127.6,
+              "lines": [
+                "Your vaults are empty! Your ledgers are dust!",
+                "What good is a contract when nobody can trust?!"
+              ],
+              "text": "Your vaults are empty! Your ledgers are dust!\nWhat good is a contract when nobody can trust?!"
+            },
+            {
+              "index": 2,
+              "startTime": 127.6,
+              "endTime": 164.3,
+              "lines": [
+                "No leverage in the ash! No crown in the flame!",
+                "The dead society can't buy its way out of the blame!",
+                "Let the monster thrash! Let the old walls fall!",
+                "There's a wave on the horizon coming for us all!",
+                "A tide of the collective, sweeping out the rot!",
+                "To wake the real human that the sickness forgot!"
+              ],
+              "text": "No leverage in the ash! No crown in the flame!\nThe dead society can't buy its way out of the blame!\nLet the monster thrash! Let the old walls fall!\nThere's a wave on the horizon coming for us all!\nA tide of the collective, sweeping out the rot!\nTo wake the real human that the sickness forgot!"
+            },
+            {
+              "index": 3,
+              "startTime": 164.3,
+              "endTime": 213.3,
+              "lines": [
+                "Vehicles of trust from a world that is dead,",
+                "Promises of gold while we're begging for bread.",
+                "Your courts and your markets, your borders and walls,",
+                "Have zero leverage when the avalanche falls!",
+                "The ruling class panics, they rattle the cage,",
+                "Throwing every match just to hold the stage!",
+                "Yeah, the beast is bleeding, it's swinging wild and blind,",
+                "Trying to drag the whole earth down behind!"
+              ],
+              "text": "Vehicles of trust from a world that is dead,\nPromises of gold while we're begging for bread.\nYour courts and your markets, your borders and walls,\nHave zero leverage when the avalanche falls!\nThe ruling class panics, they rattle the cage,\nThrowing every match just to hold the stage!\nYeah, the beast is bleeding, it's swinging wild and blind,\nTrying to drag the whole earth down behind!"
+            },
+            {
+              "index": 4,
+              "startTime": 213.3,
+              "endTime": 225.5,
+              "lines": [
+                "Your vaults are empty! Your ledgers are dust!",
+                "What good is a contract when nobody can trust?!"
+              ],
+              "text": "Your vaults are empty! Your ledgers are dust!\nWhat good is a contract when nobody can trust?!"
+            },
+            {
+              "index": 5,
+              "startTime": 225.5,
+              "endTime": 262.3,
+              "lines": [
+                "No leverage in the ash! No crown in the flame!",
+                "The dead society can't buy its way out of the blame!",
+                "Let the monster thrash! Let the old walls fall!",
+                "There's a wave on the horizon coming for us all!",
+                "A tide of the collective, sweeping out the rot!",
+                "To wake the real human that the sickness forgot!"
+              ],
+              "text": "No leverage in the ash! No crown in the flame!\nThe dead society can't buy its way out of the blame!\nLet the monster thrash! Let the old walls fall!\nThere's a wave on the horizon coming for us all!\nA tide of the collective, sweeping out the rot!\nTo wake the real human that the sickness forgot!"
+            },
+            {
+              "index": 6,
+              "startTime": 262.3,
+              "endTime": 286.8,
+              "lines": [
+                "The beast is dying! (Let it fall!)",
+                "The wave is rising! (Hear the call!)",
+                "No more masters! (No more chains!)",
+                "Wash the sickness from our veins!"
+              ],
+              "text": "The beast is dying! (Let it fall!)\nThe wave is rising! (Hear the call!)\nNo more masters! (No more chains!)\nWash the sickness from our veins!"
+            },
+            {
+              "index": 7,
+              "startTime": 286.8,
+              "endTime": 323.5,
+              "lines": [
+                "No leverage in the ash! No crown in the flame!",
+                "The dead society can't buy its way out of the blame!",
+                "Let the monster thrash! Let the old walls fall!",
+                "There's a wave on the horizon coming for us all!",
+                "A tide of the collective, sweeping out the rot!",
+                "To wake the real human that the sickness forgot!"
+              ],
+              "text": "No leverage in the ash! No crown in the flame!\nThe dead society can't buy its way out of the blame!\nLet the monster thrash! Let the old walls fall!\nThere's a wave on the horizon coming for us all!\nA tide of the collective, sweeping out the rot!\nTo wake the real human that the sickness forgot!"
+            },
+            {
+              "index": 8,
+              "startTime": 323.5,
+              "endTime": 348,
+              "lines": [
+                "Buried under the concrete...",
+                "Buried under the greed...",
+                "The real human is breathing!",
+                "And the land will be freed!"
+              ],
+              "text": "Buried under the concrete...\nBuried under the greed...\nThe real human is breathing!\nAnd the land will be freed!"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 8,
+          "numberStr": "08",
+          "slug": "08-the-collective-lives",
+          "title": "The Collective Lives",
+          "subtitle": null,
+          "fullTitle": "The Collective Lives",
+          "side": "B",
+          "style": "1970s Samba-Rock / Soul-Funk",
+          "bpm": 114,
+          "durationSeconds": 299.2,
+          "durationFormatted": "04:59",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Sweetens the LP in sunlit Jorge Ben / Trio Mocotó warmth — waking up to the unpriced collective table that has been breathing around us all along.",
+          "coverUrl": "/lps/america-dear/tracks/08-the-collective-lives.jpg",
+          "audioUrl": "/lps/america-dear/audio/08-the-collective-lives.m4a",
+          "rawFile": "audio/08-the-collective-lives.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Yeah! Feel the drum in the chest!\nTurn off the machine and give 'em the rest!\n\nThe sky is burning and the rivers run dry,\nPoliticians screaming while the oceans rise high.\nThey split us in pieces, they draw up the line,\nTo keep us all chained to a broken design.\nThe gears keep on turning, they chew up the bone,\nA rusty old engine that won't leave us alone.\nIt stopped serving people a long time ago,\nJust feeding the hunger that never says no!\n\nThey want you to kneel to the extraction machine,\nTo sell out your soul just to keep the gears clean!\n\nBut the Collective lives! Yeah, it lives in the flame!\nNo price on the spirit, no boss on the name!\nIn the memories we carry, in the hands that we lend,\nWe give to our brothers without counting the end!\nWe give to our sisters, no debt and no score,\nThe Collective is breathing and knocking the door!\n\nRemember the nights when the table was wide,\nNo coin in the pocket, just heart on the side?\nWhen nobody measured the weight of the bread,\nAnd the soul wasn't traded for numbers instead?\nThey tell you it's over, they tell you it's dead,\nJust keep working harder and do as you're said.\nA slave to the ledger, a ghost in the mall,\nForgetting the moment we stood for us all!\n\nBut the Collective lives! Yeah, it lives in the flame!\nNo price on the spirit, no boss on the name!\nIn the memories we carry, in the hands that we lend,\nWe give to our brothers without counting the end!\nWe give to our sisters, no debt and no score,\nThe Collective is breathing and knocking the door!\n\nGive it with love! (Nothing back!)\nBreak off the chain! (Off the track!)\nNot for the gold! (Not for sale!)\nThe Collective lives! (Never fail!)\n\nYeah, the Collective lives! It lives in the flame!\nNo price on the spirit, no boss on the name!\nIn the memories we carry, in the hands that we lend,\nWe give to our brothers without counting the end!\nWe give to our sisters, no debt and no score,\nThe Collective is breathing and knocking the door!\n\nNothing expected... just open hands!\nFrom the ashes of the storm... the Collective stands!\nPlay that batucada!\nGive it away, brother... give it away, sister!",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 48.5,
+              "endTime": 59,
+              "lines": [
+                "Yeah! Feel the drum in the chest!",
+                "Turn off the machine and give 'em the rest!"
+              ],
+              "text": "Yeah! Feel the drum in the chest!\nTurn off the machine and give 'em the rest!"
+            },
+            {
+              "index": 1,
+              "startTime": 59,
+              "endTime": 100.8,
+              "lines": [
+                "The sky is burning and the rivers run dry,",
+                "Politicians screaming while the oceans rise high.",
+                "They split us in pieces, they draw up the line,",
+                "To keep us all chained to a broken design.",
+                "The gears keep on turning, they chew up the bone,",
+                "A rusty old engine that won't leave us alone.",
+                "It stopped serving people a long time ago,",
+                "Just feeding the hunger that never says no!"
+              ],
+              "text": "The sky is burning and the rivers run dry,\nPoliticians screaming while the oceans rise high.\nThey split us in pieces, they draw up the line,\nTo keep us all chained to a broken design.\nThe gears keep on turning, they chew up the bone,\nA rusty old engine that won't leave us alone.\nIt stopped serving people a long time ago,\nJust feeding the hunger that never says no!"
+            },
+            {
+              "index": 2,
+              "startTime": 100.8,
+              "endTime": 111.3,
+              "lines": [
+                "They want you to kneel to the extraction machine,",
+                "To sell out your soul just to keep the gears clean!"
+              ],
+              "text": "They want you to kneel to the extraction machine,\nTo sell out your soul just to keep the gears clean!"
+            },
+            {
+              "index": 3,
+              "startTime": 111.3,
+              "endTime": 142.7,
+              "lines": [
+                "But the Collective lives! Yeah, it lives in the flame!",
+                "No price on the spirit, no boss on the name!",
+                "In the memories we carry, in the hands that we lend,",
+                "We give to our brothers without counting the end!",
+                "We give to our sisters, no debt and no score,",
+                "The Collective is breathing and knocking the door!"
+              ],
+              "text": "But the Collective lives! Yeah, it lives in the flame!\nNo price on the spirit, no boss on the name!\nIn the memories we carry, in the hands that we lend,\nWe give to our brothers without counting the end!\nWe give to our sisters, no debt and no score,\nThe Collective is breathing and knocking the door!"
+            },
+            {
+              "index": 4,
+              "startTime": 142.7,
+              "endTime": 184.5,
+              "lines": [
+                "Remember the nights when the table was wide,",
+                "No coin in the pocket, just heart on the side?",
+                "When nobody measured the weight of the bread,",
+                "And the soul wasn't traded for numbers instead?",
+                "They tell you it's over, they tell you it's dead,",
+                "Just keep working harder and do as you're said.",
+                "A slave to the ledger, a ghost in the mall,",
+                "Forgetting the moment we stood for us all!"
+              ],
+              "text": "Remember the nights when the table was wide,\nNo coin in the pocket, just heart on the side?\nWhen nobody measured the weight of the bread,\nAnd the soul wasn't traded for numbers instead?\nThey tell you it's over, they tell you it's dead,\nJust keep working harder and do as you're said.\nA slave to the ledger, a ghost in the mall,\nForgetting the moment we stood for us all!"
+            },
+            {
+              "index": 5,
+              "startTime": 184.5,
+              "endTime": 215.9,
+              "lines": [
+                "But the Collective lives! Yeah, it lives in the flame!",
+                "No price on the spirit, no boss on the name!",
+                "In the memories we carry, in the hands that we lend,",
+                "We give to our brothers without counting the end!",
+                "We give to our sisters, no debt and no score,",
+                "The Collective is breathing and knocking the door!"
+              ],
+              "text": "But the Collective lives! Yeah, it lives in the flame!\nNo price on the spirit, no boss on the name!\nIn the memories we carry, in the hands that we lend,\nWe give to our brothers without counting the end!\nWe give to our sisters, no debt and no score,\nThe Collective is breathing and knocking the door!"
+            },
+            {
+              "index": 6,
+              "startTime": 215.9,
+              "endTime": 236.9,
+              "lines": [
+                "Give it with love! (Nothing back!)",
+                "Break off the chain! (Off the track!)",
+                "Not for the gold! (Not for sale!)",
+                "The Collective lives! (Never fail!)"
+              ],
+              "text": "Give it with love! (Nothing back!)\nBreak off the chain! (Off the track!)\nNot for the gold! (Not for sale!)\nThe Collective lives! (Never fail!)"
+            },
+            {
+              "index": 7,
+              "startTime": 236.9,
+              "endTime": 268.3,
+              "lines": [
+                "Yeah, the Collective lives! It lives in the flame!",
+                "No price on the spirit, no boss on the name!",
+                "In the memories we carry, in the hands that we lend,",
+                "We give to our brothers without counting the end!",
+                "We give to our sisters, no debt and no score,",
+                "The Collective is breathing and knocking the door!"
+              ],
+              "text": "Yeah, the Collective lives! It lives in the flame!\nNo price on the spirit, no boss on the name!\nIn the memories we carry, in the hands that we lend,\nWe give to our brothers without counting the end!\nWe give to our sisters, no debt and no score,\nThe Collective is breathing and knocking the door!"
+            },
+            {
+              "index": 8,
+              "startTime": 268.3,
+              "endTime": 289.2,
+              "lines": [
+                "Nothing expected... just open hands!",
+                "From the ashes of the storm... the Collective stands!",
+                "Play that batucada!",
+                "Give it away, brother... give it away, sister!"
+              ],
+              "text": "Nothing expected... just open hands!\nFrom the ashes of the storm... the Collective stands!\nPlay that batucada!\nGive it away, brother... give it away, sister!"
+            }
+          ],
+          "songbook": null
+        },
+        {
+          "number": 9,
+          "numberStr": "09",
+          "slug": "09-the-concerto-for-the-man-on-the-hill",
+          "title": "The Concerto for the Man on the Hill",
+          "subtitle": null,
+          "fullTitle": "The Concerto for the Man on the Hill",
+          "side": "B",
+          "style": "Orchestral Concerto / Brazilian MPB Roots Reggae",
+          "bpm": 90,
+          "durationSeconds": 332.8,
+          "durationFormatted": "05:33",
+          "pauseAfterSeconds": 0,
+          "linerNote": "Grand finale uniting sweeping symphonic strings and violin cadenza with Bahian ijexá roots reggae — Uncle Sam locked out by the velvet VIP while the neighborhood keeps singing.",
+          "coverUrl": "/lps/america-dear/tracks/09-the-concerto-for-the-man-on-the-hill.jpg",
+          "audioUrl": "/lps/america-dear/audio/09-the-concerto-for-the-man-on-the-hill.m4a",
+          "rawFile": "audio/09-the-concerto-for-the-man-on-the-hill.m4a",
+          "masterWavFile": "",
+          "masterFlacFile": "",
+          "lyrics": "Old Uncle Sam walked into a brand-new hood,\nTipping his tall hat, promising the good.\nA suitcase of schemes and a silver-tongued grin,\nHe drew up the blueprints before he stepped in.\n\"Forget how you lived, let me show you the way!\nA shining new kingdom, you just gotta pay.\"\nHe painted the fences, he renamed the street,\nAnd promised the sky while he bought out the seat.\n\nOh, play the concerto for the man on the hill!\nSwallowing the bitter, calling it a thrill!\nHe twisted his own gospel to build up his nest,\nJust to sit at the table and impress all the rest!\nNow the party is over, the lights are turned down,\nAnd the loneliest ghost is the king of the town!\n\nHe founded a lifestyle of glitter and greed,\nA cynical copy of his very own creed.\nLiberty came with a lock on the gate,\nAnd justice was served on a porcelain plate.\nHe stepped on the neighbors, he pushed down the poor,\nTo polish the brass on his ivory door.\nEvery ideal he had sworn to defend,\nHe traded for status he couldn't transcend.\n\nOh, play the concerto for the man on the hill!\nSwallowing the bitter, calling it a thrill!\nHe twisted his own gospel to build up his nest,\nJust to sit at the table and impress all the rest!\nNow the party is over, the lights are turned down,\nAnd the loneliest ghost is the king of the town!\n\nThen he turned to the folks that he constantly broke,\nExpecting the fire, expecting the smoke.\nBut they just kept dancing, they carried the flame,\nToo busy surviving to bother with blame.\nNo, the daggers came flying from the velvet VIP,\nThe ones he had begged just to look and to see!\nThey laughed at his manners, they locked him outside,\nHated by the very ones he worshipped with pride.\n\nOh, play the concerto for the man on the hill!\nSwallowing the bitter, calling it a thrill!\nHe twisted his own gospel to build up his nest,\nJust to sit at the table and impress all the rest!\nNot hated by the broken he threw in the dust,\nJust despised by the idols he tried to win trust!\n\nAll dressed up in stripes and stars...\nDrinking alone behind golden bars...\nThe hood keeps on singing...\nWhile Uncle Sam cries.",
+          "stanzas": [
+            {
+              "index": 0,
+              "startTime": 54,
+              "endTime": 100.7,
+              "lines": [
+                "Old Uncle Sam walked into a brand-new hood,",
+                "Tipping his tall hat, promising the good.",
+                "A suitcase of schemes and a silver-tongued grin,",
+                "He drew up the blueprints before he stepped in.",
+                "\"Forget how you lived, let me show you the way!",
+                "A shining new kingdom, you just gotta pay.\"",
+                "He painted the fences, he renamed the street,",
+                "And promised the sky while he bought out the seat."
+              ],
+              "text": "Old Uncle Sam walked into a brand-new hood,\nTipping his tall hat, promising the good.\nA suitcase of schemes and a silver-tongued grin,\nHe drew up the blueprints before he stepped in.\n\"Forget how you lived, let me show you the way!\nA shining new kingdom, you just gotta pay.\"\nHe painted the fences, he renamed the street,\nAnd promised the sky while he bought out the seat."
+            },
+            {
+              "index": 1,
+              "startTime": 100.7,
+              "endTime": 135.8,
+              "lines": [
+                "Oh, play the concerto for the man on the hill!",
+                "Swallowing the bitter, calling it a thrill!",
+                "He twisted his own gospel to build up his nest,",
+                "Just to sit at the table and impress all the rest!",
+                "Now the party is over, the lights are turned down,",
+                "And the loneliest ghost is the king of the town!"
+              ],
+              "text": "Oh, play the concerto for the man on the hill!\nSwallowing the bitter, calling it a thrill!\nHe twisted his own gospel to build up his nest,\nJust to sit at the table and impress all the rest!\nNow the party is over, the lights are turned down,\nAnd the loneliest ghost is the king of the town!"
+            },
+            {
+              "index": 2,
+              "startTime": 135.8,
+              "endTime": 182.6,
+              "lines": [
+                "He founded a lifestyle of glitter and greed,",
+                "A cynical copy of his very own creed.",
+                "Liberty came with a lock on the gate,",
+                "And justice was served on a porcelain plate.",
+                "He stepped on the neighbors, he pushed down the poor,",
+                "To polish the brass on his ivory door.",
+                "Every ideal he had sworn to defend,",
+                "He traded for status he couldn't transcend."
+              ],
+              "text": "He founded a lifestyle of glitter and greed,\nA cynical copy of his very own creed.\nLiberty came with a lock on the gate,\nAnd justice was served on a porcelain plate.\nHe stepped on the neighbors, he pushed down the poor,\nTo polish the brass on his ivory door.\nEvery ideal he had sworn to defend,\nHe traded for status he couldn't transcend."
+            },
+            {
+              "index": 3,
+              "startTime": 182.6,
+              "endTime": 217.6,
+              "lines": [
+                "Oh, play the concerto for the man on the hill!",
+                "Swallowing the bitter, calling it a thrill!",
+                "He twisted his own gospel to build up his nest,",
+                "Just to sit at the table and impress all the rest!",
+                "Now the party is over, the lights are turned down,",
+                "And the loneliest ghost is the king of the town!"
+              ],
+              "text": "Oh, play the concerto for the man on the hill!\nSwallowing the bitter, calling it a thrill!\nHe twisted his own gospel to build up his nest,\nJust to sit at the table and impress all the rest!\nNow the party is over, the lights are turned down,\nAnd the loneliest ghost is the king of the town!"
+            },
+            {
+              "index": 4,
+              "startTime": 217.6,
+              "endTime": 264.4,
+              "lines": [
+                "Then he turned to the folks that he constantly broke,",
+                "Expecting the fire, expecting the smoke.",
+                "But they just kept dancing, they carried the flame,",
+                "Too busy surviving to bother with blame.",
+                "No, the daggers came flying from the velvet VIP,",
+                "The ones he had begged just to look and to see!",
+                "They laughed at his manners, they locked him outside,",
+                "Hated by the very ones he worshipped with pride."
+              ],
+              "text": "Then he turned to the folks that he constantly broke,\nExpecting the fire, expecting the smoke.\nBut they just kept dancing, they carried the flame,\nToo busy surviving to bother with blame.\nNo, the daggers came flying from the velvet VIP,\nThe ones he had begged just to look and to see!\nThey laughed at his manners, they locked him outside,\nHated by the very ones he worshipped with pride."
+            },
+            {
+              "index": 5,
+              "startTime": 264.4,
+              "endTime": 299.4,
+              "lines": [
+                "Oh, play the concerto for the man on the hill!",
+                "Swallowing the bitter, calling it a thrill!",
+                "He twisted his own gospel to build up his nest,",
+                "Just to sit at the table and impress all the rest!",
+                "Not hated by the broken he threw in the dust,",
+                "Just despised by the idols he tried to win trust!"
+              ],
+              "text": "Oh, play the concerto for the man on the hill!\nSwallowing the bitter, calling it a thrill!\nHe twisted his own gospel to build up his nest,\nJust to sit at the table and impress all the rest!\nNot hated by the broken he threw in the dust,\nJust despised by the idols he tried to win trust!"
+            },
+            {
+              "index": 6,
+              "startTime": 299.4,
+              "endTime": 322.8,
+              "lines": [
+                "All dressed up in stripes and stars...",
+                "Drinking alone behind golden bars...",
+                "The hood keeps on singing...",
+                "While Uncle Sam cries."
+              ],
+              "text": "All dressed up in stripes and stars...\nDrinking alone behind golden bars...\nThe hood keeps on singing...\nWhile Uncle Sam cries."
+            }
+          ],
+          "songbook": null
+        }
+      ],
+      "youtubeChapters": [
+        {
+          "trackNumber": "01",
+          "title": "Mirage of the Free",
+          "side": "A",
+          "startSeconds": 0,
+          "timestamp": "00:00",
+          "line": "00:00 01. Mirage of the Free"
+        },
+        {
+          "trackNumber": "02",
+          "title": "Saudade Is a Weapon",
+          "side": "A",
+          "startSeconds": 211.16,
+          "timestamp": "03:31",
+          "line": "03:31 02. Saudade Is a Weapon"
+        },
+        {
+          "trackNumber": "03",
+          "title": "Lady Liberty Down",
+          "side": "A",
+          "startSeconds": 482.72,
+          "timestamp": "08:03",
+          "line": "08:03 03. Lady Liberty Down"
+        },
+        {
+          "trackNumber": "04",
+          "title": "Curated Banner",
+          "side": "A",
+          "startSeconds": 713.48,
+          "timestamp": "11:53",
+          "line": "11:53 04. Curated Banner"
+        },
+        {
+          "trackNumber": "05",
+          "title": "Golden Shackles in the Mud",
+          "side": "A",
+          "startSeconds": 990.68,
+          "timestamp": "16:31",
+          "line": "16:31 05. Golden Shackles in the Mud"
+        },
+        {
+          "trackNumber": "06",
+          "title": "Colors Ours",
+          "side": "B",
+          "startSeconds": 1255.78,
+          "timestamp": "20:56",
+          "line": "20:56 06. Colors Ours"
+        },
+        {
+          "trackNumber": "07",
+          "title": "No Leverage in the Ash",
+          "side": "B",
+          "startSeconds": 1550.98,
+          "timestamp": "25:51",
+          "line": "25:51 07. No Leverage in the Ash"
+        },
+        {
+          "trackNumber": "08",
+          "title": "The Collective Lives",
+          "side": "B",
+          "startSeconds": 1908.94,
+          "timestamp": "31:49",
+          "line": "31:49 08. The Collective Lives"
+        },
+        {
+          "trackNumber": "09",
+          "title": "The Concerto for the Man on the Hill",
+          "side": "B",
+          "startSeconds": 2208.14,
+          "timestamp": "36:48",
+          "line": "36:48 09. The Concerto for the Man on the Hill"
+        }
+      ]
+    },
+    {
       "id": "radio-lambda-season-2",
       "slug": "radio-lambda-season-2",
       "title": "Radio Lambda — Season 2",

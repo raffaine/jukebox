@@ -40,7 +40,7 @@
       "title": "Porto Seguro, Lentes e Cimbre",
       "subtitle": "Faixas 01 a 04 (Eps. 11–14)",
       "description": "Cuidado de zero tokens e saída em 500ms, cinco lentes para a mesma luz, telas E-Ink que sabem calar e o samba de partido-alto da carapaça cooperativa.",
-      "durationSeconds": 739.08,
+      "durationSeconds": 739.0,
       "durationFormatted": "12:19",
       "trackNumbers": [
         1,
@@ -65,7 +65,7 @@
       "turnPauseSeconds": 0
     }
   },
-  "totalDurationSeconds": 1378.24,
+  "totalDurationSeconds": 1378.16,
   "totalDurationFormatted": "22:58",
   "tracks": [
     {
@@ -78,7 +78,7 @@
       "side": "A",
       "style": "Afro-Samba / MPB Contemporânea",
       "bpm": 92,
-      "durationSeconds": 183.16,
+      "durationSeconds": 183.08,
       "durationFormatted": "03:03",
       "pauseAfterSeconds": 0,
       "linerNote": "Violão de nylon, atabaque suave e coro comunitário celebrando o Invariante de Cuidado de Zero Tokens, a Saída de Porto Seguro em 500ms sem pedir permissão a conselho e a justiça restaurativa sem prisões.",
